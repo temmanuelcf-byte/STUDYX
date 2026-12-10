@@ -34,6 +34,8 @@ class Settings:
     session_seconds: int = 3600
     minimum_sync_seconds: int = 300
     max_sessions: int = 32
+    allowed_hosts: tuple = ("127.0.0.1", "localhost", "testserver")
+    require_account: bool = False
     secure_cookie: bool = False
     cleanup_seconds: float = 30
     account_session_seconds: int = 43200
@@ -152,7 +154,7 @@ def create_app(service=None, settings=None, clock=time.time, verify_account=None
     app = FastAPI(title="STUDYX PRONOTE local", version="1.0.0", docs_url=None, redoc_url=None, openapi_url=None, lifespan=lifespan)
     app.state.sessions, app.state.service, app.state.settings = sessions, service, settings
 
-    app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "testserver"])
+    app.add_middleware(TrustedHostMiddleware, allowed_hosts=list(settings.allowed_hosts))
     app.add_middleware(CORSMiddleware, allow_origins=list(settings.origins), allow_credentials=True, allow_methods=["GET", "POST"], allow_headers=["Authorization", "Content-Type", "X-STUDYX-CSRF", "X-STUDYX-Workspace"])
 
     @app.exception_handler(ConnectorError)
@@ -204,6 +206,8 @@ def create_app(service=None, settings=None, clock=time.time, verify_account=None
         if not WORKSPACE.fullmatch(value):
             raise ConnectorError("WORKSPACE_REQUIRED", "Compte STUDYX manquant.", 400)
         if value == "guest":
+            if settings.require_account:
+                raise ConnectorError("STUDYX_AUTH_REQUIRED", "Connecte-toi à ton compte STUDYX.", 401)
             return value
         authorization = request.headers.get("authorization", "")
         if not ACCOUNT_ID.fullmatch(value) or not authorization.startswith("Bearer ") or len(authorization) > 8192:
