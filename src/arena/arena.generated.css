@@ -1,0 +1,2202 @@
+/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+.arena-scope, .arena-scope :host {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace;
+  --color-black: #000;
+  --color-white: #fff;
+  --spacing: 0.25rem;
+  --container-xs: 20rem;
+  --container-sm: 24rem;
+  --container-md: 28rem;
+  --container-lg: 32rem;
+  --container-2xl: 42rem;
+  --container-4xl: 56rem;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --tracking-tight: -0.025em;
+  --tracking-wide: 0.025em;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-relaxed: 1.625;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --animate-spin: spin 1s linear infinite;
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  --animate-shimmer: shimmer 1.4s linear infinite;
+}
+.arena-scope .pointer-events-auto {
+  pointer-events: auto;
+}
+.arena-scope .pointer-events-none {
+  pointer-events: none;
+}
+.arena-scope .collapse {
+  visibility: collapse;
+}
+.arena-scope .invisible {
+  visibility: hidden;
+}
+.arena-scope .visible {
+  visibility: visible;
+}
+.arena-scope .absolute {
+  position: absolute;
+}
+.arena-scope .fixed {
+  position: fixed;
+}
+.arena-scope .relative {
+  position: relative;
+}
+.arena-scope .static {
+  position: static;
+}
+.arena-scope .sticky {
+  position: sticky;
+}
+.arena-scope .inset-0 {
+  inset: 0px;
+}
+.arena-scope .inset-y-0 {
+  inset-block: 0px;
+}
+.arena-scope .top-1\/2 {
+  top: calc(1 / 2 * 100%);
+}
+.arena-scope .top-3 {
+  top: calc(var(--spacing) * 3);
+}
+.arena-scope .top-\[3px\] {
+  top: 3px;
+}
+.arena-scope .right-0 {
+  right: 0px;
+}
+.arena-scope .bottom-\[70px\] {
+  bottom: 70px;
+}
+.arena-scope .bottom-full {
+  bottom: 100%;
+}
+.arena-scope .-left-1 {
+  left: calc(var(--spacing) * -1);
+}
+.arena-scope .left-0 {
+  left: 0px;
+}
+.arena-scope .left-1\/2 {
+  left: calc(1 / 2 * 100%);
+}
+.arena-scope .left-2\.5 {
+  left: calc(var(--spacing) * 2.5);
+}
+.arena-scope .left-3 {
+  left: calc(var(--spacing) * 3);
+}
+.arena-scope .left-\[3px\] {
+  left: 3px;
+}
+.arena-scope .left-\[19px\] {
+  left: 19px;
+}
+.arena-scope .isolate {
+  isolation: isolate;
+}
+.arena-scope .z-20 {
+  z-index: 20;
+}
+.arena-scope .z-\[80\] {
+  z-index: 80;
+}
+.arena-scope .z-\[90\] {
+  z-index: 90;
+}
+.arena-scope .z-\[95\] {
+  z-index: 95;
+}
+.arena-scope .order-2 {
+  order: 2;
+}
+.arena-scope .col-span-2 {
+  grid-column: span 2 / span 2;
+}
+.arena-scope .container {
+  width: 100%;
+  @media (width >= 40rem) {
+    max-width: 40rem;
+  }
+  @media (width >= 48rem) {
+    max-width: 48rem;
+  }
+  @media (width >= 64rem) {
+    max-width: 64rem;
+  }
+  @media (width >= 80rem) {
+    max-width: 80rem;
+  }
+  @media (width >= 96rem) {
+    max-width: 96rem;
+  }
+}
+.arena-scope .mx-auto {
+  margin-inline: auto;
+}
+.arena-scope .my-10 {
+  margin-block: calc(var(--spacing) * 10);
+}
+.arena-scope .mt-0\.5 {
+  margin-top: calc(var(--spacing) * 0.5);
+}
+.arena-scope .mt-1 {
+  margin-top: var(--spacing);
+}
+.arena-scope .mt-1\.5 {
+  margin-top: calc(var(--spacing) * 1.5);
+}
+.arena-scope .mt-2 {
+  margin-top: calc(var(--spacing) * 2);
+}
+.arena-scope .mt-2\.5 {
+  margin-top: calc(var(--spacing) * 2.5);
+}
+.arena-scope .mt-3 {
+  margin-top: calc(var(--spacing) * 3);
+}
+.arena-scope .mt-4 {
+  margin-top: calc(var(--spacing) * 4);
+}
+.arena-scope .mt-auto {
+  margin-top: auto;
+}
+.arena-scope .mt-px {
+  margin-top: 1px;
+}
+.arena-scope .mr-1 {
+  margin-right: var(--spacing);
+}
+.arena-scope .mb-0 {
+  margin-bottom: 0px;
+}
+.arena-scope .mb-0\.5 {
+  margin-bottom: calc(var(--spacing) * 0.5);
+}
+.arena-scope .mb-1 {
+  margin-bottom: var(--spacing);
+}
+.arena-scope .mb-1\.5 {
+  margin-bottom: calc(var(--spacing) * 1.5);
+}
+.arena-scope .mb-2 {
+  margin-bottom: calc(var(--spacing) * 2);
+}
+.arena-scope .mb-2\.5 {
+  margin-bottom: calc(var(--spacing) * 2.5);
+}
+.arena-scope .mb-3 {
+  margin-bottom: calc(var(--spacing) * 3);
+}
+.arena-scope .mb-4 {
+  margin-bottom: calc(var(--spacing) * 4);
+}
+.arena-scope .mb-5 {
+  margin-bottom: calc(var(--spacing) * 5);
+}
+.arena-scope .-ml-4 {
+  margin-left: calc(var(--spacing) * -4);
+}
+.arena-scope .ml-2 {
+  margin-left: calc(var(--spacing) * 2);
+}
+.arena-scope .ml-auto {
+  margin-left: auto;
+}
+.arena-scope .line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.arena-scope .block {
+  display: block;
+}
+.arena-scope .contents {
+  display: contents;
+}
+.arena-scope .flex {
+  display: flex;
+}
+.arena-scope .grid {
+  display: grid;
+}
+.arena-scope .hidden {
+  display: none;
+}
+.arena-scope .inline {
+  display: inline;
+}
+.arena-scope .inline-block {
+  display: inline-block;
+}
+.arena-scope .inline-flex {
+  display: inline-flex;
+}
+.arena-scope .table {
+  display: table;
+}
+.arena-scope .h-1 {
+  height: var(--spacing);
+}
+.arena-scope .h-1\.5 {
+  height: calc(var(--spacing) * 1.5);
+}
+.arena-scope .h-2 {
+  height: calc(var(--spacing) * 2);
+}
+.arena-scope .h-2\.5 {
+  height: calc(var(--spacing) * 2.5);
+}
+.arena-scope .h-3 {
+  height: calc(var(--spacing) * 3);
+}
+.arena-scope .h-4 {
+  height: calc(var(--spacing) * 4);
+}
+.arena-scope .h-5 {
+  height: calc(var(--spacing) * 5);
+}
+.arena-scope .h-6 {
+  height: calc(var(--spacing) * 6);
+}
+.arena-scope .h-7 {
+  height: calc(var(--spacing) * 7);
+}
+.arena-scope .h-8 {
+  height: calc(var(--spacing) * 8);
+}
+.arena-scope .h-10 {
+  height: calc(var(--spacing) * 10);
+}
+.arena-scope .h-56 {
+  height: calc(var(--spacing) * 56);
+}
+.arena-scope .h-\[22px\] {
+  height: 22px;
+}
+.arena-scope .h-\[23px\] {
+  height: 23px;
+}
+.arena-scope .h-\[56px\] {
+  height: 56px;
+}
+.arena-scope .h-\[220px\] {
+  height: 220px;
+}
+.arena-scope .h-\[420px\] {
+  height: 420px;
+}
+.arena-scope .h-\[440px\] {
+  height: 440px;
+}
+.arena-scope .h-\[520px\] {
+  height: 520px;
+}
+.arena-scope .h-auto {
+  height: auto;
+}
+.arena-scope .h-full {
+  height: 100%;
+}
+.arena-scope .h-px {
+  height: 1px;
+}
+.arena-scope .max-h-32 {
+  max-height: calc(var(--spacing) * 32);
+}
+.arena-scope .max-h-40 {
+  max-height: calc(var(--spacing) * 40);
+}
+.arena-scope .max-h-56 {
+  max-height: calc(var(--spacing) * 56);
+}
+.arena-scope .max-h-64 {
+  max-height: calc(var(--spacing) * 64);
+}
+.arena-scope .max-h-\[70vh\] {
+  max-height: 70vh;
+}
+.arena-scope .max-h-\[92vh\] {
+  max-height: 92vh;
+}
+.arena-scope .min-h-\[40vh\] {
+  min-height: 40vh;
+}
+.arena-scope .min-h-\[92px\] {
+  min-height: 92px;
+}
+.arena-scope .w-1 {
+  width: var(--spacing);
+}
+.arena-scope .w-1\.5 {
+  width: calc(var(--spacing) * 1.5);
+}
+.arena-scope .w-2 {
+  width: calc(var(--spacing) * 2);
+}
+.arena-scope .w-2\.5 {
+  width: calc(var(--spacing) * 2.5);
+}
+.arena-scope .w-4 {
+  width: calc(var(--spacing) * 4);
+}
+.arena-scope .w-5 {
+  width: calc(var(--spacing) * 5);
+}
+.arena-scope .w-6 {
+  width: calc(var(--spacing) * 6);
+}
+.arena-scope .w-7 {
+  width: calc(var(--spacing) * 7);
+}
+.arena-scope .w-8 {
+  width: calc(var(--spacing) * 8);
+}
+.arena-scope .w-9 {
+  width: calc(var(--spacing) * 9);
+}
+.arena-scope .w-10 {
+  width: calc(var(--spacing) * 10);
+}
+.arena-scope .w-16 {
+  width: calc(var(--spacing) * 16);
+}
+.arena-scope .w-20 {
+  width: calc(var(--spacing) * 20);
+}
+.arena-scope .w-24 {
+  width: calc(var(--spacing) * 24);
+}
+.arena-scope .w-44 {
+  width: calc(var(--spacing) * 44);
+}
+.arena-scope .w-\[38px\] {
+  width: 38px;
+}
+.arena-scope .w-\[160px\] {
+  width: 160px;
+}
+.arena-scope .w-\[170px\] {
+  width: 170px;
+}
+.arena-scope .w-\[180px\] {
+  width: 180px;
+}
+.arena-scope .w-\[190px\] {
+  width: 190px;
+}
+.arena-scope .w-auto {
+  width: auto;
+}
+.arena-scope .w-full {
+  width: 100%;
+}
+.arena-scope .w-px {
+  width: 1px;
+}
+.arena-scope .max-w-2xl {
+  max-width: var(--container-2xl);
+}
+.arena-scope .max-w-4xl {
+  max-width: var(--container-4xl);
+}
+.arena-scope .max-w-\[110px\] {
+  max-width: 110px;
+}
+.arena-scope .max-w-\[120px\] {
+  max-width: 120px;
+}
+.arena-scope .max-w-\[160px\] {
+  max-width: 160px;
+}
+.arena-scope .max-w-\[180px\] {
+  max-width: 180px;
+}
+.arena-scope .max-w-\[240px\] {
+  max-width: 240px;
+}
+.arena-scope .max-w-\[620px\] {
+  max-width: 620px;
+}
+.arena-scope .max-w-full {
+  max-width: 100%;
+}
+.arena-scope .max-w-lg {
+  max-width: var(--container-lg);
+}
+.arena-scope .max-w-md {
+  max-width: var(--container-md);
+}
+.arena-scope .max-w-sm {
+  max-width: var(--container-sm);
+}
+.arena-scope .max-w-xs {
+  max-width: var(--container-xs);
+}
+.arena-scope .min-w-0 {
+  min-width: 0px;
+}
+.arena-scope .min-w-\[160px\] {
+  min-width: 160px;
+}
+.arena-scope .min-w-\[180px\] {
+  min-width: 180px;
+}
+.arena-scope .min-w-\[520px\] {
+  min-width: 520px;
+}
+.arena-scope .flex-1 {
+  flex: 1;
+}
+.arena-scope .shrink-0 {
+  flex-shrink: 0;
+}
+.arena-scope .grow {
+  flex-grow: 1;
+}
+.arena-scope .-translate-x-1\/2 {
+  --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+  translate: var(--tw-translate-x) var(--tw-translate-y);
+}
+.arena-scope .-translate-y-1\/2 {
+  --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+  translate: var(--tw-translate-x) var(--tw-translate-y);
+}
+.arena-scope .transform {
+  transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+}
+.arena-scope .animate-slide-up {
+  animation: slide-up 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.arena-scope .animate-spin {
+  animation: var(--animate-spin);
+}
+.arena-scope .cursor-pointer {
+  cursor: pointer;
+}
+.arena-scope .resize {
+  resize: both;
+}
+.arena-scope .snap-x {
+  scroll-snap-type: x var(--tw-scroll-snap-strictness);
+}
+.arena-scope .snap-start {
+  scroll-snap-align: start;
+}
+.arena-scope .scroll-px-1 {
+  scroll-padding-inline: var(--spacing);
+}
+.arena-scope .list-decimal {
+  list-style-type: decimal;
+}
+.arena-scope .grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.arena-scope .grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.arena-scope .flex-col {
+  flex-direction: column;
+}
+.arena-scope .flex-wrap {
+  flex-wrap: wrap;
+}
+.arena-scope .place-items-center {
+  place-items: center;
+}
+.arena-scope .items-center {
+  align-items: center;
+}
+.arena-scope .items-end {
+  align-items: flex-end;
+}
+.arena-scope .items-start {
+  align-items: flex-start;
+}
+.arena-scope .justify-between {
+  justify-content: space-between;
+}
+.arena-scope .justify-center {
+  justify-content: center;
+}
+.arena-scope .justify-end {
+  justify-content: flex-end;
+}
+.arena-scope .gap-1 {
+  gap: var(--spacing);
+}
+.arena-scope .gap-1\.5 {
+  gap: calc(var(--spacing) * 1.5);
+}
+.arena-scope .gap-2 {
+  gap: calc(var(--spacing) * 2);
+}
+.arena-scope .gap-2\.5 {
+  gap: calc(var(--spacing) * 2.5);
+}
+.arena-scope .gap-3 {
+  gap: calc(var(--spacing) * 3);
+}
+.arena-scope .gap-4 {
+  gap: calc(var(--spacing) * 4);
+}
+.arena-scope :where(.space-y-0\.5 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(calc(var(--spacing) * 0.5) * var(--tw-space-y-reverse));
+  margin-block-end: calc(calc(var(--spacing) * 0.5) * calc(1 - var(--tw-space-y-reverse)));
+}
+.arena-scope :where(.space-y-1 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(var(--spacing) * var(--tw-space-y-reverse));
+  margin-block-end: calc(var(--spacing) * calc(1 - var(--tw-space-y-reverse)));
+}
+.arena-scope :where(.space-y-1\.5 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(calc(var(--spacing) * 1.5) * var(--tw-space-y-reverse));
+  margin-block-end: calc(calc(var(--spacing) * 1.5) * calc(1 - var(--tw-space-y-reverse)));
+}
+.arena-scope :where(.space-y-2 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+  margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+}
+.arena-scope :where(.space-y-2\.5 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(calc(var(--spacing) * 2.5) * var(--tw-space-y-reverse));
+  margin-block-end: calc(calc(var(--spacing) * 2.5) * calc(1 - var(--tw-space-y-reverse)));
+}
+.arena-scope :where(.space-y-3 > :not(:last-child)) {
+  --tw-space-y-reverse: 0;
+  margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+  margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+}
+.arena-scope :where(.divide-y > :not(:last-child)) {
+  --tw-divide-y-reverse: 0;
+  border-bottom-style: var(--tw-border-style);
+  border-top-style: var(--tw-border-style);
+  border-top-width: calc(1px * var(--tw-divide-y-reverse));
+  border-bottom-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+}
+.arena-scope :where(.divide-line > :not(:last-child)) {
+  border-color: var(--line);
+}
+.arena-scope .truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.arena-scope .overflow-auto {
+  overflow: auto;
+}
+.arena-scope .overflow-hidden {
+  overflow: hidden;
+}
+.arena-scope .overflow-x-auto {
+  overflow-x: auto;
+}
+.arena-scope .overflow-y-auto {
+  overflow-y: auto;
+}
+.arena-scope .rounded {
+  border-radius: 0.25rem;
+}
+.arena-scope .rounded-\[3px\] {
+  border-radius: 3px;
+}
+.arena-scope .rounded-\[4px\] {
+  border-radius: 4px;
+}
+.arena-scope .rounded-\[5px\] {
+  border-radius: 5px;
+}
+.arena-scope .rounded-\[6px\] {
+  border-radius: 6px;
+}
+.arena-scope .rounded-\[7px\] {
+  border-radius: 7px;
+}
+.arena-scope .rounded-\[8px\] {
+  border-radius: 8px;
+}
+.arena-scope .rounded-\[9px\] {
+  border-radius: 9px;
+}
+.arena-scope .rounded-\[10px\] {
+  border-radius: 10px;
+}
+.arena-scope .rounded-\[11px\] {
+  border-radius: 11px;
+}
+.arena-scope .rounded-\[12px\] {
+  border-radius: 12px;
+}
+.arena-scope .rounded-\[14px\] {
+  border-radius: 14px;
+}
+.arena-scope .rounded-\[16px\] {
+  border-radius: 16px;
+}
+.arena-scope .rounded-full {
+  border-radius: calc(infinity * 1px);
+}
+.arena-scope .rounded-lg {
+  border-radius: var(--radius-lg);
+}
+.arena-scope .rounded-md {
+  border-radius: var(--radius-md);
+}
+.arena-scope .rounded-xl {
+  border-radius: var(--radius-xl);
+}
+.arena-scope .rounded-t-2xl {
+  border-top-left-radius: var(--radius-2xl);
+  border-top-right-radius: var(--radius-2xl);
+}
+.arena-scope .rounded-t-\[3px\] {
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+}
+.arena-scope .border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.arena-scope .border-t {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 1px;
+}
+.arena-scope .border-b {
+  border-bottom-style: var(--tw-border-style);
+  border-bottom-width: 1px;
+}
+.arena-scope .border-l {
+  border-left-style: var(--tw-border-style);
+  border-left-width: 1px;
+}
+.arena-scope .border-dashed {
+  --tw-border-style: dashed;
+  border-style: dashed;
+}
+.arena-scope .border-danger {
+  border-color: var(--danger);
+}
+.arena-scope .border-danger\/25 {
+  border-color: var(--danger);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--danger) 25%, transparent);
+  }
+}
+.arena-scope .border-line {
+  border-color: var(--line);
+}
+.arena-scope .border-line-strong {
+  border-color: var(--line-strong);
+}
+.arena-scope .border-ok {
+  border-color: var(--ok);
+}
+.arena-scope .border-ok\/25 {
+  border-color: var(--ok);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--ok) 25%, transparent);
+  }
+}
+.arena-scope .border-primary {
+  border-color: var(--primary);
+}
+.arena-scope .border-primary\/30 {
+  border-color: var(--primary);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--primary) 30%, transparent);
+  }
+}
+.arena-scope .border-surface {
+  border-color: var(--surface);
+}
+.arena-scope .border-transparent {
+  border-color: transparent;
+}
+.arena-scope .border-warn\/25 {
+  border-color: var(--warn);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--warn) 25%, transparent);
+  }
+}
+.arena-scope .bg-\[\#0f141b\] {
+  background-color: #0f141b;
+}
+.arena-scope .bg-black\/25 {
+  background-color: color-mix(in srgb, #000 25%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-black) 25%, transparent);
+  }
+}
+.arena-scope .bg-danger {
+  background-color: var(--danger);
+}
+.arena-scope .bg-danger-soft {
+  background-color: var(--danger-soft);
+}
+.arena-scope .bg-ink {
+  background-color: var(--ink);
+}
+.arena-scope .bg-line-strong {
+  background-color: var(--line-strong);
+}
+.arena-scope .bg-ok {
+  background-color: var(--ok);
+}
+.arena-scope .bg-ok-soft {
+  background-color: var(--ok-soft);
+}
+.arena-scope .bg-primary {
+  background-color: var(--primary);
+}
+.arena-scope .bg-primary-soft {
+  background-color: var(--primary-soft);
+}
+.arena-scope .bg-primary-softer {
+  background-color: var(--primary-softer);
+}
+.arena-scope .bg-primary\/30 {
+  background-color: var(--primary);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--primary) 30%, transparent);
+  }
+}
+.arena-scope .bg-surface {
+  background-color: var(--surface);
+}
+.arena-scope .bg-surface-2 {
+  background-color: var(--surface-2);
+}
+.arena-scope .bg-surface-3 {
+  background-color: var(--surface-3);
+}
+.arena-scope .bg-surface\/95 {
+  background-color: var(--surface);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--surface) 95%, transparent);
+  }
+}
+.arena-scope .bg-transparent {
+  background-color: transparent;
+}
+.arena-scope .bg-violet {
+  background-color: var(--violet);
+}
+.arena-scope .bg-violet-soft {
+  background-color: var(--violet-soft);
+}
+.arena-scope .bg-warn {
+  background-color: var(--warn);
+}
+.arena-scope .bg-warn-soft {
+  background-color: var(--warn-soft);
+}
+.arena-scope .bg-white {
+  background-color: var(--color-white);
+}
+.arena-scope .p-0 {
+  padding: 0px;
+}
+.arena-scope .p-1 {
+  padding: var(--spacing);
+}
+.arena-scope .p-2 {
+  padding: calc(var(--spacing) * 2);
+}
+.arena-scope .p-2\.5 {
+  padding: calc(var(--spacing) * 2.5);
+}
+.arena-scope .p-3 {
+  padding: calc(var(--spacing) * 3);
+}
+.arena-scope .p-4 {
+  padding: calc(var(--spacing) * 4);
+}
+.arena-scope .p-5 {
+  padding: calc(var(--spacing) * 5);
+}
+.arena-scope .p-6 {
+  padding: calc(var(--spacing) * 6);
+}
+.arena-scope .px-1 {
+  padding-inline: var(--spacing);
+}
+.arena-scope .px-1\.5 {
+  padding-inline: calc(var(--spacing) * 1.5);
+}
+.arena-scope .px-2 {
+  padding-inline: calc(var(--spacing) * 2);
+}
+.arena-scope .px-2\.5 {
+  padding-inline: calc(var(--spacing) * 2.5);
+}
+.arena-scope .px-3 {
+  padding-inline: calc(var(--spacing) * 3);
+}
+.arena-scope .px-3\.5 {
+  padding-inline: calc(var(--spacing) * 3.5);
+}
+.arena-scope .px-4 {
+  padding-inline: calc(var(--spacing) * 4);
+}
+.arena-scope .px-6 {
+  padding-inline: calc(var(--spacing) * 6);
+}
+.arena-scope .py-0\.5 {
+  padding-block: calc(var(--spacing) * 0.5);
+}
+.arena-scope .py-1 {
+  padding-block: var(--spacing);
+}
+.arena-scope .py-1\.5 {
+  padding-block: calc(var(--spacing) * 1.5);
+}
+.arena-scope .py-2 {
+  padding-block: calc(var(--spacing) * 2);
+}
+.arena-scope .py-2\.5 {
+  padding-block: calc(var(--spacing) * 2.5);
+}
+.arena-scope .py-3 {
+  padding-block: calc(var(--spacing) * 3);
+}
+.arena-scope .py-3\.5 {
+  padding-block: calc(var(--spacing) * 3.5);
+}
+.arena-scope .py-4 {
+  padding-block: calc(var(--spacing) * 4);
+}
+.arena-scope .py-6 {
+  padding-block: calc(var(--spacing) * 6);
+}
+.arena-scope .py-8 {
+  padding-block: calc(var(--spacing) * 8);
+}
+.arena-scope .py-10 {
+  padding-block: calc(var(--spacing) * 10);
+}
+.arena-scope .py-px {
+  padding-block: 1px;
+}
+.arena-scope .pt-2\.5 {
+  padding-top: calc(var(--spacing) * 2.5);
+}
+.arena-scope .pt-3 {
+  padding-top: calc(var(--spacing) * 3);
+}
+.arena-scope .pt-\[8vh\] {
+  padding-top: 8vh;
+}
+.arena-scope .pl-4 {
+  padding-left: calc(var(--spacing) * 4);
+}
+.arena-scope .pl-7 {
+  padding-left: calc(var(--spacing) * 7);
+}
+.arena-scope .pl-8 {
+  padding-left: calc(var(--spacing) * 8);
+}
+.arena-scope .text-center {
+  text-align: center;
+}
+.arena-scope .text-left {
+  text-align: left;
+}
+.arena-scope .text-right {
+  text-align: right;
+}
+.arena-scope .align-middle {
+  vertical-align: middle;
+}
+.arena-scope .font-mono {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace;
+}
+.arena-scope .text-\[9\.5px\] {
+  font-size: 9.5px;
+}
+.arena-scope .text-\[9px\] {
+  font-size: 9px;
+}
+.arena-scope .text-\[10\.5px\] {
+  font-size: 10.5px;
+}
+.arena-scope .text-\[10px\] {
+  font-size: 10px;
+}
+.arena-scope .text-\[11\.5px\] {
+  font-size: 11.5px;
+}
+.arena-scope .text-\[11px\] {
+  font-size: 11px;
+}
+.arena-scope .text-\[12\.5px\] {
+  font-size: 12.5px;
+}
+.arena-scope .text-\[12px\] {
+  font-size: 12px;
+}
+.arena-scope .text-\[13\.5px\] {
+  font-size: 13.5px;
+}
+.arena-scope .text-\[13px\] {
+  font-size: 13px;
+}
+.arena-scope .text-\[14\.5px\] {
+  font-size: 14.5px;
+}
+.arena-scope .text-\[14px\] {
+  font-size: 14px;
+}
+.arena-scope .text-\[15px\] {
+  font-size: 15px;
+}
+.arena-scope .text-\[16px\] {
+  font-size: 16px;
+}
+.arena-scope .text-\[17px\] {
+  font-size: 17px;
+}
+.arena-scope .text-\[19px\] {
+  font-size: 19px;
+}
+.arena-scope .text-\[22px\] {
+  font-size: 22px;
+}
+.arena-scope .text-\[26px\] {
+  font-size: 26px;
+}
+.arena-scope .text-\[30px\] {
+  font-size: 30px;
+}
+.arena-scope .text-\[36px\] {
+  font-size: 36px;
+}
+.arena-scope .leading-\[1\.9\] {
+  --tw-leading: 1.9;
+  line-height: 1.9;
+}
+.arena-scope .leading-none {
+  --tw-leading: 1;
+  line-height: 1;
+}
+.arena-scope .leading-relaxed {
+  --tw-leading: var(--leading-relaxed);
+  line-height: var(--leading-relaxed);
+}
+.arena-scope .leading-snug {
+  --tw-leading: var(--leading-snug);
+  line-height: var(--leading-snug);
+}
+.arena-scope .leading-tight {
+  --tw-leading: var(--leading-tight);
+  line-height: var(--leading-tight);
+}
+.arena-scope .font-medium {
+  --tw-font-weight: var(--font-weight-medium);
+  font-weight: var(--font-weight-medium);
+}
+.arena-scope .font-semibold {
+  --tw-font-weight: var(--font-weight-semibold);
+  font-weight: var(--font-weight-semibold);
+}
+.arena-scope .tracking-tight {
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
+}
+.arena-scope .tracking-wide {
+  --tw-tracking: var(--tracking-wide);
+  letter-spacing: var(--tracking-wide);
+}
+.arena-scope .whitespace-nowrap {
+  white-space: nowrap;
+}
+.arena-scope .whitespace-pre-line {
+  white-space: pre-line;
+}
+.arena-scope .whitespace-pre-wrap {
+  white-space: pre-wrap;
+}
+.arena-scope .text-\[\#8fa6c0\] {
+  color: #8fa6c0;
+}
+.arena-scope .text-\[\#d7e3f0\] {
+  color: #d7e3f0;
+}
+.arena-scope .text-\[\#f2a1a1\] {
+  color: #f2a1a1;
+}
+.arena-scope .text-danger {
+  color: var(--danger);
+}
+.arena-scope .text-ink {
+  color: var(--ink);
+}
+.arena-scope .text-ink-2 {
+  color: var(--ink-2);
+}
+.arena-scope .text-ink-3 {
+  color: var(--ink-3);
+}
+.arena-scope .text-ok {
+  color: var(--ok);
+}
+.arena-scope .text-primary {
+  color: var(--primary);
+}
+.arena-scope .text-primary-ink {
+  color: var(--primary-ink);
+}
+.arena-scope .text-surface {
+  color: var(--surface);
+}
+.arena-scope .text-violet {
+  color: var(--violet);
+}
+.arena-scope .text-warn {
+  color: var(--warn);
+}
+.arena-scope .capitalize {
+  text-transform: capitalize;
+}
+.arena-scope .uppercase {
+  text-transform: uppercase;
+}
+.arena-scope .italic {
+  font-style: italic;
+}
+.arena-scope .ordinal {
+  --tw-ordinal: ordinal;
+  font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+}
+.arena-scope .tabular-nums {
+  --tw-numeric-spacing: tabular-nums;
+  font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+}
+.arena-scope .line-through {
+  text-decoration-line: line-through;
+}
+.arena-scope .underline {
+  text-decoration-line: underline;
+}
+.arena-scope .opacity-0 {
+  opacity: 0%;
+}
+.arena-scope .opacity-40 {
+  opacity: 40%;
+}
+.arena-scope .opacity-55 {
+  opacity: 55%;
+}
+.arena-scope .opacity-70 {
+  opacity: 70%;
+}
+.arena-scope .opacity-80 {
+  opacity: 80%;
+}
+.arena-scope .shadow-float {
+  --tw-shadow: var(--shadow-lg);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.arena-scope .shadow-sm {
+  --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.arena-scope .ring {
+  --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.arena-scope .ring-2 {
+  --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.arena-scope .ring-4 {
+  --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.arena-scope .ring-surface {
+  --tw-ring-color: var(--surface);
+}
+.arena-scope .outline {
+  outline-style: var(--tw-outline-style);
+  outline-width: 1px;
+}
+.arena-scope .blur {
+  --tw-blur: blur(8px);
+  filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+}
+.arena-scope .invert {
+  --tw-invert: invert(100%);
+  filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+}
+.arena-scope .filter {
+  filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+}
+.arena-scope .backdrop-blur-\[2px\] {
+  --tw-backdrop-blur: blur(2px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+  backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+}
+.arena-scope .backdrop-blur-\[3px\] {
+  --tw-backdrop-blur: blur(3px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+  backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+}
+.arena-scope .transition {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.arena-scope .transition-\[width\] {
+  transition-property: width;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.arena-scope .transition-all {
+  transition-property: all;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.arena-scope .transition-colors {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.arena-scope .transition-opacity {
+  transition-property: opacity;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.arena-scope .transition-shadow {
+  transition-property: box-shadow;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.arena-scope .transition-transform {
+  transition-property: transform, translate, scale, rotate;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.arena-scope .duration-500 {
+  --tw-duration: 500ms;
+  transition-duration: 500ms;
+}
+.arena-scope .ease-out {
+  --tw-ease: var(--ease-out);
+  transition-timing-function: var(--ease-out);
+}
+.arena-scope .outline-none {
+  --tw-outline-style: none;
+  outline-style: none;
+}
+@media (hover: hover) {
+  .arena-scope :is(:where(.group):hover .group-hover\:block) {
+    display: block;
+  }
+  .arena-scope :is(:where(.group):hover .group-hover\:text-primary-ink) {
+    color: var(--primary-ink);
+  }
+  .arena-scope :is(:where(.group):hover .group-hover\:opacity-100) {
+    opacity: 100%;
+  }
+}
+.arena-scope :is(:where(.group):focus-visible .group-focus-visible\:block) {
+  display: block;
+}
+.arena-scope .placeholder\:text-ink-3::placeholder {
+  color: var(--ink-3);
+}
+@media (hover: hover) {
+  .arena-scope .hover\:scale-110:hover {
+    --tw-scale-x: 110%;
+    --tw-scale-y: 110%;
+    --tw-scale-z: 110%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  .arena-scope .hover\:border-line:hover {
+    border-color: var(--line);
+  }
+  .arena-scope .hover\:border-primary:hover {
+    border-color: var(--primary);
+  }
+  .arena-scope .hover\:bg-primary-softer:hover {
+    background-color: var(--primary-softer);
+  }
+  .arena-scope .hover\:bg-surface-2:hover {
+    background-color: var(--surface-2);
+  }
+  .arena-scope .hover\:bg-surface-3:hover {
+    background-color: var(--surface-3);
+  }
+  .arena-scope .hover\:text-danger:hover {
+    color: var(--danger);
+  }
+  .arena-scope .hover\:text-ink:hover {
+    color: var(--ink);
+  }
+  .arena-scope .hover\:text-primary:hover {
+    color: var(--primary);
+  }
+  .arena-scope .hover\:text-primary-ink:hover {
+    color: var(--primary-ink);
+  }
+  .arena-scope .hover\:underline:hover {
+    text-decoration-line: underline;
+  }
+  .arena-scope .hover\:shadow-md:hover {
+    --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .arena-scope .hover\:brightness-95:hover {
+    --tw-brightness: brightness(95%);
+    filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+  }
+}
+.arena-scope .focus-visible\:scale-110:focus-visible {
+  --tw-scale-x: 110%;
+  --tw-scale-y: 110%;
+  --tw-scale-z: 110%;
+  scale: var(--tw-scale-x) var(--tw-scale-y);
+}
+.arena-scope .active\:brightness-90:active {
+  --tw-brightness: brightness(90%);
+  filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+}
+.arena-scope .disabled\:opacity-60:disabled {
+  opacity: 60%;
+}
+@media (width < 40rem) {
+  .arena-scope .max-sm\:h-9 {
+    height: calc(var(--spacing) * 9);
+  }
+  .arena-scope .max-sm\:w-9 {
+    width: calc(var(--spacing) * 9);
+  }
+}
+@media (width >= 40rem) {
+  .arena-scope .sm\:col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+  .arena-scope .sm\:h-\[600px\] {
+    height: 600px;
+  }
+  .arena-scope .sm\:w-20 {
+    width: calc(var(--spacing) * 20);
+  }
+  .arena-scope .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .arena-scope .sm\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .arena-scope .sm\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .arena-scope .sm\:grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .arena-scope .sm\:flex-row {
+    flex-direction: row;
+  }
+  .arena-scope .sm\:items-center {
+    align-items: center;
+  }
+  .arena-scope .sm\:items-end {
+    align-items: flex-end;
+  }
+  .arena-scope .sm\:justify-between {
+    justify-content: space-between;
+  }
+  .arena-scope .sm\:self-end {
+    align-self: flex-end;
+  }
+  .arena-scope .sm\:rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .arena-scope .sm\:p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .arena-scope .sm\:p-6 {
+    padding: calc(var(--spacing) * 6);
+  }
+  .arena-scope .sm\:px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .arena-scope .sm\:pt-\[12vh\] {
+    padding-top: 12vh;
+  }
+  .arena-scope .sm\:text-\[25px\] {
+    font-size: 25px;
+  }
+}
+@media (width >= 48rem) {
+  .arena-scope .md\:right-4 {
+    right: calc(var(--spacing) * 4);
+  }
+  .arena-scope .md\:bottom-4 {
+    bottom: calc(var(--spacing) * 4);
+  }
+  .arena-scope .md\:left-auto {
+    left: auto;
+  }
+  .arena-scope .md\:translate-x-0 {
+    --tw-translate-x: 0px;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .arena-scope .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (width >= 64rem) {
+  .arena-scope .lg\:col-span-3 {
+    grid-column: span 3 / span 3;
+  }
+  .arena-scope .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .arena-scope .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .arena-scope .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .arena-scope .lg\:grid-cols-\[1\.2fr_1fr\] {
+    grid-template-columns: 1.2fr 1fr;
+  }
+  .arena-scope .lg\:grid-cols-\[1\.3fr_1fr\] {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .arena-scope .lg\:grid-cols-\[1\.4fr_1fr\] {
+    grid-template-columns: 1.4fr 1fr;
+  }
+  .arena-scope .lg\:grid-cols-\[1\.5fr_1fr\] {
+    grid-template-columns: 1.5fr 1fr;
+  }
+  .arena-scope .lg\:grid-cols-\[1\.6fr_1fr\] {
+    grid-template-columns: 1.6fr 1fr;
+  }
+  .arena-scope .lg\:grid-cols-\[1\.15fr_1fr\] {
+    grid-template-columns: 1.15fr 1fr;
+  }
+  .arena-scope .lg\:grid-cols-\[1\.45fr_1fr\] {
+    grid-template-columns: 1.45fr 1fr;
+  }
+  .arena-scope .lg\:grid-cols-\[1fr_330px\] {
+    grid-template-columns: 1fr 330px;
+  }
+}
+@media (width >= 80rem) {
+  .arena-scope .xl\:grid-cols-7 {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+}
+.arena-scope .\[\&_svg\]\:\!bg-transparent svg {
+  background-color: transparent !important;
+}
+.arena-scope {
+  color-scheme: light;
+  --canvas: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f7f9fc;
+  --surface-3: #eef2f8;
+  --line: #e8edf4;
+  --line-strong: #d6dfea;
+  --ink: #1a2230;
+  --ink-2: #4a5568;
+  --ink-3: #606d80;
+  --primary: #4576c2;
+  --primary-soft: #e8effb;
+  --primary-bright: #5b8dd6;
+  --primary-softer: #f3f7fd;
+  --primary-ink: #2f5e9e;
+  --ok: #1f7d54;
+  --ok-soft: #e7f6ef;
+  --warn: #8f6412;
+  --warn-soft: #fdf4e3;
+  --danger: #b93b3b;
+  --danger-soft: #fdeeee;
+  --violet: #6a5bc4;
+  --violet-soft: #f0eefb;
+  --shadow-sm: 0 1px 2px rgba(20, 32, 50, 0.05);
+  --shadow-md: 0 2px 10px rgba(20, 32, 50, 0.06), 0 1px 2px rgba(20, 32, 50, 0.04);
+  --shadow-lg: 0 18px 50px -12px rgba(20, 32, 50, 0.18), 0 2px 8px rgba(20, 32, 50, 0.05);
+  --radius: 14px;
+}
+.arena-scope.dark {
+  color-scheme: dark;
+  --canvas: #0e1218;
+  --surface: #151b23;
+  --surface-2: #1a212b;
+  --surface-3: #212a36;
+  --line: #242e3b;
+  --line-strong: #32404f;
+  --ink: #e9eef5;
+  --ink-2: #b3bfce;
+  --ink-3: #8695a8;
+  --primary: #7fa9e0;
+  --primary-soft: #1c2a3d;
+  --primary-bright: #7fa9e0;
+  --primary-softer: #17202c;
+  --primary-ink: #a9c8ee;
+  --ok: #56c294;
+  --ok-soft: #14291f;
+  --warn: #dfae55;
+  --warn-soft: #2a2314;
+  --danger: #e28585;
+  --danger-soft: #2b1719;
+  --violet: #a294e8;
+  --violet-soft: #201d33;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 60px -12px rgba(0, 0, 0, 0.6);
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes shimmer {
+  from {
+    background-position: -200% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+.arena-scope * {
+    -webkit-tap-highlight-color: transparent;
+  }
+.arena-scope, .arena-scope, .arena-scope {
+    height: 100%;
+  }
+.arena-scope {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior-y: none;
+  }
+.arena-scope h1, .arena-scope h2, .arena-scope h3, .arena-scope h4 {
+    letter-spacing: -0.018em;
+    font-weight: 600;
+    color: var(--ink);
+  }
+.arena-scope ::selection {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+  }
+.arena-scope :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+.arena-scope input, .arena-scope textarea, .arena-scope select, .arena-scope button {
+    font: inherit;
+    color: inherit;
+  }
+.arena-scope input[type='range'] {
+    accent-color: var(--primary);
+  }
+.arena-scope ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+.arena-scope ::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+.arena-scope ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+.arena-scope kbd {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 5px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    color: var(--ink-2);
+  }
+.arena-scope .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+.arena-scope .card-hover {
+    transition: box-shadow 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+  }
+.arena-scope .card-hover:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--line-strong);
+  }
+.arena-scope .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    height: 36px;
+    padding: 0 0.85rem;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 500;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, transform 0.12s ease, color 0.15s ease;
+    white-space: nowrap;
+    cursor: pointer;
+    user-select: none;
+  }
+.arena-scope .btn:active:not(:disabled) {
+    transform: translateY(0.5px);
+  }
+.arena-scope .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+.arena-scope .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: var(--shadow-sm);
+  }
+.arena-scope.dark .btn-primary {
+    color: #0d1420;
+  }
+.arena-scope .btn-primary:hover:not(:disabled) {
+    filter: brightness(0.96);
+  }
+.arena-scope .btn-soft {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+    border-color: transparent;
+  }
+.arena-scope .btn-soft:hover:not(:disabled) {
+    background: var(--primary-soft);
+    filter: brightness(0.97);
+  }
+.arena-scope .btn-ghost {
+    background: transparent;
+    color: var(--ink-2);
+    border-color: transparent;
+  }
+.arena-scope .btn-ghost:hover:not(:disabled) {
+    background: var(--surface-3);
+    color: var(--ink);
+  }
+.arena-scope .btn-outline {
+    background: var(--surface);
+    border-color: var(--line-strong);
+    color: var(--ink);
+  }
+.arena-scope .btn-outline:hover:not(:disabled) {
+    background: var(--surface-2);
+  }
+.arena-scope .btn-danger {
+    background: var(--danger-soft);
+    color: var(--danger);
+  }
+.arena-scope .btn-danger:hover:not(:disabled) {
+    filter: brightness(0.97);
+  }
+.arena-scope .btn-sm {
+    height: 30px;
+    font-size: 12.5px;
+    padding: 0 0.65rem;
+    border-radius: 8px;
+  }
+.arena-scope .btn-lg {
+    height: 42px;
+    font-size: 14.5px;
+    padding: 0 1.15rem;
+    border-radius: 11px;
+  }
+.arena-scope .btn-icon {
+    width: 34px;
+    padding: 0;
+  }
+.arena-scope .btn-icon.btn-sm {
+    width: 28px;
+  }
+.arena-scope .input {
+    width: 100%;
+    height: 36px;
+    padding: 0 0.7rem;
+    border-radius: 9px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    font-size: 13.5px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+.arena-scope .input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-soft);
+  }
+.arena-scope .input::placeholder {
+    color: var(--ink-3);
+  }
+.arena-scope textarea.input {
+    height: auto;
+    padding: 0.5rem 0.7rem;
+    line-height: 1.5;
+    resize: vertical;
+  }
+.arena-scope select.input {
+    padding-right: 1.7rem;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2378859a' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.6rem center;
+  }
+.arena-scope .label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink-2);
+    margin-bottom: 0.3rem;
+  }
+.arena-scope .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    height: 24px;
+    padding: 0 0.55rem;
+    border-radius: 7px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-3);
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+.arena-scope .chip-primary {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+  }
+.arena-scope .chip-ok {
+    background: var(--ok-soft);
+    color: var(--ok);
+  }
+.arena-scope .chip-warn {
+    background: var(--warn-soft);
+    color: var(--warn);
+  }
+.arena-scope .chip-danger {
+    background: var(--danger-soft);
+    color: var(--danger);
+  }
+.arena-scope .chip-violet {
+    background: var(--violet-soft);
+    color: var(--violet);
+  }
+.arena-scope .divider {
+    height: 1px;
+    background: var(--line);
+  }
+.arena-scope .section-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+  }
+.arena-scope .prose-studyx {
+    color: var(--ink-2);
+    line-height: 1.65;
+  }
+.arena-scope .prose-studyx h1, .arena-scope .prose-studyx h2, .arena-scope .prose-studyx h3 {
+    color: var(--ink);
+    margin: 1.1em 0 0.45em;
+  }
+.arena-scope .prose-studyx p {
+    margin: 0.55em 0;
+  }
+.arena-scope .prose-studyx ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin: 0.5em 0;
+  }
+.arena-scope .prose-studyx ol {
+    list-style: decimal;
+    padding-left: 1.25rem;
+    margin: 0.5em 0;
+  }
+.arena-scope .prose-studyx code {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+    background: var(--surface-3);
+    padding: 0.1em 0.35em;
+    border-radius: 5px;
+  }
+.arena-scope .scroll-area {
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    scroll-padding-bottom: 88px;
+    scroll-padding-top: 12px;
+  }
+.arena-scope .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+.arena-scope .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+.arena-scope .grid > *, .arena-scope .flex > * {
+    min-width: 0;
+  }
+.arena-scope .overflow-x-auto {
+    overscroll-behavior-x: contain;
+  }
+.arena-scope .checkbox-btn {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    margin: -14px -14px -14px -14px;
+  }
+.arena-scope .checkbox-box {
+    display: grid;
+    place-items: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid var(--line-strong);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+.arena-scope .checkbox-btn:hover .checkbox-box {
+    border-color: var(--primary);
+  }
+@media (max-width: 640px) {
+    .arena-scope .btn {
+      min-height: 40px;
+    }
+    .arena-scope button[role='tab'] {
+      min-height: 34px;
+    }
+    .arena-scope .chip {
+      height: 32px;
+      padding: 0 0.7rem;
+    }
+  }
+@media (pointer: coarse) {
+    .arena-scope .icon-btn {
+      padding: 0.4rem;
+      margin: -0.4rem;
+    }
+  }
+.arena-scope .skeleton {
+    background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface-3) 37%, var(--surface-2) 63%);
+    background-size: 200% 100%;
+    animation: var(--animate-shimmer);
+    border-radius: 8px;
+  }
+.arena-scope .katex {
+    font-size: 1.02em;
+  }
+.arena-scope .katex-display {
+    max-width: 100%;
+    margin: 0.6em 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2px 0;
+  }
+@media (prefers-reduced-motion: reduce) {
+  .arena-scope *, .arena-scope *::before, .arena-scope *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+@media print {
+  .arena-scope .no-print {
+    display: none !important;
+  }
+  .arena-scope {
+    background: #fff;
+    color: #000;
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scroll-snap-strictness {
+  syntax: "*";
+  inherits: false;
+  initial-value: proximity;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ease {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    .arena-scope *, .arena-scope ::before, .arena-scope ::after, .arena-scope ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-scroll-snap-strictness: proximity;
+      --tw-space-y-reverse: 0;
+      --tw-divide-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-ordinal: initial;
+      --tw-slashed-zero: initial;
+      --tw-numeric-figure: initial;
+      --tw-numeric-spacing: initial;
+      --tw-numeric-fraction: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-outline-style: solid;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-duration: initial;
+      --tw-ease: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+    }
+  }

@@ -1,0 +1,2 @@
+let py:any;
+self.onmessage=async(e)=>{try{if(!py){const url='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.mjs';const module=await import(/* @vite-ignore */ url);py=await module.loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/',stdout:(s:string)=>self.postMessage({line:s}),stderr:(s:string)=>self.postMessage({line:s})});}const value=await py.runPythonAsync(e.data.code);self.postMessage({done:true,value:value===undefined?'':String(value)});}catch(err:any){self.postMessage({error:err.message});}};

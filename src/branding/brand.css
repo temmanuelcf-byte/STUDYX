@@ -1,0 +1,3 @@
+.studyx-brand-mark{display:block;width:44px;height:44px;object-fit:contain;flex-shrink:0;border-radius:24%;background:#fff;box-shadow:0 2px 8px #001c401a}.public-brand>.studyx-brand-mark{width:48px;height:48px}.mini-brand>.studyx-brand-mark{width:28px;height:28px;border-radius:7px}.brand .brand-x,.public-brand b{color:#0089ed}.compact .brand>.studyx-brand-mark{width:40px;height:40px}.app-sidebar .brand{gap:11px}.auth-story .studyx-brand-mark{box-shadow:0 3px 16px #0002}@media(max-width:650px){.public-brand>.studyx-brand-mark{width:38px;height:38px}}
+
+.public-page .public-brand b,.auth-page .public-brand b{color:#0089ed}

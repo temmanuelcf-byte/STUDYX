@@ -1,0 +1,3 @@
+import test from'node:test';import assert from'node:assert/strict';import{readerComfort,DEFAULT_COMFORT}from'../src/reader/comfort.mjs';
+test('Lecteur : ancien profil et données invalides reçoivent les valeurs prévues',()=>{assert.deepEqual(readerComfort(null),DEFAULT_COMFORT);assert.deepEqual(readerComfort({size:NaN,font:'script',leading:99,night:'oui'}),DEFAULT_COMFORT)});
+test('Lecteur : les limites de taille et les choix de lecture sont conservés',()=>{assert.equal(readerComfort({size:100}).size,26);assert.equal(readerComfort({size:-1}).size,14);assert.deepEqual(readerComfort({size:20,font:'sans',leading:2.1,night:true}),{size:20,font:'sans',leading:2.1,night:true})});

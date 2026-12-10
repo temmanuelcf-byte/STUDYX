@@ -1,0 +1,5 @@
+fastapi==0.128.8
+uvicorn==0.39.0
+pronotepy==2.15.7
+requests==2.32.5
+tzdata==2025.3

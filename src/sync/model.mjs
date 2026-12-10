@@ -1,0 +1,6 @@
+export const ROOT_FOLDER='1NnFlHEOoINNyxFHGW4IQOGGqS2ZRAn-2';
+const fold=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const subjects=[['math',/\b(math|maths|mathematiques)\b/],['pc',/\b(physique|chimie|spc)\b/],['hg',/\b(histoire|geographie|histoire geo)\b/],['svt',/\b(svt|sciences vie terre)\b/],['ses',/\bses\b/],['snt',/\bsnt\b/],['fr',/\b(francais|francais litterature)\b/],['en',/\b(anglais|english)\b/],['zh',/\b(chinois|chinese)\b/],['es',/\b(espagnol|spanish)\b/],['emc',/\bemc\b/],['eps',/\b(eps|sport)\b/]];
+export function classifyDrive(path,name){let at=-1,subject='other';for(let i=0;i<path.length;i++){const match=subjects.find(([,re])=>re.test(fold(path[i])));if(match){subject=match[0];at=i;break}}return{subject,chapter:path.slice(at+1).join(' / '),folderPath:path.join(' / '),title:String(name||'Document').replace(/\.pdf$/i,'')}}
+export function sameVersion(book,item){return !!book&&book.drive?.versionKey===item.versionKey}
+export function snapshotPlan(books,items){const known=new Map(books.filter(b=>b.drive).map(b=>[b.drive.key,b]));return items.map(item=>({item,book:known.get(item.key),download:item.cached&&!item.remoteDeleted&&!sameVersion(known.get(item.key),item)}))}
