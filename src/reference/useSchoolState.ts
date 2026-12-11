@@ -1,0 +1,1 @@
+import{useEffect,useState}from'react';import{store}from'../legacy/core/store.js';export function useSchoolState(){const[,tick]=useState(0);useEffect(()=>{const off=store.on(()=>tick(n=>n+1));const day=()=>tick(n=>n+1);window.addEventListener('studyx:daychange',day);return()=>{off();window.removeEventListener('studyx:daychange',day)}},[]);return store.state}

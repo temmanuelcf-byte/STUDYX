@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {presets,appearanceSettings} from '../src/appearance/presets.mjs';
+test('Les dix palettes ont une identité unique et des couleurs valides',()=>{assert.equal(presets.length,10);assert.equal(new Set(presets.map(p=>p.id)).size,10);for(const p of presets)for(const key of ['accent','start','end'])assert.match(p[key],/^#[0-9a-f]{6}$/i)});
+test('Les anciens profils ont des réglages par défaut sûrs',()=>{assert.deepEqual(appearanceSettings(),{preset:'ocean',glass:18,radius:22,wallpaper:false})});
+test('Les préférences importées sont bornées',()=>{assert.deepEqual(appearanceSettings({preset:'inconnu',glass:Infinity,radius:-200,wallpaper:'oui'}),{preset:'ocean',glass:18,radius:12,wallpaper:false});assert.equal(appearanceSettings({glass:500,radius:100}).glass,30)});

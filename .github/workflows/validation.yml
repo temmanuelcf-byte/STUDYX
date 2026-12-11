@@ -1,0 +1,23 @@
+name: Validation STUDYX (manuelle)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: studyx-validation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Utiliser le navigateur de test installé
+        run: echo "CHROME_PATH=$(node --input-type=module -e 'import {chromium} from "playwright"; process.stdout.write(chromium.executablePath())')" >> "$GITHUB_ENV"
+      - run: npm run verify:local

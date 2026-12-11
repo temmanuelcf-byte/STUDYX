@@ -1,0 +1,2 @@
+import{subjectId}from'./model.mjs';
+export function compactSubject(value){const text=String(value||'Cours'),id=subjectId(text),n=text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();if(id==='eps'||/^e p s$/.test(n))return'EPS';if(id==='svt'||/^s v t$/.test(n))return'SVT';if(id==='snt'||/^s n t$/.test(n))return'SNT';if(id==='pc'||/^(spc|s p c|sciences? physiques?)\b/.test(n))return'SPC';if(id==='hg')return'HistoireGéo';return text;}

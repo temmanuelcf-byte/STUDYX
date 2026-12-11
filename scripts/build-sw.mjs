@@ -1,0 +1,21 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
+const files=walk('dist').filter(f=>!/(?:sw\.js|offline-manifest\.json|_headers|_redirects)$/.test(f)&&!f.endsWith('.map')).sort();
+const urls=files.map(f=>'/'+f.replace(/^dist\//,''));
+const html=fs.readFileSync('dist/index.html','utf8');
+const core=[...new Set(['/','/index.html','/manifest.webmanifest',...urls.filter(u=>u.startsWith('/icons/')),...Array.from(html.matchAll(/(?:src|href)="(\/assets\/[^" ]+)"/g),m=>m[1])])];
+const version=files.reduce((hash,f)=>hash.update(f).update(fs.readFileSync(f)),crypto.createHash('sha256')).digest('hex').slice(0,12);
+const optional=urls.filter(f=>!core.includes(f));
+fs.writeFileSync('dist/offline-manifest.json',JSON.stringify({version,core,resources:optional}));
+const sw=`const CACHE='studyx-${version}';const CORE=${JSON.stringify(core)};const ALLOWED=new Set(${JSON.stringify([...urls,'/offline-manifest.json'])});
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE))));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('studyx-')&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
+self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')self.skipWaiting();});
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.search||e.request.headers.has('authorization')||e.request.headers.has('range'))return;
+ if(e.request.mode==='navigate'){if(u.pathname!=='/'&&u.pathname!=='/index.html')return;e.respondWith(caches.open(CACHE).then(async c=>(await c.match('/index.html'))||fetch(e.request)));return;}
+ if(!ALLOWED.has(u.pathname))return;
+ e.respondWith(caches.open(CACHE).then(async c=>{const hit=await c.match(e.request,{ignoreVary:true});if(hit)return hit;const response=await fetch(e.request);if(response.ok&&response.type==='basic'&&!/no-store|private/i.test(response.headers.get('cache-control')||'')){await c.put(e.request,response.clone());}return response;}));});`;
+fs.writeFileSync('dist/sw.js',sw);
+fs.writeFileSync('dist/_redirects','/* /index.html 200\n');
+fs.writeFileSync('dist/_headers','/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Referrer-Policy: strict-origin-when-cross-origin\n/sw.js\n  Cache-Control: no-cache\n/index.html\n  Cache-Control: no-cache\n/manifest.webmanifest\n  Content-Type: application/manifest+json\n  Cache-Control: no-cache\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n');
+console.log('PWA '+version+': '+core.length+' ressources essentielles ; '+optional.length+' ressources facultatives.');

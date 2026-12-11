@@ -1,0 +1,418 @@
+@import 'tailwindcss/theme.css';
+@import 'tailwindcss/utilities.css';
+@source './modules';
+@source './shared';
+@source './Arena.tsx';
+
+/* ------------------------------------------------------------------
+   STUDYX Design System — fond blanc, bleu pastel, gris clair
+   Tokens sémantiques exposés à Tailwind via @theme inline.
+   ------------------------------------------------------------------ */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --canvas: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f7f9fc;
+  --surface-3: #eef2f8;
+  --line: #e8edf4;
+  --line-strong: #d6dfea;
+  --ink: #1a2230;
+  --ink-2: #4a5568;
+  --ink-3: #606d80;
+  --primary: #4576c2;
+  --primary-soft: #e8effb;
+  --primary-bright: #5b8dd6;
+  --primary-softer: #f3f7fd;
+  --primary-ink: #2f5e9e;
+  --ok: #1f7d54;
+  --ok-soft: #e7f6ef;
+  --warn: #8f6412;
+  --warn-soft: #fdf4e3;
+  --danger: #b93b3b;
+  --danger-soft: #fdeeee;
+  --violet: #6a5bc4;
+  --violet-soft: #f0eefb;
+  --shadow-sm: 0 1px 2px rgba(20, 32, 50, 0.05);
+  --shadow-md: 0 2px 10px rgba(20, 32, 50, 0.06), 0 1px 2px rgba(20, 32, 50, 0.04);
+  --shadow-lg: 0 18px 50px -12px rgba(20, 32, 50, 0.18), 0 2px 8px rgba(20, 32, 50, 0.05);
+  --radius: 14px;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: #0e1218;
+  --surface: #151b23;
+  --surface-2: #1a212b;
+  --surface-3: #212a36;
+  --line: #242e3b;
+  --line-strong: #32404f;
+  --ink: #e9eef5;
+  --ink-2: #b3bfce;
+  --ink-3: #8695a8;
+  --primary: #7fa9e0;
+  --primary-soft: #1c2a3d;
+  --primary-bright: #7fa9e0;
+  --primary-softer: #17202c;
+  --primary-ink: #a9c8ee;
+  --ok: #56c294;
+  --ok-soft: #14291f;
+  --warn: #dfae55;
+  --warn-soft: #2a2314;
+  --danger: #e28585;
+  --danger-soft: #2b1719;
+  --violet: #a294e8;
+  --violet-soft: #201d33;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 60px -12px rgba(0, 0, 0, 0.6);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-primary: var(--primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-softer: var(--primary-softer);
+  --color-primary-ink: var(--primary-ink);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-violet: var(--violet);
+  --color-violet-soft: var(--violet-soft);
+
+  --radius-card: 14px;
+  --shadow-card: var(--shadow-md);
+  --shadow-float: var(--shadow-lg);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  --animate-fade-in: fade-in 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-slide-up: slide-up 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-pop: pop 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-shimmer: shimmer 1.4s linear infinite;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior-y: none;
+  }
+  h1, h2, h3, h4 {
+    letter-spacing: -0.018em;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  ::selection {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  input, textarea, select, button {
+    font: inherit;
+    color: inherit;
+  }
+  input[type='range'] {
+    accent-color: var(--primary);
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  kbd {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 5px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    color: var(--ink-2);
+  }
+}
+
+@layer components {
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+  .card-hover {
+    transition: box-shadow 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+  }
+  .card-hover:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--line-strong);
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    height: 36px;
+    padding: 0 0.85rem;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 500;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease,
+      transform 0.12s ease, color 0.15s ease;
+    white-space: nowrap;
+    cursor: pointer;
+    user-select: none;
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(0.5px);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: var(--shadow-sm);
+  }
+  .dark .btn-primary { color: #0d1420; }
+  .btn-primary:hover:not(:disabled) { filter: brightness(0.96); }
+  .btn-soft {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+    border-color: transparent;
+  }
+  .btn-soft:hover:not(:disabled) { background: var(--primary-soft); filter: brightness(0.97); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink-2);
+    border-color: transparent;
+  }
+  .btn-ghost:hover:not(:disabled) {
+    background: var(--surface-3);
+    color: var(--ink);
+  }
+  .btn-outline {
+    background: var(--surface);
+    border-color: var(--line-strong);
+    color: var(--ink);
+  }
+  .btn-outline:hover:not(:disabled) {
+    background: var(--surface-2);
+  }
+  .btn-danger {
+    background: var(--danger-soft);
+    color: var(--danger);
+  }
+  .btn-danger:hover:not(:disabled) { filter: brightness(0.97); }
+  .btn-sm { height: 30px; font-size: 12.5px; padding: 0 0.65rem; border-radius: 8px; }
+  .btn-lg { height: 42px; font-size: 14.5px; padding: 0 1.15rem; border-radius: 11px; }
+  .btn-icon { width: 34px; padding: 0; }
+  .btn-icon.btn-sm { width: 28px; }
+
+  .input {
+    width: 100%;
+    height: 36px;
+    padding: 0 0.7rem;
+    border-radius: 9px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    font-size: 13.5px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-soft);
+  }
+  .input::placeholder { color: var(--ink-3); }
+  textarea.input { height: auto; padding: 0.5rem 0.7rem; line-height: 1.5; resize: vertical; }
+  select.input { padding-right: 1.7rem; appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2378859a' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.6rem center;
+  }
+  .label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink-2);
+    margin-bottom: 0.3rem;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    height: 24px;
+    padding: 0 0.55rem;
+    border-radius: 7px;
+    font-size: 11.5px;
+    font-weight: 500;
+    background: var(--surface-3);
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .chip-primary { background: var(--primary-soft); color: var(--primary-ink); }
+  .chip-ok { background: var(--ok-soft); color: var(--ok); }
+  .chip-warn { background: var(--warn-soft); color: var(--warn); }
+  .chip-danger { background: var(--danger-soft); color: var(--danger); }
+  .chip-violet { background: var(--violet-soft); color: var(--violet); }
+  .divider { height: 1px; background: var(--line); }
+  .section-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+  }
+  .prose-studyx { color: var(--ink-2); line-height: 1.65; }
+  .prose-studyx h1, .prose-studyx h2, .prose-studyx h3 { color: var(--ink); margin: 1.1em 0 0.45em; }
+  .prose-studyx p { margin: 0.55em 0; }
+  .prose-studyx ul { list-style: disc; padding-left: 1.25rem; margin: 0.5em 0; }
+  .prose-studyx ol { list-style: decimal; padding-left: 1.25rem; margin: 0.5em 0; }
+  .prose-studyx code {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+    background: var(--surface-3);
+    padding: 0.1em 0.35em;
+    border-radius: 5px;
+  }
+  .scroll-area {
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    /* La navigation mobile est fixe en bas : tout défilement programmé
+       (scrollIntoView, ancre, focus clavier) doit laisser cette hauteur libre,
+       sinon l'élément visé se retrouve caché sous la barre. */
+    scroll-padding-bottom: 88px;
+    scroll-padding-top: 12px;
+  }
+  .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  /* Un enfant de grille doit pouvoir rétrécir, sinon une longue chaîne force
+     la colonne (et donc la carte) à s'élargir indéfiniment. */
+  .grid > *, .flex > * { min-width: 0; }
+  /* Défilement horizontal contenu (onglets, tableaux) sur mobile. */
+  .overflow-x-auto { overscroll-behavior-x: contain; }
+
+  /* Case à cocher : le visuel reste 16 px, mais le bouton lui-même mesure 44 px
+     et n'occupe que 16 px de place grâce aux marges négatives. Un pseudo-élément
+     ne suffit pas : les frères suivants intercepteraient le toucher. */
+  .checkbox-btn {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    margin: -14px -14px -14px -14px;
+  }
+  .checkbox-box {
+    display: grid;
+    place-items: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid var(--line-strong);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .checkbox-btn:hover .checkbox-box { border-color: var(--primary); }
+
+  /* Zones tactiles : sur mobile, aucune cible interactive sous 36 px de haut. */
+  @media (max-width: 640px) {
+    .btn { min-height: 40px; }
+    button[role='tab'] { min-height: 34px; }
+    .chip { height: 32px; padding: 0 0.7rem; }
+  }
+  @media (pointer: coarse) {
+    /* Icônes de suppression / action discrètes : cible élargie. */
+    .icon-btn { padding: 0.4rem; margin: -0.4rem; }
+  }
+  .skeleton {
+    background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface-3) 37%, var(--surface-2) 63%);
+    background-size: 200% 100%;
+    animation: var(--animate-shimmer);
+    border-radius: 8px;
+  }
+  .katex { font-size: 1.02em; }
+  /* KaTeX peut produire des formules plus larges que leur conteneur : on ne laisse
+     jamais une formule étirer une carte (bug constaté : carte de 6174 px de large).
+     On agit sur le conteneur, jamais sur les éléments internes de KaTeX
+     (`.vlist`, svg de racine…), qui dépendent de leur `display` d'origine. */
+  .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2px 0;
+    max-width: 100%;
+  }
+  .katex-display { margin: 0.6em 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+}

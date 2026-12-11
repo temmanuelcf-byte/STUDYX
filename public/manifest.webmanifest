@@ -1,0 +1,56 @@
+{
+  "id": "/",
+  "name": "STUDYX",
+  "short_name": "STUDYX",
+  "description": "Cours, bibliothèque, révisions et cahiers personnels, avec accès hors connexion aux contenus préparés.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080C1C",
+  "theme_color": "#080C1C",
+  "icons": [
+    {
+      "src": "/icons/studyx-logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/studyx-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/studyx-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/studyx-favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Bibliothèque",
+      "url": "/#/bibliotheque"
+    },
+    {
+      "name": "Emploi du temps",
+      "url": "/#/emploi-du-temps"
+    },
+    {
+      "name": "Réviser",
+      "url": "/#/qcm"
+    }
+  ],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ]
+}
