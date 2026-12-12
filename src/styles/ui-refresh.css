@@ -12,9 +12,9 @@
 [data-theme="apple-light"] { color-scheme: light; }
 
 body {
-  font-size: 16px;
+  font-size: calc(16px * var(--scale, 1));
   line-height: 1.55;
-  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--font-sans, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
 }
 
 button:focus-visible,
@@ -225,4 +225,137 @@ select:focus-visible {
   .primary,
   .secondary,
   .subject-card { transition: none !important; }
+}
+
+/* Keep the older learning views and newer modules on the same design system. */
+.legacy-content,
+.arena-scope,
+.module-page,
+.learning-page,
+.pronote-page {
+  font-size: calc(16px * var(--scale, 1));
+  line-height: 1.55;
+}
+
+.legacy-content>.view,
+.legacy-content .view {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.legacy-content .page-t,
+.legacy-content .view .page-h,
+.feature-header h1,
+.ref-page-header h1 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+
+.legacy-content .page-s,
+.legacy-content .tiny {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.legacy-content .card {
+  border-radius: 18px;
+  border-color: var(--border-strong);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--bg) 30%, transparent);
+}
+
+.legacy-content .btn,
+.arena-scope .btn {
+  min-height: 42px;
+  height: auto;
+  padding: 9px 14px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.legacy-content input:not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+.legacy-content select,
+.legacy-content textarea,
+.arena-scope input:not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+.arena-scope select,
+.arena-scope textarea,
+.module-page input:not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+.module-page select,
+.module-page textarea {
+  min-height: 44px;
+  border-radius: 11px;
+  font-size: 15px;
+}
+
+.legacy-content textarea,
+.arena-scope textarea,
+.module-page textarea { padding: 12px 14px; }
+
+.legacy-content .toolbar,
+.feature-header .toolbar,
+.pronote-page .toolbar,
+.learning-page .toolbar {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.legacy-content .row,
+.legacy-content .view .grid-auto { gap: 14px; }
+
+.app-sidebar nav a,
+.sidebar-bottom>a,
+.search-nav,
+.top-icon,
+.ref-top-search,
+.ref-top-profile,
+.mobile-bottom a,
+.mobile-bottom button {
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.app-sidebar nav a:hover,
+.sidebar-bottom>a:hover,
+.mobile-bottom a:hover,
+.mobile-bottom button:hover {
+  background: color-mix(in srgb, var(--accent) 9%, var(--card));
+  color: var(--text);
+}
+
+.app-sidebar nav a.active { font-weight: 650; }
+.mobile-bottom .active { color: var(--accent); }
+
+.page-back {
+  min-height: 44px;
+  margin-bottom: 20px;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.page-back button {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--card);
+}
+
+.loading-grid div {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: linear-gradient(100deg, var(--card), var(--card-2), var(--card));
+}
+
+@media (max-width: 650px) {
+  .legacy-content .page-t,
+  .legacy-content .view .page-h,
+  .feature-header h1,
+  .ref-page-header h1 { font-size: clamp(1.65rem, 7vw, 2rem); }
+  .legacy-content .page-s,
+  .legacy-content .tiny { font-size: 12px; }
+  .legacy-content .toolbar>* { max-width: 100%; }
+  .page-back { min-height: 40px; margin-bottom: 16px; gap: 8px; font-size: 12px; }
+  .page-back button { min-height: 38px; padding-inline: 10px; }
 }
