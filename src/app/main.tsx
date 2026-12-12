@@ -26,6 +26,7 @@ import '../appearance/appearance.css';
 import '../dashboard/dashboard.css';
 import '../reference/reference.css';
 import '../school/revision-workbook.css';
+import '../styles/ui-refresh.css';
 import Landing from '../public/Landing';
 import AuthPages,{AccountInformation} from '../account/AuthPages';
 import {AuthProvider,useAccount} from '../account/AuthContext';
