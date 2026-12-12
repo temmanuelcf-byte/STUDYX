@@ -1,5 +1,5 @@
 /* STUDYX Intelligence — générateurs structurés.
-   Ils construisent des objets *réels* (carte, QCM, fiche, flashcards, script de podcast…)
+   Ils construisent des objets *réels* (carte, QCM, fiche, flashcards…)
    à partir du contenu vérifié de STUDYX et des documents importés.
    Statuts de qualité distingués explicitement :
    genere · valide-structure · auto-verifie · verifie-manuel · a-revoir · rejete */
@@ -317,72 +317,6 @@ export function genFlashcards({ lessonId, docIds = [], type = 'Définition', lim
     if (out.length >= limit) break;
   }
   return { id: uid('fcs'), kind: 'flashcards', cards: out, duplicates: cards.length - out.length, requested: limit, createdAt: Date.now(), quality: 'valide-structure' };
-}
-
-/* ------------------------------------------------------------------ */
-/*  PODCAST                                                            */
-/* ------------------------------------------------------------------ */
-export const PODCAST_FORMATS = ['Professeur seul', 'Deux voix', 'Interview', 'Questions / réponses', 'Débat', 'Résumé express', 'Révision avant contrôle'];
-
-export function genPodcast({ lessonId, minutes = 5, format = 'Deux voix', docIds = [] }) {
-  const l = lessonId ? LESSON_MAP[lessonId] : null;
-  let facts = [];
-  let title = '';
-  if (l) {
-    title = l.title;
-    facts = [
-      `Aujourd’hui, on révise ${l.title}, en ${subName(l.sub)}.`,
-      l.intro,
-      ...l.notions.slice(0, 8).map((n) => `${n.t} : ${n.d}`),
-      ...l.formulas.slice(0, 3).map((f) => `Formule à retenir : ${plainTex(f)}.`),
-      ...l.methods.slice(0, 2).map((m) => `La méthode : ${m}`),
-      ...l.errors.slice(0, 3).map((e) => `Attention à cette erreur fréquente : ${e.e}. Il faut ${e.fix}`),
-    ];
-  } else if (docIds.length) {
-    const docs = (store.state.ai?.documents || []).filter((d) => docIds.includes(d.id));
-    title = docs.map((d) => d.name.replace(/\.[a-z]+$/, '')).join(', ');
-    facts = docs.flatMap((d) => d.chunks.slice(0, 6).map((c) => c.text.slice(0, 260)));
-  }
-  if (!facts.length) throw new Error('Sélectionnez une leçon ou des documents pour créer un podcast.');
-
-  const wordsPerMinute = 145;
-  const targetWords = minutes * wordsPerMinute;
-  const lines = [];
-  const hosts = format === 'Professeur seul' || format === 'Résumé express';
-  let i = 0;
-  let words = 0;
-  const say = (speaker, text) => {
-    if (words >= targetWords) return false;
-    lines.push({ speaker, text });
-    words += text.split(/\s+/).length;
-    return true;
-  };
-  say('Hôte', `Bienvenue dans STUDYX Révision. Aujourd’hui : ${title}.`);
-  if (hosts) say('Professeur', facts[0]);
-  else say('Élève', `Alors, ${title}, c’est quoi exactement ?`);
-  while (words < targetWords && i < facts.length * 2) {
-    const fact = facts[i % facts.length];
-    if (hosts) say('Professeur', fact);
-    else {
-      say('Professeur', fact);
-      if (words < targetWords) say('Élève', i % 3 === 0 ? 'D’accord, et pourquoi c’est important ?' : i % 3 === 1 ? 'Tu peux me donner un exemple ?' : 'Donc si je résume, c’est ça ?');
-      if (words < targetWords) say('Professeur', `Exactement. ${facts[(i + 1) % facts.length]}`);
-    }
-    i++;
-  }
-  say('Hôte', `Fin de l’épisode. Rendez-vous dans STUDYX pour réviser les cartes et passer un QCM sur ${title}.`);
-  const chapters = [];
-  let acc = 0;
-  lines.forEach((ln, idx) => {
-    if (idx % 6 === 0) { chapters.push({ at: acc, label: idx === 0 ? 'Introduction' : `Partie ${chapters.length + 1}` }); }
-    acc += ln.text.split(/\s+/).length / wordsPerMinute;
-  });
-  return {
-    id: uid('pod'), kind: 'podcast', title: `${title} — ${format}`, format, lessonId: l?.id || null,
-    lines, chapters, estimatedMinutes: +(words / wordsPerMinute).toFixed(1), words, createdAt: Date.now(), quality: 'genere',
-    refs: l ? [{ n: 1, title: l.title, url: `#/lecon/${l.id}` }] : docIds.map((id, i) => ({ n: i + 1, docId: id })),
-    note: 'Script produit par assemblage déterministe des contenus sources (pas de modèle de langage).',
-  };
 }
 
 /* ------------------------------------------------------------------ */

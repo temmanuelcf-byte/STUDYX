@@ -9,7 +9,6 @@ import { CATALOG, PROFILES, capabilities, loadModel, unloadModel, testModel, isR
 import { IMPORT_STEPS, importFile, deleteDocument, runOcr, documentText, ACCEPTED } from '../ai/documents.js';
 import { aiSettings, aiStats } from '../ai/index.js';
 import { mem, derivedSnapshot, addGoal, removeGoal, addNote, removeNote, setPref, setEnabled, wipeMemory, exportMemory } from '../ai/memory.js';
-import { listVoices, voicesReady, speechSupported, recognitionSupported, VOICE_LANGS, voicePrefs, speak, stopSpeaking } from '../ai/voice.js';
 import { invalidateIndex, buildIndex, indexSize } from '../ai/knowledge.js';
 
 const field = (label, control, hint) => h('div', { class: 'field' }, h('label', { text: label }), control, hint ? h('span', { class: 'tiny muted', text: hint }) : null);
@@ -112,8 +111,6 @@ export function aiModelsView() {
         capItem('Adaptateur GPU', cap.adapterInfo?.description || cap.adapterInfo?.vendor || (cap.webgpu ? 'non exposé par le navigateur' : '—'), cap.webgpu),
         capItem('Mémoire annoncée', cap.memoryGB ? `${cap.memoryGB} Go` : 'non exposée (Safari ne la communique pas)', !!cap.memoryGB),
         capItem('Stockage', cap.storage ? `${humanSize(cap.storage.used)} utilisés / ${humanSize(cap.storage.quota)}` : 'inconnu', !!cap.storage),
-        capItem('Synthèse vocale', speechSupported() ? 'Disponible' : 'Indisponible', speechSupported()),
-        capItem('Reconnaissance vocale', recognitionSupported() ? 'Disponible' : 'Indisponible', recognitionSupported()),
         capItem('Connexion', navigator.onLine ? 'En ligne' : 'Hors connexion', navigator.onLine)),
       !cap.webgpu ? h('div', { class: 'ai-callout warn' }, h('span', { html: icon('alert') }), h('p', {
         text: 'WebGPU n’est pas accessible : aucun modèle local ne peut être chargé ici. Sur iPad, active les fonctionnalités expérimentales de Safari ou mets à jour iOS ; en attendant, STUDYX fonctionne avec le moteur déterministe et la recherche documentaire, sans dégradation des cours, QCM, cartes et fiches.',
@@ -314,25 +311,6 @@ export function aiSettingsView() {
     row('Mémoire personnelle', toggle(mem().enabled, (v) => { setEnabled(v); }), 'Contexte scolaire (contrôles, erreurs fréquentes, préférences) transmis au modèle local.'),
     h('a', { class: 'btn sm', href: '#/ia/memoire', text: 'Gérer la mémoire' }));
 
-  const voixBox = h('div', {});
-  const voix = section('Voix', voixBox);
-  voicesReady().then((voices) => {
-    voixBox.replaceChildren(
-      row('Langue de dictée et de lecture', sel(VOICE_LANGS.map((l) => [l.id, l.label]), voicePrefs().lang, (v) => { voicePrefs().lang = v; })),
-      row('Voix', h('select', {
-        class: 'input sm',
-        onchange: (e) => { voicePrefs().voiceURI = e.target.value || null; store.save(); },
-      },
-      h('option', { value: '', text: 'Automatique (langue)' }),
-      ...voices.map((v) => h('option', { value: v.uri, text: `${v.name} (${v.lang})${v.local ? ' · locale' : ''}`, selected: voicePrefs().voiceURI === v.uri })))),
-      row('Vitesse', h('input', { class: 'input sm', type: 'range', min: '0.6', max: '1.6', step: '0.05', value: String(voicePrefs().rate), oninput: (e) => { voicePrefs().rate = +e.target.value; store.save(); } })),
-      row('Hauteur', h('input', { class: 'input sm', type: 'range', min: '0.6', max: '1.6', step: '0.05', value: String(voicePrefs().pitch), oninput: (e) => { voicePrefs().pitch = +e.target.value; store.save(); } })),
-      row('Lire les réponses automatiquement', toggle(voicePrefs().autoSpeak, (v) => { voicePrefs().autoSpeak = v; })),
-      h('div', { class: 'chips' },
-        h('button', { class: 'btn sm', text: 'Tester la voix', onclick: () => speak('Bonjour, je suis STUDYX Intelligence. Ceci est un test de synthèse vocale sur ton appareil.') }),
-        h('button', { class: 'btn sm ghost', text: 'Arrêter', onclick: () => stopSpeaking() })),
-      h('p', { class: 'tiny muted', text: `${voices.length} voix disponibles. ${recognitionSupported() ? 'La reconnaissance vocale est fournie par le navigateur ; selon l’appareil elle peut être traitée localement, STUDYX ne peut pas le garantir.' : 'La reconnaissance vocale n’est pas disponible dans ce navigateur.'}` }));
-  });
 
   const privacy = section('Confidentialité',
     h('ul', { class: 'ai-list' },
@@ -364,7 +342,7 @@ export function aiSettingsView() {
   root.append(
     pageHeader({ title: 'Réglages de STUDYX Intelligence', iconName: 'sliders', subtitle: 'Tout est local et modifiable. Aucun réglage ne déclenche d’envoi de données.' }),
     aiNav(''),
-    h('div', { class: 'ai-page-grid' }, reponses, perf, memoire, voix, privacy),
+    h('div', { class: 'ai-page-grid' }, reponses, perf, memoire, privacy),
   );
   return root;
 }

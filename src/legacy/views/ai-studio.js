@@ -7,9 +7,9 @@ import { pageHeader, emptyState, subBadge } from './common.js';
 import { aiNav, renderBlock } from './ai.js';
 import { renderMarkdown, qualityBadge } from '../ai/text.js';
 import {
-  genMindMap, genQuizFromLesson, genQuizFromDocs, genFiche, genFlashcards, FC_DIRS, genPodcast, genGlossary,
+  genMindMap, genQuizFromLesson, genQuizFromDocs, genFiche, genFlashcards, FC_DIRS, genGlossary,
   genSummary, genTimeline, genComparison, validateMap, saveGeneration, deleteGeneration, setGenerationStatus,
-  publishMapToLibrary, publishFlashcardsToSRS, FICHE_TYPES, PODCAST_FORMATS, FC_FORMATS, QUALITY, checkQuestion,
+  publishMapToLibrary, publishFlashcardsToSRS, FICHE_TYPES, FC_FORMATS, QUALITY, checkQuestion,
   mapEdit, mapAddNotion, mapRemoveNotion, mapAddBranch, mapRemoveBranch, mapRegenerateBranch,
   genQuizFromMap, genFlashcardsFromMap,
 } from '../ai/generators.js';
@@ -17,7 +17,6 @@ import { buildSVG, LAYOUT_LIST } from '../core/mindmap.js';
 import { buildPrompt, OUTPUT_FORMATS, parseImported, validateImported } from '../ai/notebooklm.js';
 import { addImportedQuestions } from '../gen/quiz.js';
 import { invalidateIndex } from '../ai/knowledge.js';
-import { speak, stopSpeaking } from '../ai/voice.js';
 
 const lessonPicker = (onChange, value = '') => h('select', {
   class: 'input', onchange: (e) => onChange(e.target.value),
@@ -47,21 +46,21 @@ export function aiStudioView() {
   root.dataset.title = 'STUDIO IA';
   const out = h('div', { class: 'ai-out' });
   let batchToken = 0;
-  const KIND_LABEL = { map: 'Carte mentale', qcm: 'QCM', fiche: 'Fiche', cards: 'Flashcards', pod: 'Podcast', gloss: 'Glossaire', timeline: 'Frise', table: 'Comparatif', summary: 'Résumé' };
-  const state = { kind: 'map', lessonId: '', docIds: [], count: 20, branches: 6, detail: 'standard', layout: 'radial', minutes: 5, format: 'Deux voix', ficheType: 'complete', fcDir: 'fwd', title: '' };
+  const KIND_LABEL = { map: 'Carte mentale', qcm: 'QCM', fiche: 'Fiche', cards: 'Flashcards', gloss: 'Glossaire', timeline: 'Frise', table: 'Comparatif', summary: 'Résumé' };
+  const state = { kind: 'map', lessonId: '', docIds: [], count: 20, branches: 6, detail: 'standard', layout: 'radial', ficheType: 'complete', fcDir: 'fwd', title: '' };
 
   function controls() {
     const box = h('div', { class: 'ai-form' });
     box.append(
       h('div', { class: 'seg' }, ...[
         ['map', 'Carte mentale', 'mindmap'], ['qcm', 'QCM', 'check-circle'], ['fiche', 'Fiche', 'file-text'],
-        ['cards', 'Flashcards', 'cards'], ['pod', 'Podcast', 'headphones'], ['gloss', 'Glossaire', 'dictionary'],
+        ['cards', 'Flashcards', 'cards'], ['gloss', 'Glossaire', 'dictionary'],
         ['timeline', 'Frise', 'history'], ['table', 'Comparatif', 'columns'], ['summary', 'Résumé', 'file-text'],
       ].map(([id, label, ic]) => h('button', { class: `seg-item${state.kind === id ? ' on' : ''}`, html: `${icon(ic)}<span>${label}</span>`, onclick: () => { state.kind = id; render(); } }))),
       h('div', { class: 'ai-form-grid' },
         h('div', { class: 'field' }, h('label', { text: 'Leçon source' }), lessonPicker((v) => { state.lessonId = v; }, state.lessonId)),
         state.kind === 'map' ? h('div', { class: 'field' }, h('label', { text: 'Titre (optionnel)' }), h('input', { class: 'input', placeholder: 'Titre de la carte', oninput: (e) => { state.title = e.target.value; } })) : null,
-        ['map', 'qcm', 'fiche', 'cards', 'pod', 'gloss', 'timeline', 'summary'].includes(state.kind)
+        ['map', 'qcm', 'fiche', 'cards', 'gloss', 'timeline', 'summary'].includes(state.kind)
           ? h('div', { class: 'field' }, h('label', { text: 'Documents (optionnels)' }), docPicker((id, on) => { state.docIds = on ? [...state.docIds, id] : state.docIds.filter((x) => x !== id); }, state.docIds)) : null,
         state.kind === 'qcm' ? h('div', { class: 'field' }, h('label', { text: 'Nombre de questions' }),
           h('select', { class: 'input', onchange: (e) => { state.count = +e.target.value; } }, ...[5, 10, 20, 50, 100, 250, 500].map((n) => h('option', { value: String(n), text: `${n} questions`, selected: n === state.count })))) : null,
@@ -75,10 +74,6 @@ export function aiStudioView() {
           h('select', { class: 'input', onchange: (e) => { state.fcDir = e.target.value; } }, ...FC_DIRS.map(([v, t]) => h('option', { value: v, text: t, selected: v === state.fcDir })))) : null,
         state.kind === 'fiche' ? h('div', { class: 'field' }, h('label', { text: 'Modèle' }),
           h('select', { class: 'input', onchange: (e) => { state.ficheType = e.target.value; } }, ...FICHE_TYPES.map((t) => h('option', { value: t.id, text: t.name, selected: t.id === state.ficheType })))) : null,
-        state.kind === 'pod' ? h('div', { class: 'field' }, h('label', { text: 'Format' }),
-          h('select', { class: 'input', onchange: (e) => { state.format = e.target.value; } }, ...PODCAST_FORMATS.map((f) => h('option', { value: f, text: f, selected: f === state.format })))) : null,
-        state.kind === 'pod' ? h('div', { class: 'field' }, h('label', { text: 'Durée' }),
-          h('select', { class: 'input', onchange: (e) => { state.minutes = +e.target.value; } }, ...[2, 5, 10, 15, 20].map((n) => h('option', { value: String(n), text: `${n} minutes`, selected: n === state.minutes })))) : null,
       ),
       h('div', { class: 'chips' },
         h('button', { class: 'btn pri', html: `${ico('sparkles')}<span>Générer</span>`, onclick: run }),
@@ -99,7 +94,6 @@ export function aiStudioView() {
         case 'qcm': result = state.docIds.length && !state.lessonId ? genQuizFromDocs(state.docIds, { count: state.count }) : genQuizFromLesson(state.lessonId, { count: state.count }); break;
         case 'fiche': result = genFiche({ lessonId: state.lessonId || null, type: state.ficheType, docIds: state.docIds }); break;
         case 'cards': result = genFlashcards({ lessonId: state.lessonId || null, docIds: state.docIds, limit: 60, dir: state.fcDir }); break;
-        case 'pod': result = genPodcast({ lessonId: state.lessonId || null, minutes: state.minutes, format: state.format, docIds: state.docIds }); break;
         case 'gloss': result = genGlossary({ lessonId: state.lessonId || null, docIds: state.docIds }); break;
         case 'timeline': result = genTimeline({ lessonId: state.lessonId || null, docIds: state.docIds }); break;
         case 'summary': result = genSummary({ lessonId: state.lessonId || null, docIds: state.docIds }); break;
@@ -163,11 +157,8 @@ export function aiStudioView() {
       body.appendChild(h('div', { class: 'ai-pod' }, ...gen.lines.map((l) => h('div', { class: `ai-pod-line ${l.speaker === 'Élève' ? 'me' : ''}` },
         h('b', { text: l.speaker }), h('p', { text: l.text })))));
       body.appendChild(h('div', { class: 'chips' },
-        h('button', { class: 'btn sm', html: `${ico('play')}<span>Lire le script</span>`, onclick: () => speak(gen.lines.map((l) => `${l.speaker} : ${l.text}`).join('. ')) }),
-        h('button', { class: 'btn sm ghost', text: 'Arrêter', onclick: () => stopSpeaking() }),
         h('span', { class: 'chip', text: `≈ ${gen.estimatedMinutes} min · ${gen.words} mots` })));
       body.appendChild(h('p', { class: 'tiny muted', text: gen.note }));
-      body.appendChild(h('div', { class: 'ai-callout warn' }, h('span', { html: icon('alert') }), h('p', { text: 'La lecture utilise les voix du navigateur : le rendu dépend des voix installées, et l’export MP3 n’est pas possible depuis Safari. L’audio reste dans l’app.' })));
     } else if (gen.sections) {
       gen.sections.forEach((s) => {
         body.appendChild(h('h4', { class: 'ai-bh', text: s.title || '' }));
@@ -553,7 +544,7 @@ export function aiStudioView() {
     setTimeout(() => w.print(), 300);
   }
 
-  /** Impression générique pour glossaire, frise, comparatif, résumé et podcasts (script). */
+  /** Impression générique pour glossaire, frise, comparatif, résumé. */
   function printGeneric(gen) {
     const w = window.open('', '_blank');
     if (!w) { toast('Autorise les fenêtres surgissantes pour imprimer.', 'warn'); return; }
@@ -578,7 +569,7 @@ export function aiStudioView() {
 
   function render() {
     root.replaceChildren(
-      pageHeader({ title: 'STUDIO', iconName: 'shapes', subtitle: 'Génère cartes, QCM, fiches, flashcards, podcasts et synthèses à partir de tes cours et documents.' }),
+      pageHeader({ title: 'STUDIO', iconName: 'shapes', subtitle: 'Génère cartes, QCM, fiches, flashcards et synthèses à partir de tes cours et documents.' }),
       aiNav('studio'),
       h('div', { class: 'ai-studio' }, h('div', { class: 'card ai-card' }, controls()), out));
   }
@@ -590,7 +581,7 @@ export function aiStudioView() {
 /*  CENTRE DE GÉNÉRATIONS                                              */
 /* ================================================================== */
 export function aiGenerationsView() {
-  const kinds = ['tous', 'carte', 'qcm', 'fiche', 'flashcards', 'podcast', 'glossaire', 'frise', 'tableau', 'resume'];
+  const kinds = ['tous', 'carte', 'qcm', 'fiche', 'flashcards', 'glossaire', 'frise', 'tableau', 'resume'];
   let filter = 'tous';
   let q = '';
   const root = h('div', { class: 'view' });
@@ -708,7 +699,7 @@ export function aiNotebooksView() {
         genBtn('Flashcards', 'cards', async () => genFlashcards({ docIds: nb.sources, lessonId: nb.lessonId })),
         genBtn('Glossaire', 'dictionary', async () => genGlossary({ docIds: nb.sources, lessonId: nb.lessonId })),
         genBtn('Frise', 'history', async () => genTimeline({ docIds: nb.sources, lessonId: nb.lessonId })),
-        genBtn('Podcast', 'headphones', async () => genPodcast({ docIds: nb.sources, lessonId: nb.lessonId, minutes: 5 }))),
+      ),
       h('div', { class: 'nb-head', style: { marginTop: '14px' } }, h('b', { text: 'Notes générées' })),
       h('div', { class: 'nb-notes' }, ...(nb.notes.length ? nb.notes.map((n) => h('div', { class: 'nb-note' },
         h('b', { text: n.title }), h('span', { class: 'tiny muted', text: timeAgo(n.createdAt) }),
@@ -732,7 +723,7 @@ export function aiNotebooksView() {
       h('div', { class: 'sec-h' }, h('h2', { text: 'Mes notebooks' }), h('button', { class: 'btn pri sm', html: `${ico('plus')}<span>Nouveau notebook</span>`, onclick: createNotebook })),
       list.length ? h('div', { class: 'grid-auto' }, ...list.map((n) => h('div', { class: 'card hover', style: { cursor: 'pointer' }, onclick: () => open(n.id) },
         h('b', { text: n.title }), h('div', { class: 'tiny muted', text: `${n.sources.length} source(s) · ${n.notes.length} génération(s)` }),
-        h('div', { class: 'ai-p', text: (n.notes[0]?.title || 'Ouvrir pour interroger les sources') })))) : emptyState({ icon: 'notebook', title: 'Aucun notebook', text: 'Un notebook regroupe des sources (PDF, cours) et tout ce que tu en tires : résumé, carte, QCM, podcast.' }));
+        h('div', { class: 'ai-p', text: (n.notes[0]?.title || 'Ouvrir pour interroger les sources') })))) : emptyState({ icon: 'notebook', title: 'Aucun notebook', text: 'Un notebook regroupe des sources (PDF, cours) et tout ce que tu en tires : résumé, carte, QCM.' }));
     shell.appendChild(h('div', {}));
   }
 
@@ -767,7 +758,7 @@ export function aiImportView() {
 
   const analyze = () => {
     try {
-      parsed = parseImported(paste.value, form.format === 'audio' ? 'auto' : form.format);
+      parsed = parseImported(paste.value, form.format);
       const items = parsed.kind === 'qcm' ? validateImported(parsed.items, { lessonId: form.lessonId }) : parsed.items;
       preview.replaceChildren(h('div', { class: 'card ai-card' },
         h('div', { class: 'card-h' }, h('span', { class: 't', text: `Détection : ${parsed.kind} — ${items.length} élément(s)` })),
@@ -822,28 +813,19 @@ export function aiImportView() {
         h('div', { class: 'chips' },
           h('button', { class: 'btn sm pri', text: 'Copier le prompt', onclick: async () => { await navigator.clipboard?.writeText(promptBox.textContent); toast('Prompt copié'); } }),
           h('a', { class: 'btn sm ghost', href: 'https://notebooklm.google.com/', target: '_blank', rel: 'noopener', text: 'Ouvrir NotebookLM' }),
-          h('a', { class: 'btn sm ghost', href: '#/ia/import', text: 'Importer un audio' }))),
+        )),
       h('div', { class: 'card ai-card' },
         h('div', { class: 'card-h' }, h('span', { class: 't', text: '2. Résultat à importer' })),
         paste,
         h('div', { class: 'chips' },
           h('button', { class: 'btn pri sm', text: 'Analyser', onclick: analyze }),
           h('button', { class: 'btn sm ghost', text: 'Importer un fichier', onclick: () => document.getElementById('ai-import-file')?.click() }),
-          h('button', { class: 'btn sm ghost', text: 'Importer un audio NotebookLM', onclick: () => document.getElementById('ai-import-audio')?.click() })),
+        ),
         h('input', {
           id: 'ai-import-file', type: 'file', accept: '.json,.csv,.md,.txt', style: { display: 'none' },
           onchange: async (e) => { const f = e.target.files[0]; if (!f) return; paste.value = await f.text(); analyze(); },
         }),
-        h('input', {
-          id: 'ai-import-audio', type: 'file', accept: 'audio/*', style: { display: 'none' },
-          onchange: async (e) => {
-            const f = e.target.files[0]; if (!f) return;
-            const { storeAudioImport } = await import('../ai/notebooklm.js');
-            try { const r = await storeAudioImport(f, { lessonId: form.lessonId || null }); toast(`Audio importé : ${r.title}`); }
-            catch (err) { toast(err.message, 'err'); }
-          },
-        }),
-        h('p', { class: 'tiny muted', text: 'Formats acceptés : JSON (QCM), CSV (recto,verso), Markdown (fiche/carte), audio. Le doublon est détecté par rapport à la banque existante.' })),
+        h('p', { class: 'tiny muted', text: 'Formats acceptés : JSON (QCM), CSV (recto,verso), Markdown (fiche/carte). Le doublon est détecté par rapport à la banque existante.' })),
       preview));
   refreshPrompt();
   return root;

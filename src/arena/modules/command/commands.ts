@@ -14,7 +14,7 @@ import {
   FolderKanban,
   Globe2,
   Layers,
-  Mic,
+
   Moon,
   Plus,
   Search,
@@ -53,7 +53,7 @@ export interface CommandDefinition {
 }
 
 const MODULE_ICONS: Record<string, LucideIcon> = {
-  brain: Brain, mastery: Activity, mistakes: AlertTriangle, oral: Mic, briefing: Sun,
+  brain: Brain, mastery: Activity, mistakes: AlertTriangle, briefing: Sun,
   projects: FolderKanban, command: Search, timeline: CalendarDays, math: SquareFunction,
   languages: Layers, atlas: Globe2, code: Code2,
 };
@@ -159,15 +159,6 @@ export const actionCommands: CommandDefinition[] = [
     icon: SquareFunction,
     keywords: ['maths', 'calculatrice', 'graphique'],
     run: (ctx) => ctx.navigate('/math'),
-  },
-  {
-    id: 'open-oral-trainer',
-    title: 'Préparer un oral',
-    subtitle: 'Plan, téléprompteur, chronomètre',
-    group: 'Actions',
-    icon: Mic,
-    keywords: ['oral', 'exposé', 'téléprompteur'],
-    run: (ctx) => ctx.navigate('/oral'),
   },
   {
     id: 'open-atlas-history',

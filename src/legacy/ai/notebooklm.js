@@ -1,6 +1,6 @@
 /* STUDYX Intelligence — STUDIO d'import (type NotebookLM), sans API non officielle.
    STUDYX ne se connecte pas à NotebookLM : il prépare un prompt, l'élève le colle dans
-   NotebookLM, puis réimporte le résultat (texte, JSON, CSV, Markdown ou audio).
+   NotebookLM, puis réimporte le résultat (texte, JSON, CSV, Markdown).
    Le guidage est réel : chaque étape valide les données avant enregistrement. */
 import { store } from '../core/store.js';
 import { uid } from '../core/ui.js';
@@ -14,8 +14,6 @@ export const OUTPUT_FORMATS = [
   { id: 'carte', name: 'Carte mentale (Markdown hiérarchique)', hint: 'Titres = branches, puces = enfants' },
   { id: 'flashcards', name: 'Flashcards (CSV)', hint: 'colonnes recto,verso' },
   { id: 'resume', name: 'Résumé structuré (Markdown)', hint: 'Sections courtes' },
-  { id: 'podcast', name: 'Script de podcast (texte)', hint: 'Deux voix, 5 minutes' },
-  { id: 'audio', name: 'Audio (fichier)', hint: 'NotebookLM Audio Overview' },
 ];
 
 export function buildPrompt({ subject, lessonId, docs = [], type = 'qcm', quantity = 10, level = 'Seconde générale', format = 'qcm', language = 'français' }) {
@@ -115,21 +113,3 @@ export function validateImported(items, { lessonId = null } = {}) {
   });
 }
 
-/* ------------------------------------------------------------------ */
-/*  Import audio (NotebookLM)                                          */
-/* ------------------------------------------------------------------ */
-export async function storeAudioImport(file, { title = '', lessonId = null } = {}) {
-  if (!file.type.startsWith('audio/')) throw new Error('Le fichier n’est pas un audio.');
-  if (file.size > 50 * 1024 * 1024) throw new Error('Audio trop volumineux (50 Mo max) : compresse-le avant import.');
-  const buf = new Uint8Array(await file.arrayBuffer());
-  let bin = '';
-  const CHUNK = 0x8000;
-  for (let i = 0; i < buf.length; i += CHUNK) bin += String.fromCharCode(...buf.subarray(i, i + CHUNK));
-  const b64 = btoa(bin);
-  store.state.ai ||= {};
-  store.state.ai.audios ||= [];
-  const rec = { id: uid('aud'), title: title || file.name, mime: file.type, size: file.size, dataUrl: `data:${file.type};base64,${b64}`, lessonId, createdAt: Date.now() };
-  store.state.ai.audios.unshift(rec);
-  store.save();
-  return { id: rec.id, title: rec.title, size: rec.size };
-}

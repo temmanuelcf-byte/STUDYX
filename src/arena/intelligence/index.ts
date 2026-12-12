@@ -16,9 +16,6 @@ export interface DeviceCapabilities {
   crossOriginIsolated: boolean;
   hardwareConcurrency: number;
   deviceMemoryGb: number | null;
-  speechRecognition: boolean;
-  speechSynthesis: boolean;
-  mediaRecorder: boolean;
   indexedDb: boolean;
   /** Niveau conseillé pour un modèle local. */
   aiTier: 'aucun' | 'leger' | 'moyen' | 'confortable';
@@ -47,20 +44,12 @@ export function detectCapabilities(): DeviceCapabilities {
   else if (webgpu && cores >= 4) aiTier = 'moyen';
   else if (cores >= 4 && webgl2) aiTier = 'leger';
   if (!webgpu) notes.push('WebGPU indisponible : seuls les algorithmes déterministes sont utilisés.');
-  if (!('SpeechRecognition' in window || 'webkitSpeechRecognition' in window)) {
-    notes.push(
-      'Reconnaissance vocale non disponible dans ce navigateur. Sur Chrome et Safari, elle peut dépendre d’un service distant : STUDYX ne l’active qu’avec votre accord explicite.',
-    );
-  }
   return {
     webgpu,
     webgl2,
     crossOriginIsolated: typeof crossOriginIsolated !== 'undefined' && crossOriginIsolated,
     hardwareConcurrency: cores,
     deviceMemoryGb: mem,
-    speechRecognition: 'SpeechRecognition' in window || 'webkitSpeechRecognition' in window,
-    speechSynthesis: 'speechSynthesis' in window,
-    mediaRecorder: typeof MediaRecorder !== 'undefined',
     indexedDb: typeof indexedDB !== 'undefined',
     aiTier,
     notes,

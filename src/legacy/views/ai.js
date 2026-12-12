@@ -8,11 +8,10 @@ import {
   updateConversation, deleteConversation, duplicateConversation, addMessage, verifyCitations,
 } from '../ai/index.js';
 import { modelState, capabilities, isReady } from '../ai/models.js';
-import { orb, setOrbState, ORB_STATES, micMeter } from '../ai/orb.js';
+import { orb, setOrbState, ORB_STATES } from '../ai/orb.js';
 import { renderMarkdown, qualityBadge } from '../ai/text.js';
 import { runAction } from '../ai/actions.js';
 import { retrieve } from '../ai/knowledge.js';
-import { speak, stopSpeaking, createRecognizer, recognitionSupported, speechSupported, voicePrefs } from '../ai/voice.js';
 import { priorities, buildSession } from '../ai/planner.js';
 import { importFile } from '../ai/documents.js';
 import { navigate } from '../main.js';
@@ -83,7 +82,7 @@ function openCitation(c) {
 /* ------------------------------------------------------------------ */
 /*  Message                                                            */
 /* ------------------------------------------------------------------ */
-function messageView(msg, { onRegenerate, onSpeak } = {}) {
+function messageView(msg, { onRegenerate } = {}) {
   const isUser = msg.role === 'user';
   const bubble = h('div', { class: `ai-msg ${isUser ? 'me' : 'bot'}` });
   if (isUser) {
@@ -117,7 +116,6 @@ function messageView(msg, { onRegenerate, onSpeak } = {}) {
 
     const tools = h('div', { class: 'ai-msg-tools' },
       h('button', { class: 'icon-btn', title: 'Copier', html: icon('copy'), onclick: async () => { await navigator.clipboard?.writeText(msg.text || (msg.blocks || []).map((b) => b.text || '').join('\n')); toast('Copié'); } }),
-      speechSupported() ? h('button', { class: 'icon-btn', title: 'Lire à voix haute', html: icon('volume'), onclick: () => onSpeak?.(msg) }) : null,
       h('button', { class: 'icon-btn', title: 'Régénérer', html: icon('rotate-cw'), onclick: () => onRegenerate?.(msg) }),
       h('button', { class: 'icon-btn', title: 'Supprimer ce message', html: icon('trash'), onclick: () => { msg.deleted = true; bubble.remove(); } }));
     bubble.appendChild(tools);
@@ -294,17 +292,15 @@ export function aiView({ conversationId = null } = {}) {
     if (!conv || !conv.messages.length) { threadEl.replaceChildren(emptyState()); return; }
     threadEl.replaceChildren(...conv.messages.filter((m) => !m.deleted).map((m) => messageView(m, {
       onRegenerate: (msg) => regenerate(msg),
-      onSpeak: (msg) => { setOrbState(orbEl, 'lecture'); speak(msg.text || (msg.blocks || []).map((b) => b.text || (b.items || []).join(' ')).join('\n'), { onEnd: () => setOrbState(orbEl, 'veille') }); },
     })));
     scrollBottom();
   }
   function scrollBottom() { requestAnimationFrame(() => { threadEl.scrollTop = threadEl.scrollHeight; }); }
 
   /* ---------- composer ---------- */
-  const inputEl = h('textarea', { class: 'ai-input', rows: 1, placeholder: 'Pose une question, dicte-la ou demande une carte, un QCM, une fiche…', 'aria-label': 'Message' });
+  const inputEl = h('textarea', { class: 'ai-input', rows: 1, placeholder: 'Pose une question ou demande une carte, un QCM, une fiche…', 'aria-label': 'Message' });
   const attachEl = h('div', { class: 'chips ai-attach' });
   const sendBtn = h('button', { class: 'ai-send', title: 'Envoyer (Entrée)', html: icon('arrow-up-right') });
-  const micBtn = h('button', { class: 'ai-tool', title: 'Dicter', html: icon('mic') });
 
   function renderAttach() {
     const chips = [];
@@ -331,7 +327,6 @@ export function aiView({ conversationId = null } = {}) {
       h('div', { class: 'ai-composer-btns' },
         h('button', { class: 'ai-tool', title: 'Joindre un document', html: icon('paperclip'), onclick: pickDocs }),
         h('button', { class: 'ai-tool', title: 'Choisir une leçon', html: icon('book-open'), onclick: pickLesson }),
-        micBtn,
         sendBtn)),
     h('div', { class: 'ai-composer-foot tiny muted' },
       h('span', { text: `${settings.enterToSend ? 'Entrée' : '⌘/Ctrl + Entrée'} pour envoyer · Maj + Entrée pour un retour à la ligne · ⌘K recherche` }),
@@ -428,11 +423,9 @@ export function aiView({ conversationId = null } = {}) {
       live.remove();
       threadEl.appendChild(messageView(res, {
         onRegenerate: (m) => regenerate(m),
-        onSpeak: (m) => { setOrbState(orbEl, 'lecture'); speak(m.text || '', { onEnd: () => setOrbState(orbEl, 'veille') }); },
       }));
       if (!conv.temporary) store.save();
       setOrbState(orbEl, res.engine === 'modele-local' ? 'veille' : 'veille');
-      if (settings.autoSpeak && res.text) speak(res.text);
       scrollBottom();
     } catch (e) {
       live.remove();
@@ -464,28 +457,6 @@ export function aiView({ conversationId = null } = {}) {
   });
   sendBtn.addEventListener('click', submit);
 
-  micBtn.addEventListener('click', () => {
-    if (!recognitionSupported()) { toast('La reconnaissance vocale n’est pas disponible dans ce navigateur. Utilise la dictée du système.', 'warn'); return; }
-    if (micBtn.dataset.on === '1') { micBtn.dataset.on = '0'; micBtn.classList.remove('on'); rec?.stop(); return; }
-    const ctl = new AbortController();
-    let finished = false;
-    const rec = createRecognizer({
-      onResult: ({ final, interim, done }) => {
-        inputEl.value = final + interim;
-        autosize();
-        if (done && !finished) { finished = true; cleanup(); if (final.trim()) submit(); }
-      },
-      onError: (m) => { toast(m, 'err'); cleanup(); },
-    });
-    if (!rec) { toast('Micro indisponible.', 'warn'); return; }
-    const meter = micMeter((lvl) => orbEl?.style.setProperty('--level', String(lvl)), { signal: ctl.signal });
-    meter.then((m) => { if (m.error) toast(m.error, 'warn'); });
-    function cleanup() { micBtn.dataset.on = '0'; micBtn.classList.remove('on'); ctl.abort(); setOrbState(orbEl, 'veille'); }
-    micBtn.dataset.on = '1'; micBtn.classList.add('on');
-    setOrbState(orbEl, 'ecoute');
-    rec.start();
-    if (settings.powerSaving) toast('Mode économie d’énergie : dictée limitée à une prise.');
-  });
 
   /* ---------- assemblage ---------- */
   function renderMain() {

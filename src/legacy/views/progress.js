@@ -559,7 +559,6 @@ function sportView() {
         if (ivPhase === 'effort') { ivPhase = 'récupération'; ivLeft = 30; }
         else { ivPhase = 'effort'; ivRound++; ivLeft = 30; }
         if (ivRound > 8) { clearInterval(ivTimer); ivTimer = null; ivBtn.textContent = 'Démarrer'; ivLeft = 0; ivLabel.textContent = 'Séance terminée'; return; }
-        beep();
       }
       ivDisplay.textContent = `00:${pad(ivLeft)}`;
       ivLabel.textContent = `${ivPhase} — round ${ivRound} / 8`;
@@ -579,15 +578,6 @@ function sportView() {
       h('button', { class: 'icon-btn', html: ico('trash'), onclick: () => { store.state.sport.sessions = st.sessions.filter(x => x.id !== s.id); store.save(); window.dispatchEvent(new Event('studyx:refresh')); } }))))
     : emptyState({ icon: 'dumbbell', title: 'Journal vide', text: 'Ajoute ta première séance : distance, durée, ressenti. Les allures et vitesses sont calculées automatiquement.', action: h('button', { class: 'btn pri', text: 'Ajouter une séance', onclick: () => sportDialog() }) }));
   return wrap;
-}
-function beep() {
-  try {
-    const ctx3 = new (window.AudioContext || window.webkitAudioContext)();
-    const o = ctx3.createOscillator(), g = ctx3.createGain();
-    o.connect(g); g.connect(ctx3.destination);
-    o.frequency.value = 880; g.gain.value = 0.05;
-    o.start(); setTimeout(() => { o.stop(); ctx3.close(); }, 180);
-  } catch { }
 }
 function sportDialog() {
   const f = {

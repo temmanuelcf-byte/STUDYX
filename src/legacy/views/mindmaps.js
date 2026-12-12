@@ -446,7 +446,6 @@ export function mindmapViewer(mapId) {
     /* ressource liée */
     const lesson = LESSONS.find(l => (Array.isArray(l.map) ? l.map : [l.map]).includes(mapId));
     const actions = h('div', { style: { display: 'flex', flexWrap: 'wrap', gap: '6px', marginTop: '6px' } },
-      h('button', { class: 'btn sm', html: `${ico('volume')}<span>Écouter</span>`, onclick: () => speak(node) }),
       h('button', { class: 'btn sm', html: `${ico('cards')}<span>Flashcard</span>`, onclick: () => quickFlashcard(node) }),
       lesson ? h('a', { class: 'btn sm', href: `#/lecon/${lesson.id}?tab=cours`, html: `${ico('book-open')}<span>Leçon</span>` }) : null,
       lesson ? h('a', { class: 'btn sm', href: `#/qcm/${lesson.id}`, html: `${ico('check-circle')}<span>QCM</span>` }) : null,
@@ -479,14 +478,6 @@ export function mindmapViewer(mapId) {
     return c ? { ...c, branch: b, id } : null;
   }
 
-  function speak(node) {
-    const text = [node.name || node.t, node.def, node.d].filter(Boolean).join('. ');
-    if (!('speechSynthesis' in window)) return toast('Synthèse vocale indisponible', 'warn');
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'fr-FR'; u.rate = 0.95;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
-    store.addXP(1, 'ecoute');
-  }
   function quickFlashcard(node) {
     const front = node.name || node.t;
     const back = node.def || node.d;

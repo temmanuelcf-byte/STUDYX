@@ -16,7 +16,6 @@ import {
   FolderKanban,
   Globe2,
   Layers,
-  Mic,
   ShieldCheck,
   Sparkles,
   SquareFunction,
@@ -72,14 +71,6 @@ export const MODULES: ModuleDefinition[] = [
     route: '/mistakes', icon: AlertTriangle, phase: 2, group: 'Intelligence', enabledByDefault: true,
   },
   {
-    id: 'oral', number: '04', name: 'STUDYX Oral', short: 'Oral',
-    tagline: 'S’entraîner à parler, vraiment.',
-    description:
-      'Plan oral, téléprompteur, chronomètre, enregistrement avec autorisation, transcription locale si disponible, analyse indicative du débit.',
-    route: '/oral', icon: Mic, phase: 3, group: 'Intelligence', enabledByDefault: true,
-    requiresBrowser: ['MediaRecorder', 'Web Speech API (facultatif)'],
-  },
-  {
     id: 'projects', number: '06', name: 'STUDYX Projects', short: 'Projects',
     tagline: 'Des projets qui avancent.',
     description:
@@ -112,9 +103,9 @@ export const MODULES: ModuleDefinition[] = [
     id: 'languages', number: '10', name: 'STUDYX Languages', short: 'Languages',
     tagline: 'Quatre langues, un seul atelier.',
     description:
-      'Flashcards SRS, traduction, dictées, conjugaison, espace chinois avec tracé des caractères et synthèse vocale.',
+      'Flashcards SRS, traduction, conjugaison, espace chinois avec tracé des caractères.',
     route: '/languages', icon: Layers, phase: 4, group: 'Outils', enabledByDefault: true,
-    requiresBrowser: ['Hanzi Writer', 'Web Speech API'],
+    requiresBrowser: ['Hanzi Writer'],
   },
   {
     id: 'atlas', number: '11', name: 'STUDYX Atlas', short: 'Atlas',

@@ -395,7 +395,7 @@ function answerConj(query) {
     blocks: [
       p(`**${verb}** au **${tenseAsked.toLowerCase()}** :`),
       ul(forms.map((f) => f)),
-      p(`Tu peux écouter la conjugaison et changer de temps dans le conjugueur.`),
+      p(`Tu peux consulter la conjugaison et changer de temps dans le conjugueur.`),
     ],
     citations: [], actions: [{ label: 'Conjugueur complet', route: '/outils/conj' }], engine: 'deterministe',
   };

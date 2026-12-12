@@ -64,8 +64,8 @@ export async function capabilities() {
   const cap = {
     webgpu: !!navigator.gpu, adapter: null, adapterInfo: null, error: null,
     storage: null, wasm: typeof WebAssembly === 'object', cores: navigator.hardwareConcurrency || null,
-    memoryGB: navigator.deviceMemory || null, webSpeech: !!(window.SpeechRecognition || window.webkitSpeechRecognition),
-    speech: !!window.speechSynthesis, online: navigator.onLine,
+    memoryGB: navigator.deviceMemory || null,
+    online: navigator.onLine,
   };
   if (navigator.gpu) {
     try {

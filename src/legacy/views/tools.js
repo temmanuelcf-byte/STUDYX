@@ -229,7 +229,7 @@ function dicoView() {
       out.appendChild(h('div', { class: 'card', style: { marginBottom: '10px' } },
         h('div', { style: { display: 'flex', alignItems: 'baseline', gap: '8px' } },
           h('h3', { style: { fontSize: '16px', fontWeight: '700', margin: 0 }, text: w }),
-          h('button', { class: 'icon-btn', html: ico('volume-2'), 'aria-label': 'Écouter', onclick: () => speak(w) })),
+        ),
         h('p', { style: { fontSize: '13px', lineHeight: 1.55, margin: '6px 0' }, text: d }),
         syn.length ? h('div', { class: 'tiny muted', html: `Synonymes : ${syn.map(esc).join(', ')}` }) : null,
         ant.length ? h('div', { class: 'tiny muted', html: `Contraires : ${ant.map(esc).join(', ')}` }) : null,
@@ -242,14 +242,6 @@ function dicoView() {
   wrap.appendChild(out);
   render();
   return wrap;
-}
-function speak(text) {
-  try {
-    if (!('speechSynthesis' in window)) return toast('Synthèse vocale indisponible', 'warn');
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'fr-FR'; u.rate = 0.95;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
-  } catch { }
 }
 
 /* ============================ CONJUGUEUR ============================ */
@@ -268,7 +260,7 @@ function conjView() {
       if (!forms) continue;
       tables.push(h('div', { class: 'card', style: { marginBottom: '10px' } },
         h('div', { class: 'card-h' }, h('span', { class: 'ico', html: ico('pencil') }), h('span', { class: 't', text: t }),
-          h('button', { class: 'icon-btn', style: { marginLeft: 'auto' }, html: ico('volume-2'), onclick: () => speak(forms.join(', ')) })),
+        ),
         h('div', { class: 'conj' }, ...forms.map(f => h('div', { class: 'cj', text: f })))));
     }
     if (!tables.length) { out.appendChild(emptyState({ icon: 'alert', title: 'Verbe non reconnu', text: 'Le moteur gère les verbes réguliers en -er, -ir (2ᵉ groupe), -re ainsi qu’une liste de verbes irréguliers usuels.' })); return; }
@@ -277,7 +269,7 @@ function conjView() {
   };
   sel.addEventListener('change', () => { custom.value = ''; render(); });
   custom.addEventListener('input', render);
-  wrap.appendChild(pageHeader({ title: 'Conjugueur', iconName: 'languages', subtitle: '7 temps, verbes réguliers et irréguliers usuels, avec écoute de la conjugaison.' }));
+  wrap.appendChild(pageHeader({ title: 'Conjugueur', iconName: 'languages', subtitle: '7 temps, verbes réguliers et irréguliers usuels.' }));
   wrap.appendChild(h('div', { class: 'card', style: { marginBottom: '14px', display: 'flex', gap: '10px', flexWrap: 'wrap' } }, sel, custom));
   wrap.appendChild(out);
   render();
@@ -296,19 +288,19 @@ function lexiqueView() {
     if (lang === 'en') {
       const rows = LEX_EN.filter(([w, f, ex]) => !term || w.includes(term) || f.toLowerCase().includes(term) || ex.toLowerCase().includes(term));
       out.appendChild(h('div', { class: 'card' }, h('table', { class: 'table' },
-        h('thead', {}, h('tr', {}, h('th', { text: 'Anglais' }), h('th', { text: 'Français' }), h('th', { text: 'Exemple' }), h('th', {}))),
+        h('thead', {}, h('tr', {}, h('th', { text: 'Anglais' }), h('th', { text: 'Français' }), h('th', { text: 'Exemple' }))),
         h('tbody', {}, ...rows.map(([w, f, ex]) => h('tr', {},
           h('td', { html: `<b>${esc(w)}</b>` }), h('td', { text: f }), h('td', { class: 'tiny muted', text: ex }),
-          h('td', {}, h('button', { class: 'icon-btn', html: ico('volume-2'), onclick: () => { speak(w); } }))))))));
+        ))))));
       if (!rows.length) out.appendChild(emptyState({ icon: 'search', title: 'Aucun résultat' }));
     } else {
       const rows = LEX_ZH.filter(([z, p, f, ex]) => !term || z.includes(term) || p.includes(term) || f.toLowerCase().includes(term));
       out.appendChild(h('div', { class: 'card' }, h('table', { class: 'table' },
-        h('thead', {}, h('tr', {}, h('th', { text: 'Caractères' }), h('th', { text: 'Pinyin' }), h('th', { text: 'Français' }), h('th', { text: 'Exemple' }), h('th', {}))),
+        h('thead', {}, h('tr', {}, h('th', { text: 'Caractères' }), h('th', { text: 'Pinyin' }), h('th', { text: 'Français' }), h('th', { text: 'Exemple' }))),
         h('tbody', {}, ...rows.map(([z, p, f, ex]) => h('tr', {},
           h('td', { style: { fontSize: '18px' }, text: z }), h('td', { class: 'tiny', text: p }), h('td', { text: f }),
           h('td', { class: 'tiny muted', text: ex }),
-          h('td', {}, h('button', { class: 'icon-btn', html: ico('volume-2'), onclick: () => speakZh(z) }))))))));
+        ))))));
       if (!rows.length) out.appendChild(emptyState({ icon: 'search', title: 'Aucun résultat' }));
     }
   };
@@ -322,13 +314,6 @@ function lexiqueView() {
   wrap.appendChild(out);
   render();
   return wrap;
-}
-function speakZh(t) {
-  try {
-    if (!('speechSynthesis' in window)) return toast('Synthèse vocale indisponible', 'warn');
-    const u = new SpeechSynthesisUtterance(t); u.lang = 'zh-CN'; u.rate = 0.85;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
-  } catch { }
 }
 
 /* ============================ TABLEAU PÉRIODIQUE ============================ */

@@ -263,9 +263,6 @@
 .arena-scope .h-2\.5 {
   height: calc(var(--spacing) * 2.5);
 }
-.arena-scope .h-3 {
-  height: calc(var(--spacing) * 3);
-}
 .arena-scope .h-4 {
   height: calc(var(--spacing) * 4);
 }
@@ -283,9 +280,6 @@
 }
 .arena-scope .h-10 {
   height: calc(var(--spacing) * 10);
-}
-.arena-scope .h-56 {
-  height: calc(var(--spacing) * 56);
 }
 .arena-scope .h-\[22px\] {
   height: 22px;
@@ -971,9 +965,6 @@
 .arena-scope .text-\[16px\] {
   font-size: 16px;
 }
-.arena-scope .text-\[17px\] {
-  font-size: 17px;
-}
 .arena-scope .text-\[19px\] {
   font-size: 19px;
 }
@@ -982,16 +973,6 @@
 }
 .arena-scope .text-\[26px\] {
   font-size: 26px;
-}
-.arena-scope .text-\[30px\] {
-  font-size: 30px;
-}
-.arena-scope .text-\[36px\] {
-  font-size: 36px;
-}
-.arena-scope .leading-\[1\.9\] {
-  --tw-leading: 1.9;
-  line-height: 1.9;
 }
 .arena-scope .leading-none {
   --tw-leading: 1;

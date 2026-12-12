@@ -38,7 +38,6 @@
     "@codemirror/lang-javascript": "^6.2.5",
     "@codemirror/lang-python": "^6.2.1",
     "@codemirror/view": "^6.44.2",
-    "@huggingface/transformers": "4.3.2",
     "@mlc-ai/web-llm": "0.2.79",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",

@@ -1,5 +1,5 @@
 import {
-  BookOpen, Check, Download, Languages as LangIcon, PencilLine, Plus, RefreshCw, Trash2, Upload, Volume2, X,
+  BookOpen, Check, Download, Languages as LangIcon, PencilLine, Plus, RefreshCw, Trash2, Upload, X,
 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
@@ -18,13 +18,13 @@ import { addTimelineEvent } from '../../core/database/timelineService';
 import { writeFileDownload, toCsv } from '../../shared/utils/download';
 
 type Tab = 'revision' | 'vocabulaire' | 'exercices' | 'chinois';
-type ExerciseKind = 'traduction' | 'dictee' | 'conjugaison' | 'texte-a-trous' | 'association';
+type ExerciseKind = 'traduction' | 'conjugaison' | 'texte-a-trous' | 'association';
 
-const LANGS: Array<{ code: LangCode; label: string; speech: string }> = [
-  { code: 'fr', label: 'Français', speech: 'fr-FR' },
-  { code: 'en', label: 'Anglais', speech: 'en-GB' },
-  { code: 'zh', label: 'Chinois', speech: 'zh-CN' },
-  { code: 'es', label: 'Espagnol', speech: 'es-ES' },
+const LANGS: Array<{ code: LangCode; label: string }> = [
+  { code: 'fr', label: 'Français' },
+  { code: 'en', label: 'Anglais' },
+  { code: 'zh', label: 'Chinois' },
+  { code: 'es', label: 'Espagnol' },
 ];
 
 const CONJUGATION: Array<{ lang: LangCode; prompt: string; answer: string; hint: string }> = [
@@ -109,16 +109,6 @@ export function LanguagesPage() {
     setCardIndex((i) => Math.min(i + 1, cards.length));
   }
 
-  function speak(text: string, lang: LangCode) {
-    if (!('speechSynthesis' in window)) {
-      notify('Synthèse vocale indisponible', { tone: 'error' });
-      return;
-    }
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = LANGS.find((l) => l.code === lang)?.speech ?? 'fr-FR';
-    utterance.rate = 0.9;
-    window.speechSynthesis.speak(utterance);
-  }
 
   async function bumpProgress(lang: LangCode, skill: LangProgress['skill'], correct: boolean) {
     const id = `${lang}:${skill}`;
@@ -145,7 +135,7 @@ export function LanguagesPage() {
       const pool=TEXTS_A_TROUS.filter(c=>c.lang===exerciseLang),q=pool[currentText%Math.max(1,pool.length)];
       return {prompt:q?.text||'Aucun texte dans cette langue.',expected:q?q.blanks:[],conceptId};
     }
-    return {prompt:!item?'Ajoute une liste de vocabulaire dans cette langue.':exerciseKind==='dictee'?'Écoute le mot, puis écris-le.':exerciseKind==='association'?`Quel mot correspond à « ${item.translation} » ?`:`Traduis « ${item.term} » en français.`,expected:item?[exerciseKind==='traduction'?item.translation:item.term]:[],conceptId,audio:item?.term};
+    return {prompt:!item?'Ajoute une liste de vocabulaire dans cette langue.':exerciseKind==='association'?`Quel mot correspond à « ${item.translation} » ?`:`Traduis « ${item.term} » en français.`,expected:item?[exerciseKind==='traduction'?item.translation:item.term]:[],conceptId};
   },[lists,exerciseLang,exerciseKind,currentText]);
   async function validateExercise() {
     if(feedback||!answer.trim()||!question.expected.length)return;
@@ -175,7 +165,7 @@ export function LanguagesPage() {
       durationMs: 12_000,
       skipMistake: false,
     });
-    await bumpProgress(exerciseLang, exerciseKind === 'dictee' ? 'dictee' : exerciseKind === 'conjugaison' ? 'conjugaison' : 'traduction', isCorrect);
+    await bumpProgress(exerciseLang, exerciseKind === 'conjugaison' ? 'conjugaison' : 'traduction', isCorrect);
     setAnswer('');
   }
 
@@ -213,7 +203,7 @@ export function LanguagesPage() {
       <PageHeader
         eyebrow="Module 10"
         title="STUDYX Languages"
-        description="Flashcards à répétition espacée, traduction, dictée, conjugaison et espace chinois avec tracé des caractères. Les données de tracé sont locales."
+        description="Flashcards à répétition espacée, traduction, conjugaison et espace chinois avec tracé des caractères. Les données de tracé sont locales."
         actions={
           <>
             <Button variant="outline" icon={<Upload size={14} />} onClick={() => document.getElementById('csv-input')?.click()}>Importer CSV</Button>
@@ -286,7 +276,6 @@ export function LanguagesPage() {
                       <Button variant="primary" onClick={() => grade(4)} title="Facile (4)">Facile</Button>
                     </>
                   )}
-                  <Button variant="ghost" icon={<Volume2 size={14} />} onClick={() => speak(current.front, 'en')} aria-label="Écouter" />
                 </div>
                 <p className="mt-2 text-center text-[10.5px] text-ink-3">
                   Intervalle SM-2 borné entre 1 et 120 jours. Échéance actuelle : dans {current.intervalDays || 1} jour(s).
@@ -341,7 +330,6 @@ export function LanguagesPage() {
                   <p className="text-[11px] text-ink-3">{list.items.length} entrée(s) · {LANGS.find((l) => l.code === list.lang)?.label}</p>
                 </div>
                 <div className="flex gap-1">
-                  <Button size="sm" variant="ghost" icon={<Volume2 size={12} />} onClick={() => list.items[0] && speak(list.items[0].term, list.lang)} aria-label="Écouter le premier mot" />
                   <Button
                     size="sm"
                     variant="ghost"
@@ -360,9 +348,6 @@ export function LanguagesPage() {
                     <span className="min-w-0 flex-1 truncate font-medium">{item.term}</span>
                     {item.pinyin && <span className="shrink-0 text-[11px] text-ink-3">{item.pinyin}</span>}
                     <span className="min-w-0 flex-1 truncate text-right text-ink-2">{item.translation}</span>
-                    <button onClick={() => speak(item.term, list.lang)} className="text-ink-3 hover:text-primary" aria-label="Écouter">
-                      <Volume2 size={11} />
-                    </button>
                   </li>
                 ))}
               </ul>
@@ -383,7 +368,6 @@ export function LanguagesPage() {
               <Select value={exerciseKind} onChange={(e) => { setExerciseKind(e.target.value as ExerciseKind); setFeedback(null);setAnswer(''); }} className="w-auto" aria-label="Type d’exercice">
                 <option value="traduction">Traduction</option>
                 <option value="conjugaison">Conjugaison</option>
-                <option value="dictee">Dictée</option>
                 <option value="texte-a-trous">Texte à trous</option>
                 <option value="association">Association</option>
               </Select>
@@ -392,7 +376,7 @@ export function LanguagesPage() {
               )}
             </div>
             <div className="rounded-[11px] bg-surface-2 px-3 py-3 text-[13px] leading-relaxed">
-              {question.prompt}{exerciseKind==='dictee'&&question.audio&&<Button size="sm" onClick={()=>speak(question.audio!,exerciseLang)}>Écouter le mot</Button>}
+              {question.prompt}
             </div>
             <div className="mt-2 flex flex-col gap-1.5 sm:flex-row">
               <Input value={answer} onChange={(e) => setAnswer(e.target.value)} placeholder="Votre réponse…" onKeyDown={(e) => e.key === 'Enter' && validateExercise()} aria-label="Votre réponse" />
@@ -420,20 +404,12 @@ export function LanguagesPage() {
                 );
               })}
             </Card>
-            <Card padding="md" className="bg-surface-2">
-              <p className="section-title mb-1">Prononciation</p>
-              <p className="text-[11.5px] leading-relaxed text-ink-3">
-                La reconnaissance vocale reste facultative. Ses résultats ne constituent jamais une évaluation certaine
-                de la prononciation : ils sont présentés comme un simple indice d’entraînement, et seul l’appareil traite l’audio
-                lorsque le navigateur le permet hors ligne.
-              </p>
-            </Card>
           </div>
         </div>
       )}
 
       {tab === 'chinois' && (
-        <ChineseSpace list={chineseList ?? null} onSpeak={speak} onProgress={bumpProgress} />
+        <ChineseSpace list={chineseList ?? null} onProgress={bumpProgress} />
       )}
 
       <NewCardModal
@@ -449,10 +425,9 @@ export function LanguagesPage() {
 /* ------------------------------- Espace chinois ---------------------------- */
 
 function ChineseSpace({
-  list, onSpeak, onProgress,
+  list, onProgress,
 }: {
   list: VocabularyList | null;
-  onSpeak: (text: string, lang: LangCode) => void;
   onProgress: (lang: LangCode, skill: LangProgress['skill'], correct: boolean) => Promise<void>;
 }) {
   const [selected, setSelected] = useState(list?.items[0]?.term?.[0] ?? '你');
@@ -552,7 +527,6 @@ function ChineseSpace({
               >
                 Écrire (quiz)
               </Button>
-              <Button size="sm" variant="ghost" icon={<Volume2 size={13} />} onClick={() => onSpeak(selected, 'zh')}>Écouter</Button>
             </div>
             {dataAvailable === false && (
               <p className="mt-1.5 text-[10.5px] text-danger">
@@ -620,7 +594,6 @@ function ChineseSpace({
             <li>4ᵉ ton : descendant — <span className="text-[14px]">mà</span></li>
             <li>Ton neutre : léger et bref — <span className="text-[14px]">ma</span></li>
           </ul>
-          <Button size="sm" variant="outline" className="mt-1.5" icon={<Volume2 size={13} />} onClick={() => onSpeak('妈 麻 马 骂 吗', 'zh')}>Écouter les tons</Button>
         </Card>
       </div>
     </div>
