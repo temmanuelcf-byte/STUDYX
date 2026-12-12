@@ -268,12 +268,19 @@ function detectHeadings(pages) {
 }
 
 export function deleteDocument(id) {
+  const {ai,settings,library}=store.state;
+  const doc=ai.documents.find(d=>d.id===id);
+  if(!doc)return;
+  const book=library?.books?.find(b=>b.sourceDocId===id);
+  settings.documentBin||=[];
+  settings.documentBin.unshift({doc,book,name:doc.name,at:Date.now(),cards:settings.noteCardDrafts?.[id],draft:settings.scanDraft?.id===id?settings.scanDraft:null});
+  if(book)library.books=library.books.filter(b=>b!==book);
   if(store.state.settings.noteCardDrafts)delete store.state.settings.noteCardDrafts[id];
   if(store.state.settings.scanDraft?.id===id)delete store.state.settings.scanDraft;
-  const doc=store.state.ai.documents.find(d=>d.id===id);if(doc?.blobKey)void blobStore.del(doc.blobKey);
+
   store.state.ai.documents = (store.state.ai.documents || []).filter((d) => d.id !== id);
   invalidateIndex();
-  store.save();
+  store.save();store.emit('change');
 }
 
 /** Texte complet d'un document pour l'aperçu (sans relancer l'extraction). */

@@ -60,7 +60,7 @@ export function PronoteProvider({workspace, accessToken, children}: {
     if (expiredConnection.has(e?.code)) {
       setStatus(s => s && ({...s, connected: false, linkState: s.linked ? 'remembered' : s.linkState}));
     }
-    if (e?.code === 'CONNECTOR_UNAVAILABLE') setService('offline');
+    if (e?.code === 'CONNECTOR_UNAVAILABLE' || e?.code === 'ORIGIN_DENIED' || service === 'checking') setService('offline');
     if (e?.code === 'STUDYX_AUTH_REQUIRED' || e?.code === 'AUTH_UNAVAILABLE') setService('auth');
   }
 

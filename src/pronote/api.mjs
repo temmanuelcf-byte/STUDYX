@@ -3,6 +3,8 @@ export class PronoteError extends Error {
   constructor(code, message, retryAfterSeconds = 0) { super(message); this.code = code; this.retryAfterSeconds = retryAfterSeconds; }
 }
 const MESSAGES = {
+  ORIGIN_DENIED: 'Le serveur PRONOTE ne reconnaît pas cette adresse STUDYX.',
+  INVALID_INPUT: 'Vérifie les informations saisies et le format du QR code.',
   SESSION_EXPIRED: 'La session PRONOTE a expiré. Vérifie le service ou reconnecte PRONOTE.',
   NOT_CONNECTED: 'Connecte PRONOTE avant de synchroniser.',
   RATE_LIMITED: 'La synchronisation est trop rapprochée. Réessaie dans quelques minutes.',
@@ -17,7 +19,7 @@ const MESSAGES = {
   LINK_RECONNECT_REQUIRED: 'PRONOTE demande une nouvelle connexion. Reconnecte ton espace élève pour rétablir la liaison.',
   WORKSPACE_REQUIRED: 'Recharge STUDYX pour identifier ton espace de données.',
   ACCOUNT_PIN_REQUIRED: 'PRONOTE demande un code de sécurité supplémentaire. Renseigne-le dans le champ prévu.',
-  ORIGIN_DENIED: 'Cette adresse STUDYX n’est pas autorisée par le service Python.',
+
   CSRF_INVALID: 'La session de connexion a changé. Recharge les paramètres PRONOTE.',
   WORKSPACE_MISMATCH: 'Reconnecte PRONOTE dans cet espace STUDYX.',
   INSTANCE_NOT_ALLOWED: 'Ce connecteur accepte uniquement ton établissement et la démonstration officielle.',
@@ -30,7 +32,10 @@ export function createPronoteAPI(workspace, fetcher = (...args) => fetch(...args
   async function request(path, body) {
     const headers = { Accept: 'application/json', 'X-STUDYX-Workspace': workspace };
     const token = workspace === 'guest' ? undefined : accessToken();
-    if (token) headers.Authorization = `Bearer ${token}`;
+    if (token) {
+      if (typeof location !== 'undefined' && location.hostname.endsWith('.chatgpt.site')) headers['X-STUDYX-Account'] = 'Bearer ' + token;
+      else headers.Authorization = 'Bearer ' + token;
+    }
     if (body !== undefined) { headers['Content-Type'] = 'application/json'; headers['X-STUDYX-CSRF'] = csrf; }
     let response, result;
     try {

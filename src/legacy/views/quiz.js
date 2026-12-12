@@ -161,13 +161,16 @@ export function quizSessionView({ lessonId } = {}) {
   let selected = [];
   let validated = false;
   let timerId = null;
-  let finished=false;
-  window.addEventListener('studyx:dispose',()=>clearInterval(timerId),{once:true});
+  let finished=false, examTimer,expired=false;
+  window.addEventListener('studyx:dispose',()=>{clearInterval(timerId);clearInterval(examTimer)},{once:true});
   const qStart = { at: Date.now() };
 
   const top = h('div', { class: 'quiz-top' });
   const container = h('div', {});
   const foot = h('div', { class: 'quiz-foot' });
+  const clock=h('div',{class:'sx-clock',role:'timer'});
+  const limit=opts.exam&&Number(opts.duration)>0 ? Math.min(60,Number(opts.duration))*60000 : 0;
+  if(limit)root.append(clock);
   root.append(top, container, foot);
 
   function persist() {
@@ -300,12 +303,12 @@ export function quizSessionView({ lessonId } = {}) {
   }
 
   function drawSummary() {
-    if(finished)return;finished=true;validated=true;clearInterval(timerId);clear(container); clear(foot); clear(top);
+    if(finished)return;finished=true;validated=true;clearInterval(examTimer);clock.remove();clearInterval(timerId);clear(container); clear(foot); clear(top);
     const good = state.answers.filter(a => a?.ok).length;
     const total = state.questions.length;
     const answered = state.answers.filter(a => a).length;
     const score = total ? good / total : 0;
-    const time = Math.round((Date.now() - state.startedAt) / 1000);
+    const time = Math.round(Math.min(limit||Infinity,Date.now() - state.startedAt) / 1000);
     sessionStorage.removeItem(resumeKey);
 
     store.state.quizSessions.unshift({
@@ -322,9 +325,9 @@ export function quizSessionView({ lessonId } = {}) {
     store.addXP(Math.round(score * 20) + 5, 'session');
     store.save();
 
-    const wrong = state.questions.filter((q, i) => state.answers[i] && !state.answers[i].ok);
+    const wrong = state.questions.filter((q, i) => !state.answers[i]?.ok);
     container.appendChild(h('div', { class: 'qcard', style: { textAlign: 'center' } },
-      h('div', { style: { fontSize: '15px', fontWeight: '650', color: 'var(--text-2)' }, text: 'Session terminée' }),
+      h('div', { style: { fontSize: '15px', fontWeight: '650', color: 'var(--text-2)' }, text: expired?'Temps écoulé':'Session terminée' }),
       h('div', { style: { fontSize: '46px', fontWeight: '700', letterSpacing: '-.04em', margin: '6px 0' }, text: `${good}/${total}` }),
       h('div', { class: 'muted', style: { fontSize: '14px' }, text: `${Math.round(score * 100)} % de réussite · ${fmtMin(Math.round(time / 60))}` }),
       h('div', { class: 'bar', style: { marginTop: '14px' } }, h('i', { style: { width: `${score * 100}%`, background: score >= 0.7 ? 'var(--ok)' : 'var(--warn)' } })),
@@ -333,15 +336,16 @@ export function quizSessionView({ lessonId } = {}) {
         h('span', { class: 'chip', html: `${ico('x-circle')}<span>${total - good} erreurs</span>` }),
         h('span', { class: 'chip', html: `${ico('sparkles')}<span>+${Math.round(score * 20) + 5} XP</span>` }))));
 
-    if (wrong.length) {
+    if (wrong.length || opts.exam) {
       const list = h('div', { class: 'list', style: { marginTop: '16px' } });
-      wrong.forEach(q => {
+      (opts.exam?state.questions:wrong).forEach(q => {
+        const answer=state.answers[state.questions.indexOf(q)];
         list.appendChild(h('div', { class: 'row', style: { alignItems: 'flex-start' } },
-          h('span', { class: 'sub-ico', style: { background: 'color-mix(in srgb, var(--err) 12%, transparent)', color: 'var(--err)' }, html: icon('x-circle') }),
+          h('span', { class: 'sub-ico', html: icon(answer?.ok?'check-circle':'x-circle'),style:{color:answer?.ok?'var(--ok)':'var(--err)'} }),
           h('div', { class: 'grow' }, h('div', { class: 't', style: { fontSize: '12.5px' }, html: formatPrompt(q.prompt) }),
-            h('div', { class: 's', style: { whiteSpace: 'normal' }, text: `Bonne réponse : ${q.options[q.answer[0]]?.t||'—'} — ${q.explain||''}` }))));
+            h('div', { class: 's', style: { whiteSpace: 'normal' }, text: `Ta réponse : ${q.options[answer?.given]?.t||'Sans réponse'} · Correction : ${q.answer.map(i=>q.options[i]?.t).join(' / ')}. ${q.explain||''}` }))));
       });
-      container.appendChild(h('div', { class: 'sec-h' }, h('h2', { text: 'À revoir' })), list);
+      container.appendChild(h('div', { class: 'sec-h' }, h('h2', { text: opts.exam?'Correction détaillée':'À revoir' })), list);
     }
     foot.append(...[
       h('a', { class: 'btn', href: '#/erreurs', html: `${ico('alert')}<span>Carnet d’erreurs</span>` }),
@@ -364,6 +368,15 @@ export function quizSessionView({ lessonId } = {}) {
   document.addEventListener('keydown',keys);window.addEventListener('studyx:dispose',()=>document.removeEventListener('keydown',keys),{once:true});
 
   drawQuestion();
+  if(limit&&!finished){
+    persist();
+    const tick=()=>{
+      const left=Math.max(0,Math.ceil((state.startedAt+limit-Date.now())/1000));
+      clock.textContent='Temps restant · '+Math.floor(left/60)+' min '+String(left%60).padStart(2,'0')+' s';
+      if(!left){expired=true;drawSummary()}
+    };
+    examTimer=setInterval(tick,500);tick();
+  }
   return root;
 }
 

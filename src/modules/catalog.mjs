@@ -1,5 +1,9 @@
 /** Routes to working features; limitations describe capabilities, not fake connection states. */
 export const modules=[
+ ['Réviser à deux','Réviser','/duo','Quiz en duo sur un même appareil.'],
+ ['Mes contrôles','Organiser','/echeances','Dates et planning de préparation.'],
+ ['Bilan de la semaine','Organiser','/bilan','Temps de travail, quiz et points.'],
+ ['Corbeille','Organiser','/corbeille','Récupérer mes documents.'],
  ['STUDYX Brain','Comprendre','/brain','Carte de connaissances reliée à tes cours et à tes résultats.'],
  ['STUDYX Mastery','Réviser','/mastery','Maîtrise par notion, révisions et lacunes calculées sur tes tentatives.'],
  ['STUDYX Mistakes','Réviser','/mistakes','Erreurs expliquées, classées et transformées en cartes de révision.'],

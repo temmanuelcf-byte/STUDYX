@@ -232,7 +232,7 @@ export function aiDocumentsView() {
       h('div', { class: 'chips' },
         h('button', { class: 'btn sm', text: 'Aperçu', onclick: () => previewDoc(d) }),
         h('button', { class: 'btn sm ghost', text: 'Réassocier', onclick: () => reassign(d) }),
-        h('button', { class: 'btn sm ghost danger', text: 'Supprimer', onclick: async () => { if (await confirmDialog({ title: 'Supprimer', message: `Supprimer « ${d.name} » et ses passages indexés ?${d.origin==='scanner'?' Les brouillons associés seront effacés. Les flashcards déjà validées et les fiches Studio restent conservées.':''}`, ok: 'Supprimer', danger: true })) { deleteDocument(d.id); renderList(); toast('Document supprimé'); } } })),
+        h('button', { class: 'btn sm ghost danger', text: 'Supprimer', onclick: async () => { if (await confirmDialog({ title: 'Supprimer', message: `Mettre « ${d.name} » et ses passages indexés à la corbeille ?${d.origin==='scanner'?' Les brouillons associés seront mis à la corbeille. Les flashcards déjà validées et les fiches Studio restent conservées.':''}`, ok: 'Supprimer', danger: true })) { deleteDocument(d.id); renderList(); toast('Document mis à la corbeille'); } } })),
       d.failedPages?.length ? h('div', { class: 'ai-callout warn' }, h('span', { html: icon('alert') }), h('p', { text: `${d.failedPages.length} page(s) sans texte : ${d.failedPages.map((p) => `p.${p.page ?? '?'} (${p.reason})`).join(', ')}. Ces pages ne sont pas indexées.` })) : null,
       d.ocr ? h('div', { class: 'tiny muted', text: 'Texte obtenu par OCR : une relecture est conseillée, la reconnaissance n’est jamais parfaite.' }) : null)));
   }
