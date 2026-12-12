@@ -22,7 +22,7 @@ const MESSAGES = {
   WORKSPACE_MISMATCH: 'Reconnecte PRONOTE dans cet espace STUDYX.',
   INSTANCE_NOT_ALLOWED: 'Ce connecteur accepte uniquement ton établissement et la démonstration officielle.',
   UPSTREAM_UNAVAILABLE: 'PRONOTE ne répond pas ou cette version est incompatible. Le cache reste consultable.',
-  CONNECTOR_UNAVAILABLE: 'Le service Python est arrêté ou inaccessible. Démarre-le puis réessaie.',
+  CONNECTOR_UNAVAILABLE: 'STUDYX ne peut pas joindre le service de synchronisation. Tu peux toujours importer un calendrier ICS.',
 };
 /** @param {string} workspace @param {typeof fetch} [fetcher] @param {() => string | undefined} [accessToken] */
 export function createPronoteAPI(workspace, fetcher = (...args) => fetch(...args), accessToken = () => undefined) {
