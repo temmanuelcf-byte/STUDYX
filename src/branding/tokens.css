@@ -1,0 +1,12 @@
+:root {
+ --studyx-primary:#43129A;
+ --studyx-primary-light:#792EF0;
+ --studyx-secondary:#EDF3EB;
+ --studyx-secondary-warm:#DFCCB2;
+ --studyx-accent:#08B0D1;
+ --studyx-accent-light:#32C4E0;
+ --studyx-gradient-brand:linear-gradient(135deg,#43129A,#792EF0);
+ --studyx-gradient-action:linear-gradient(90deg,#08B0D1,#32C4E0);
+ --studyx-gradient-ai:linear-gradient(120deg,#43129A,#792EF0,#08B0D1);
+ --studyx-font-family:Inter,Arial,sans-serif;
+}

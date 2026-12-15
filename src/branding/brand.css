@@ -1,3 +1,37 @@
-.studyx-brand-mark{display:block;width:44px;height:44px;object-fit:contain;flex-shrink:0;border-radius:24%;background:#fff;box-shadow:0 2px 8px #001c401a}.public-brand>.studyx-brand-mark{width:48px;height:48px}.mini-brand>.studyx-brand-mark{width:28px;height:28px;border-radius:7px}.brand .brand-x,.public-brand b{color:#0089ed}.compact .brand>.studyx-brand-mark{width:40px;height:40px}.app-sidebar .brand{gap:11px}.auth-story .studyx-brand-mark{box-shadow:0 3px 16px #0002}@media(max-width:650px){.public-brand>.studyx-brand-mark{width:38px;height:38px}}
+@import './tokens.css';
 
-.public-page .public-brand b,.auth-page .public-brand b{color:#0089ed}
+.studyx-brand-mark {
+  display: block;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: 24%;
+  box-shadow: 0 3px 12px #15121d30;
+}
+
+.studyx-brand-mark img { width: 100%; height: 100%; display: none; }
+.studyx-brand-mark .studyx-icon-standard { display: block; }
+[data-theme="apple-dark"] .app-sidebar .studyx-icon-dark,
+[data-theme="apple-light"] .app-sidebar .studyx-icon-light { display: block; }
+[data-theme="apple-dark"] .app-sidebar .studyx-icon-standard,
+[data-theme="apple-light"] .app-sidebar .studyx-icon-standard { display: none; }
+.mini-brand > .studyx-brand-mark { width: 28px; height: 28px; }
+.compact .brand > .studyx-brand-mark { width: 40px; height: 40px; }
+
+.studyx-wordmark { display: inline-flex; align-items: center; flex: 0 0 auto; max-width: 100%; }
+.studyx-wordmark img { display: none; width: 128px; height: auto; }
+.studyx-wordmark .studyx-logo-dark { display: block; }
+[data-theme="apple-light"] .app-sidebar .studyx-logo-dark,
+.public-page .public-brand .studyx-logo-dark { display: none; }
+[data-theme="apple-light"] .app-sidebar .studyx-logo-light,
+.public-page .public-brand .studyx-logo-purple { display: block; }
+
+.public-page .public-brand {
+  background: var(--studyx-primary);
+  padding: 8px 11px;
+  border-radius: 10px;
+}
+.public-brand .studyx-wordmark img { width: clamp(94px, 22vw, 128px); }
+.app-sidebar .brand { gap: 11px; }
+.app-sidebar .brand small { display: block; margin-top: 5px; }

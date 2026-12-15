@@ -7,29 +7,29 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#080C1C",
-  "theme_color": "#080C1C",
+  "background_color": "#15121D",
+  "theme_color": "#15121D",
   "icons": [
     {
-      "src": "/icons/studyx-logo-192.png",
+      "src": "/icons/01b/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/studyx-logo-512.png",
+      "src": "/icons/01b/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/studyx-maskable-512.png",
+      "src": "/icons/01b/maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/icons/studyx-favicon.svg",
+      "src": "/icons/01b/icon-standard.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"

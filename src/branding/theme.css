@@ -1,0 +1,94 @@
+/* Brand 01B. Keep semantic colors for scores, alerts and subject labels. */
+:root,
+[data-theme="apple-dark"] {
+  --bg: #15121d;
+  --card: #20192d;
+  --card-2: #2b213a;
+  --bg-elev: #352947;
+  --text: var(--studyx-secondary);
+  --text-2: #d3cad9;
+  --text-3: #bcb0cb;
+  --accent: #bd9bff;
+  --sbbg: #1d1728f0;
+  --topbg: #181321ed;
+  --glass: #2b213ade;
+  --border: #dfcaff25;
+  --border-strong: #dfcaff48;
+  --studyx-ink-action: #06242c;
+  --studyx-focus: var(--studyx-accent-light);
+}
+
+[data-theme="apple-light"] {
+  --bg: var(--studyx-secondary);
+  --card: #fcfdf9;
+  --card-2: #eae7f0;
+  --bg-elev: #fff;
+  --text: #261b35;
+  --text-2: #4e425c;
+  --text-3: #655772;
+  --accent: var(--studyx-primary);
+  --sbbg: #fcfdf9f1;
+  --topbg: #edf3ebed;
+  --glass: #fcfdf9df;
+  --border: #43129a24;
+  --border-strong: #43129a42;
+  --studyx-focus: #006f86;
+}
+
+.studyx-shell.reference-shell {
+  --ref-blue: var(--accent);
+  --ref-blue-soft: color-mix(in srgb, var(--accent) 15%, var(--card));
+  --accent-soft: color-mix(in srgb, var(--accent) 16%, transparent);
+  --ref-shadow: 0 5px 16px #2c144210;
+}
+
+[data-theme] .reference-shell .app-sidebar nav a.active,
+[data-theme] .reference-shell .ref-section-title > a { color: var(--accent); }
+
+.reference-shell .ref-greeting {
+  background: var(--studyx-gradient-brand);
+  box-shadow: 0 10px 24px #43129a32;
+  color: white;
+}
+
+.reference-shell .ref-greeting .ref-graduation {
+  color: var(--studyx-secondary-warm);
+}
+
+.reference-shell .primary,
+.reference-shell .btn.pri,
+:is(.public-page,.auth-page) .public-button:not(.ghost) {
+  background: var(--studyx-gradient-action);
+  border-color: var(--studyx-accent);
+  color: var(--studyx-ink-action) !important;
+  box-shadow: 0 5px 16px #08b0d12b;
+}
+
+.reference-shell .primary:hover,
+.reference-shell .btn.pri:hover,
+:is(.public-page,.auth-page) .public-button:not(.ghost):hover {
+  background: var(--studyx-accent-light);
+}
+
+:is(.studyx-shell,.public-page,.auth-page,.privacy-page) :is(a,button,input,textarea,select):focus-visible {
+  outline-color: var(--studyx-focus);
+}
+
+:is(.public-page,.auth-page,.privacy-page):is(.public-page,.auth-page,.privacy-page) {
+  --pub-bg: #15121d;
+  --pub-surface: #211a2d;
+  --pub-border: #dfcaff35;
+  --pub-muted: #d3cad9;
+  --studyx-focus: var(--studyx-accent-light);
+  --accent: #bd9bff;
+  color: var(--studyx-secondary);
+  font-family: var(--studyx-font-family);
+}
+
+.public-page .public-bento article,
+.auth-page .auth-card { background: var(--pub-surface); }
+.auth-page .auth-card input { background: var(--pub-bg); }
+.public-page .hero-copy > p,
+.auth-page .auth-story > p { color: var(--pub-muted); }
+.public-page :is(.public-eyebrow,.public-hero em,.public-section h2 em,.public-final em),
+.auth-page .auth-story h1 em { color: var(--studyx-secondary-warm); }
