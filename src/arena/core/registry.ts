@@ -17,6 +17,7 @@ import {
   Globe2,
   Layers,
   Mic,
+  Repeat,
   ShieldCheck,
   Sparkles,
   SquareFunction,
@@ -131,6 +132,13 @@ export const MODULES: ModuleDefinition[] = [
       'Éditeur multi-fichiers, Python via Pyodide dans un Web Worker, prévisualisation HTML/CSS/JS isolée, exercices corrigés.',
     route: '/code', icon: Code2, phase: 4, group: 'Outils', enabledByDefault: true,
     requiresBrowser: ['Pyodide (téléchargement unique, optionnel)', 'CodeMirror'],
+  },
+  {
+    id: 'memoire', number: '13', name: 'STUDYX Mémoire', short: 'Mémoire',
+    tagline: 'La répétition espacée, expliquée.',
+    description: 'Moteur FSRS-6 avec file du jour, historique des réponses, prévision des échéances, gestion des difficultés, 100 cartes de seconde embarquées et ponts vers Mastery, Brain et Mistakes.',
+    route: '/memoire', icon: Repeat, phase: 4, group: 'Intelligence', enabledByDefault: true,
+    requiresBrowser: ['IndexedDB'],
   },
 ];
 

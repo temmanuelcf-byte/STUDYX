@@ -3,6 +3,7 @@
  */
 import {sharedRows,writeShared} from './host';
 import { store, blobStore } from '../../../legacy/core/store.js';
+import type { CardReviewLog } from '../srs/types';
 import type {
   AnnotatedMap,
   Assessment,
@@ -36,7 +37,7 @@ import type {
 
 export const DB_NAME = 'STUDYX shared workspace';
 export const DB_VERSION = 1;
-export const TABLE_NAMES = ['subjects', 'chapters', 'concepts', 'conceptLinks', 'exercises', 'attempts', 'mistakes', 'mastery', 'reviewSessions', 'flashcards', 'decks', 'projects', 'timeline', 'oralSessions', 'vocabLists', 'langProgress', 'maps', 'historyEvents', 'historyPeriods', 'customTimelines', 'codeProjects', 'timetable', 'homework', 'assessments', 'goals', 'prefs', 'searchIndex'] as const;
+export const TABLE_NAMES = ['subjects', 'chapters', 'concepts', 'conceptLinks', 'exercises', 'attempts', 'mistakes', 'mastery', 'reviewSessions', 'flashcards', 'cardReviews', 'decks', 'projects', 'timeline', 'oralSessions', 'vocabLists', 'langProgress', 'maps', 'historyEvents', 'historyPeriods', 'customTimelines', 'codeProjects', 'timetable', 'homework', 'assessments', 'goals', 'prefs', 'searchIndex'] as const;
 export type Row = Record<string, any>;
 let queue: Promise<any> = Promise.resolve();
 export function tablesState(): Record<string, Row[]> {
@@ -129,6 +130,7 @@ export class StudyxDB {
  mastery = new Table<MasteryRecord>('mastery', 'conceptId');
  reviewSessions = new Table<ReviewSession>('reviewSessions');
  flashcards = new Table<Flashcard>('flashcards');
+ cardReviews = new Table<CardReviewLog>('cardReviews');
  decks = new Table<Deck>('decks');
  projects = new Table<Project>('projects');
  timeline = new Table<TimelineEvent>('timeline');

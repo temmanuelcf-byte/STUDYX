@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://studyx.app/schemas/flashcards-v1.schema.json",
+  "title": "STUDYX Flashcards — format des paquets v1",
+  "description": "Contrat des fichiers de flashcards STUDYX (src/arena/content/flashcards/*.json). Validé par src/arena/core/srs/format.mjs et par tests/flashcards-content.test.mjs. Aucun script, aucun HTML : texte, formules LaTeX simples et SVG en ligne sûrs uniquement.",
+  "type": "object",
+  "required": ["format", "version", "pack", "title", "subject", "cards"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": "studyx-flashcards" },
+    "version": { "const": 1 },
+    "pack": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60 },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "subject": { "enum": ["fr", "math", "pc", "svt", "hg", "emc", "ang", "esp", "zh", "es", "snt", "hlp"] },
+    "language": { "type": "string", "minLength": 2, "maxLength": 5 },
+    "source": { "type": "string", "maxLength": 300 },
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/card" }
+    }
+  },
+  "$defs": {
+    "card": {
+      "type": "object",
+      "required": ["id", "type", "subject", "front", "back"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "maxLength": 80,
+          "description": "Identifiant global unique, stable (kebab-case)."
+        },
+        "type": { "enum": ["text", "cloze", "math", "visual", "vocab", "hanzi"] },
+        "subject": { "enum": ["fr", "math", "pc", "svt", "hg", "emc", "ang", "esp", "zh", "es", "snt", "hlp"] },
+        "front": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "back": { "type": "string", "minLength": 1, "maxLength": 4000 },
+        "extra": { "type": "string", "maxLength": 4000 },
+        "chapter": { "type": "string", "maxLength": 60 },
+        "latex": { "type": "string", "maxLength": 500 },
+        "svg": {
+          "type": "string",
+          "maxLength": 6000,
+          "description": "SVG en ligne : commence par <svg, termine par </svg>, sans <script>, sans gestionnaire d’événement, sans foreignObject."
+        },
+        "pinyin": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "translation": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "tags": {
+          "type": "array",
+          "maxItems": 8,
+          "items": { "type": "string", "maxLength": 40 }
+        },
+        "source": { "type": "string", "maxLength": 200 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "cloze" } } },
+          "then": { "description": "Le recto doit contenir au moins un trou [[réponse]] ; le verso ne doit pas contenir [[." }
+        },
+        {
+          "if": { "properties": { "type": { "const": "hanzi" } } },
+          "then": { "required": ["pinyin"] }
+        },
+        {
+          "if": { "properties": { "type": { "const": "visual" } } },
+          "then": { "required": ["svg"] }
+        }
+      ]
+    }
+  }
+}

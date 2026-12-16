@@ -1,0 +1,91 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "espagnol",
+  "title": "Espagnol — Seconde (LV2)",
+  "subject": "esp",
+  "language": "es",
+  "source": "Vocabulaire et grammaire d’espagnol de seconde — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "espagnol-001",
+      "type": "text",
+      "subject": "esp",
+      "chapter": "ser-estar",
+      "front": "Quand utiliser SER et quand utiliser ESTAR ?",
+      "back": "SER : identité, caractéristiques permanentes, origine, heure (« Soy estudiante »). ESTAR : états passagers, localisation, émotions du moment (« Estoy cansado »).",
+      "difficulty": 3,
+      "tags": ["grammaire", "verbes"],
+      "source": "Grammaire de seconde"
+    },
+    {
+      "id": "espagnol-002",
+      "type": "vocab",
+      "subject": "esp",
+      "chapter": "quotidien",
+      "front": "la biblioteca",
+      "back": "la bibliothèque",
+      "translation": "la bibliothèque",
+      "difficulty": 1,
+      "tags": ["vocabulaire"],
+      "source": "Lexique de seconde"
+    },
+    {
+      "id": "espagnol-003",
+      "type": "vocab",
+      "subject": "esp",
+      "chapter": "quotidien",
+      "front": "el desayuno",
+      "back": "le petit-déjeuner",
+      "translation": "le petit-déjeuner",
+      "difficulty": 1,
+      "tags": ["vocabulaire"],
+      "source": "Lexique de seconde"
+    },
+    {
+      "id": "espagnol-004",
+      "type": "text",
+      "subject": "esp",
+      "chapter": "pretérito",
+      "front": "Conjugaison : prétérit indefinido du verbe « hablar » à la première personne du singulier ?",
+      "back": "hablé (yo hablé) — s’écrivait « hablé » avec accent, contrairement à l’infinitif.",
+      "difficulty": 2,
+      "tags": ["grammaire", "conjugaison"],
+      "source": "Grammaire de seconde"
+    },
+    {
+      "id": "espagnol-005",
+      "type": "cloze",
+      "subject": "esp",
+      "chapter": "subjuntivo",
+      "front": "Subjonctif présent du verbe « tener » à la première personne du singulier (yo) : la forme est [[tenga]].",
+      "back": "Subjonctif présent de « tener » à la première personne du singulier : « yo tenga ». Autres formes : tengas, tenga, tengamos, tengáis, tengan.",
+      "difficulty": 4,
+      "tags": ["grammaire", "subjonctif"],
+      "source": "Grammaire de seconde"
+    },
+    {
+      "id": "espagnol-006",
+      "type": "text",
+      "subject": "esp",
+      "chapter": "por-para",
+      "front": "Quelle est la règle essentielle pour distinguer POR et PARA ?",
+      "back": "PARA : but, destination, destinataire (« viajar para estudiar »). POR : cause, moyen, échange, passage (« gracias por tu ayuda », « por la mañana »).",
+      "difficulty": 4,
+      "tags": ["grammaire", "prepositions"],
+      "source": "Grammaire de seconde"
+    },
+    {
+      "id": "espagnol-007",
+      "type": "vocab",
+      "subject": "esp",
+      "chapter": "quotidien",
+      "front": "aunque",
+      "back": "bien que, même si",
+      "translation": "bien que, même si",
+      "difficulty": 2,
+      "tags": ["vocabulaire", "connecteur"],
+      "source": "Lexique de seconde"
+    }
+  ]
+}

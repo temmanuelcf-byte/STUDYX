@@ -1,0 +1,56 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "emc",
+  "title": "EMC — Seconde",
+  "subject": "emc",
+  "language": "fr",
+  "source": "Programme d’éducation civique — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "emc-001",
+      "type": "text",
+      "subject": "emc",
+      "chapter": "laicite",
+      "front": "Que garantit le principe de laïcité en France ?",
+      "back": "La liberté de conscience de chacun et l’égalité de traitement des religions devant l’État, qui reste neutre : aucune religion n’est reconnue ni financée par la Nation (loi de 1905).",
+      "difficulty": 3,
+      "tags": ["laicite", "republique"],
+      "source": "Programme d’éducation civique"
+    },
+    {
+      "id": "emc-002",
+      "type": "text",
+      "subject": "emc",
+      "chapter": "argumentation",
+      "front": "Quelle est la différence entre un fait et une opinion ?",
+      "back": "Un fait est vérifiable, objectif et partageable (il peut être prouvé ou réfuté) ; une opinion est un jugement personnel qui relève de la croyance ou de la préférence.",
+      "extra": "Dans un débat, on argumente avec des faits, pas avec des opinions présentées comme des faits.",
+      "difficulty": 2,
+      "tags": ["fait", "opinion", "esprit-critique"],
+      "source": "Programme d’éducation civique"
+    },
+    {
+      "id": "emc-003",
+      "type": "cloze",
+      "subject": "emc",
+      "chapter": "democratie",
+      "front": "En démocratie, le pouvoir est exercé par des représentants élus au [[suffrage]] universel, et l’opposition y est [[légitime]] : elle participe au débat et au contrôle du pouvoir.",
+      "back": "En démocratie, le pouvoir est exercé par des représentants élus au « suffrage » universel, et l’opposition y est « légitime » : elle participe au débat et au contrôle du pouvoir.",
+      "difficulty": 2,
+      "tags": ["democratie", "alternance"],
+      "source": "Programme d’éducation civique"
+    },
+    {
+      "id": "emc-004",
+      "type": "text",
+      "subject": "emc",
+      "chapter": "prejuges",
+      "front": "Qu’est-ce qu’un stéréotype ?",
+      "back": "Une représentation simplifiée et généralisée d’un groupe (stéréotype de genre, de nationalité…), transmise socialement. Il devient un préjugé lorsqu’on l’applique à une personne sans la connaître.",
+      "difficulty": 2,
+      "tags": ["stereotype", "prejuges", "discriminations"],
+      "source": "Programme d’éducation civique"
+    }
+  ]
+}

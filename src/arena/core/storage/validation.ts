@@ -9,7 +9,7 @@ export interface ValidationResult {
 
 const ALLOWED_TABLES = new Set([
   'subjects', 'chapters', 'concepts', 'conceptLinks', 'attempts', 'mistakes', 'mastery',
-  'reviewSessions', 'flashcards', 'decks', 'projects', 'timeline', 'oralSessions',
+  'reviewSessions', 'flashcards', 'cardReviews', 'decks', 'projects', 'timeline', 'oralSessions',
   'vocabLists', 'langProgress', 'maps', 'historyEvents', 'historyPeriods', 'customTimelines',
   'codeProjects', 'timetable', 'homework', 'assessments', 'goals', 'prefs', 'searchIndex',
 ]);

@@ -1,0 +1,23 @@
+{
+  "format": "studyx-flashcards-manifest",
+  "version": 1,
+  "identity": "STUDYX 01B",
+  "target": "Seconde générale (France) — toutes matières",
+  "policy": "Contenus originaux STUDYX. Production progressive : 100 cartes vérifiées livrées, puis extension vers 2 000 cartes par paquets thématiques (voir docs/FLASHCARDS-FORMAT.md).",
+  "engine": "FSRS-6 (voir docs/FLASHCARDS-MOTEUR.md)",
+  "packs": [
+    { "pack": "francais", "file": "francais.json", "subject": "fr", "cards": 10 },
+    { "pack": "mathematiques", "file": "mathematiques.json", "subject": "math", "cards": 10 },
+    { "pack": "physique-chimie", "file": "physique-chimie.json", "subject": "pc", "cards": 10 },
+    { "pack": "svt", "file": "svt.json", "subject": "svt", "cards": 9 },
+    { "pack": "histoire-geo", "file": "histoire-geo.json", "subject": "hg", "cards": 9 },
+    { "pack": "emc", "file": "emc.json", "subject": "emc", "cards": 4 },
+    { "pack": "anglais", "file": "anglais.json", "subject": "ang", "cards": 11 },
+    { "pack": "espagnol", "file": "espagnol.json", "subject": "esp", "cards": 7 },
+    { "pack": "chinois", "file": "chinois.json", "subject": "zh", "cards": 9 },
+    { "pack": "enseignement-scientifique", "file": "enseignement-scientifique.json", "subject": "es", "cards": 8 },
+    { "pack": "snt", "file": "snt.json", "subject": "snt", "cards": 6 },
+    { "pack": "humanites", "file": "humanites.json", "subject": "hlp", "cards": 7 }
+  ],
+  "total": 100
+}

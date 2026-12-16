@@ -1,0 +1,89 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "humanites",
+  "title": "Humanités, littérature et philosophie — Seconde",
+  "subject": "hlp",
+  "language": "fr",
+  "source": "Option humanités, littérature et philosophie — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "humanites-001",
+      "type": "text",
+      "subject": "hlp",
+      "chapter": "argumentation",
+      "front": "Qu’est-ce qu’un argument ?",
+      "back": "Une raison avancée pour soutenir une thèse, étayée par un fait vérifiable ou un exemple pertinent. Une opinion sans argument ne vaut pas argument.",
+      "difficulty": 2,
+      "tags": ["argument", "these"],
+      "source": "Méthodologie HLP"
+    },
+    {
+      "id": "humanites-002",
+      "type": "text",
+      "subject": "hlp",
+      "chapter": "argumentation",
+      "front": "Quelle est la différence entre thèse, antithèse et synthèse ?",
+      "back": "La thèse est l’idée défendue ; l’antithèse est l’idée contraire opposée ; la synthèse dépasse l’opposition en proposant une réponse nuancée à la problématique.",
+      "difficulty": 3,
+      "tags": ["these", "antithese", "synthese"],
+      "source": "Méthodologie HLP"
+    },
+    {
+      "id": "humanites-003",
+      "type": "text",
+      "subject": "hlp",
+      "chapter": "dissertation",
+      "front": "Qu’est-ce qu’une problématique ?",
+      "back": "La question précise, ouverte et discutable à laquelle une dissertation répond ; elle est formulée de façon interrogative et n’appelle pas un simple oui ou non.",
+      "difficulty": 3,
+      "tags": ["problematique", "dissertation"],
+      "source": "Méthodologie HLP"
+    },
+    {
+      "id": "humanites-004",
+      "type": "text",
+      "subject": "hlp",
+      "chapter": "prejuges",
+      "front": "Qu’est-ce qu’un préjugé ?",
+      "back": "Un jugement formé avant d’avoir examiné les faits, souvent hérité du groupe social. Il se distingue d’une opinion, qui peut se réviser à l’argument.",
+      "difficulty": 2,
+      "tags": ["prejuge", "esprit-critique"],
+      "source": "Notion HLP"
+    },
+    {
+      "id": "humanites-005",
+      "type": "cloze",
+      "subject": "hlp",
+      "chapter": "logique",
+      "front": "Le [[syllogisme]] est un raisonnement déductif composé de trois propositions : deux [[prémisses]] et une conclusion.",
+      "back": "Le « syllogisme » est un raisonnement déductif composé de trois propositions : deux « prémisses » et une conclusion.",
+      "extra": "Exemple : « Tout homme est mortel ; Or, Socrate est homme ; Donc Socrate est mortel. »",
+      "difficulty": 3,
+      "tags": ["logique", "syllogisme"],
+      "source": "Notion HLP"
+    },
+    {
+      "id": "humanites-006",
+      "type": "text",
+      "subject": "hlp",
+      "chapter": "logique",
+      "front": "Que signifient « a priori » et « a posteriori » ?",
+      "back": "A priori : vrai indépendamment de l’expérience (raisonnement déductif). A posteriori : établi à partir de l’expérience ou des faits observés (connaissance inductive).",
+      "difficulty": 3,
+      "tags": ["logique", "experience"],
+      "source": "Notion HLP"
+    },
+    {
+      "id": "humanites-007",
+      "type": "text",
+      "subject": "hlp",
+      "chapter": "litteraire",
+      "front": "Qu’est-ce qu’un champ lexical ?",
+      "back": "L’ensemble des mots appartenant à un même domaine de sens et réunis dans un texte ou un extrait : par exemple tous les mots liés à la mer dans un récit maritime.",
+      "difficulty": 2,
+      "tags": ["lexique", "analyse"],
+      "source": "Notion HLP"
+    }
+  ]
+}

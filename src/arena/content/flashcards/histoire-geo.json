@@ -1,0 +1,113 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "histoire-geo",
+  "title": "Histoire-géographie — Seconde",
+  "subject": "hg",
+  "language": "fr",
+  "source": "Programme de seconde — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "histoire-geo-001",
+      "type": "text",
+      "subject": "hg",
+      "chapter": "democratie",
+      "front": "Que signifie « suffrage universel » ?",
+      "back": "Le droit de vote accordé à tous les citoyens majeurs remplissant les conditions, sans discrimination de fortune. En France, le suffrage universel masculin date de 1848 ; les femmes votent depuis 1944.",
+      "difficulty": 2,
+      "tags": ["suffrage", "democratie"],
+      "source": "Programme de seconde — histoire"
+    },
+    {
+      "id": "histoire-geo-002",
+      "type": "text",
+      "subject": "hg",
+      "chapter": "democratie",
+      "front": "Quelle est la différence entre suffrage censitaire et suffrage universel ?",
+      "back": "Le suffrage censitaire réserve le vote aux citoyens qui paient un impôt (cens) minimum ; le suffrage universel l’ouvre à tous les citoyens majeurs.",
+      "difficulty": 2,
+      "tags": ["suffrage", "xixe-siecle"],
+      "source": "Programme de seconde — histoire"
+    },
+    {
+      "id": "histoire-geo-003",
+      "type": "cloze",
+      "subject": "hg",
+      "chapter": "1789",
+      "front": "La Déclaration des droits de l’homme et du citoyen (1789) proclame que les hommes naissent et demeurent libres et [[égaux]] en droits, et que le [[pouvoir]] appartient à la nation.",
+      "back": "La Déclaration des droits de l’homme et du citoyen (1789) proclame que les hommes naissent et demeurent libres et « égaux » en droits, et que le « pouvoir » appartient à la nation.",
+      "difficulty": 3,
+      "tags": ["1789", "declaration"],
+      "source": "Programme de seconde — histoire"
+    },
+    {
+      "id": "histoire-geo-004",
+      "type": "text",
+      "subject": "hg",
+      "chapter": "demographie",
+      "front": "Que mesure le taux de natalité ?",
+      "back": "Le nombre de naissences vivantes pour 1 000 habitants au cours d’une année (en pour mille).",
+      "extra": "À ne pas confondre avec le taux de fécondité (enfants par femme) et le taux de croissance naturel (natalité − mortalité).",
+      "difficulty": 2,
+      "tags": ["demographie", "indicateurs"],
+      "source": "Programme de seconde — géographie"
+    },
+    {
+      "id": "histoire-geo-005",
+      "type": "visual",
+      "subject": "hg",
+      "chapter": "democratie",
+      "front": "Sur cette frise, quelle avancée démocratique est associée à l’année 1848 ?",
+      "back": "Le suffrage universel masculin : la loi du 15 mars 1848 accorde le vote à tous les hommes âgés de 21 ans révolus.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Frise chronologique 1789-1870\"><line x1=\"25\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#606d80\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"55\" r=\"6\" fill=\"#4576c2\"/><circle cx=\"155\" cy=\"55\" r=\"6\" fill=\"#b93b3b\"/><circle cx=\"245\" cy=\"55\" r=\"6\" fill=\"#1f7d54\"/><text x=\"44\" y=\"40\" font-size=\"13\" fill=\"#1a2230\" font-family=\"sans-serif\">1789</text><text x=\"139\" y=\"78\" font-size=\"13\" fill=\"#b93b3b\" font-family=\"sans-serif\">1848</text><text x=\"229\" y=\"40\" font-size=\"13\" fill=\"#1a2230\" font-family=\"sans-serif\">1870</text><path d=\"M155 45 L155 30 L148 37 M155 30 L162 37\" fill=\"none\" stroke=\"#b93b3b\" stroke-width=\"2\"/></svg>",
+      "difficulty": 3,
+      "tags": ["1848", "suffrage", "frise"],
+      "source": "Schéma STUDYX"
+    },
+    {
+      "id": "histoire-geo-006",
+      "type": "text",
+      "subject": "hg",
+      "chapter": "geographie-urbaine",
+      "front": "Que désigne l’« aire urbaine » ?",
+      "back": "L’espace d’emploi et d’habitation polarisé par une ville-centre : la ville-centre plus les communes dont les résidents viennent y travailler ou y étudier (définition INSEE).",
+      "difficulty": 3,
+      "tags": ["urbain", "insee"],
+      "source": "Programme de seconde — géographie"
+    },
+    {
+      "id": "histoire-geo-007",
+      "type": "text",
+      "subject": "hg",
+      "chapter": "1789",
+      "front": "Qu’est-ce que le serment du Jeu de paume (20 juin 1789) ?",
+      "back": "Le serment des députés du Tiers-état de ne pas se séparer avant d’avoir donné une constitution à la France : un geste fondateur de la souveraineté nationale.",
+      "difficulty": 3,
+      "tags": ["1789", "revolution"],
+      "source": "Programme de seconde — histoire"
+    },
+    {
+      "id": "histoire-geo-008",
+      "type": "cloze",
+      "subject": "hg",
+      "chapter": "industrialisation",
+      "front": "L’industrialisation débute en [[Grande-Bretagne]] à la [[fin du XVIIIe siècle]] avant de se diffuser en Europe et dans le monde au XIXe siècle.",
+      "back": "L’industrialisation débute en « Grande-Bretagne » à la « fin du XVIIIe siècle » avant de se diffuser en Europe et dans le monde au XIXe siècle.",
+      "difficulty": 2,
+      "tags": ["industrialisation", "xixe-siecle"],
+      "source": "Programme de seconde — histoire"
+    },
+    {
+      "id": "histoire-geo-009",
+      "type": "text",
+      "subject": "hg",
+      "chapter": "souverainete",
+      "front": "Que dit le principe de souveraineté nationale ?",
+      "back": "La nation (le peuple organisé en citoyens) détient la souveraineté : elle l’exerce par ses représentants élus, et non par un individu ou un groupe.",
+      "extra": "La souveraineté populaire, elle, fait exercer directement le pouvoir par le peuple (référendum).",
+      "difficulty": 3,
+      "tags": ["souverainete", "constitution"],
+      "source": "Programme de seconde — histoire"
+    }
+  ]
+}

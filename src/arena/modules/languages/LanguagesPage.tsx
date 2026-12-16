@@ -289,7 +289,7 @@ export function LanguagesPage() {
                   <Button variant="ghost" icon={<Volume2 size={14} />} onClick={() => speak(current.front, 'en')} aria-label="Écouter" />
                 </div>
                 <p className="mt-2 text-center text-[10.5px] text-ink-3">
-                  Intervalle SM-2 borné entre 1 et 120 jours. Échéance actuelle : dans {current.intervalDays || 1} jour(s).
+                  Planification FSRS : rétention visée 90 %. Échéance actuelle : {current.intervalDays > 1 ? `dans ${current.intervalDays} jours` : current.intervalDays === 1 ? 'demain' : 'dans peu (étape d’apprentissage)'}.
                 </p>
               </Card>
             ) : (

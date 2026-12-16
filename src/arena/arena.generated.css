@@ -458,6 +458,9 @@
 .arena-scope .min-w-\[180px\] {
   min-width: 180px;
 }
+.arena-scope .min-w-\[220px\] {
+  min-width: 220px;
+}
 .arena-scope .min-w-\[520px\] {
   min-width: 520px;
 }
@@ -504,6 +507,9 @@
 }
 .arena-scope .list-decimal {
   list-style-type: decimal;
+}
+.arena-scope .grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
 }
 .arena-scope .grid-cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));

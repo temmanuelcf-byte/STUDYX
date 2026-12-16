@@ -1,0 +1,113 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "svt",
+  "title": "SVT — Seconde",
+  "subject": "svt",
+  "language": "fr",
+  "source": "Programme de seconde — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "svt-001",
+      "type": "text",
+      "subject": "svt",
+      "chapter": "cellule",
+      "front": "Qu’est-ce qu’une cellule eucaryote ?",
+      "back": "Une cellule dont le matériel génétique est enfermé dans un noyau délimité par une membrane, avec des organites membranaires (mitochondries, réticulum…).",
+      "extra": "Les bactéries et archées sont des cellules procaryotes : sans noyau délimité.",
+      "difficulty": 2,
+      "tags": ["cellule", "biologie"],
+      "source": "Programme de seconde — SVT"
+    },
+    {
+      "id": "svt-002",
+      "type": "visual",
+      "subject": "svt",
+      "chapter": "cellule",
+      "front": "Dans cette cellule animale simplifiée, quelle est la fonction de la structure cerclée de rouge ?",
+      "back": "C’est le noyau : il renferme l’ADN et commande l’activité de la cellule (division, synthèses).",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 170\" role=\"img\" aria-label=\"Cellule animale avec noyau cerclé\"><ellipse cx=\"120\" cy=\"85\" rx=\"98\" ry=\"62\" fill=\"#e8effb\" stroke=\"#4576c2\" stroke-width=\"2\"/><circle cx=\"112\" cy=\"80\" r=\"27\" fill=\"#f0eefb\" stroke=\"#6a5bc4\" stroke-width=\"2\"/><circle cx=\"112\" cy=\"80\" r=\"34\" fill=\"none\" stroke=\"#b93b3b\" stroke-width=\"2.5\"/><ellipse cx=\"165\" cy=\"122\" rx=\"13\" ry=\"7\" fill=\"#fdf4e3\" stroke=\"#8f6412\" stroke-width=\"2\"/><ellipse cx=\"72\" cy=\"120\" rx=\"11\" ry=\"6\" fill=\"#fdf4e3\" stroke=\"#8f6412\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"55\" r=\"6\" fill=\"#ffffff\" stroke=\"#606d80\" stroke-width=\"1.5\"/><text x=\"176\" y=\"140\" font-size=\"10\" fill=\"#606d80\" font-family=\"sans-serif\">mitochondries</text></svg>",
+      "difficulty": 2,
+      "tags": ["cellule", "noyau"],
+      "source": "Schéma STUDYX"
+    },
+    {
+      "id": "svt-003",
+      "type": "text",
+      "subject": "svt",
+      "chapter": "cellule",
+      "front": "Quel est le rôle des mitochondries ?",
+      "back": "Elles assurent la respiration cellulaire : elles oxydent les nutriments (glucose) en présence de dioxygène et produisent de l’ATP, la molécule qui fournit l’énergie de la cellule.",
+      "difficulty": 2,
+      "tags": ["cellule", "energie"],
+      "source": "Programme de seconde — SVT"
+    },
+    {
+      "id": "svt-004",
+      "type": "cloze",
+      "subject": "svt",
+      "chapter": "metabolisme",
+      "front": "La [[photosynthèse]] transforme le dioxyde de carbone et l’eau en matière organique en utilisant l’énergie lumineuse, et libère du [[dioxygène]].",
+      "back": "La « photosynthèse » transforme le dioxyde de carbone et l’eau en matière organique en utilisant l’énergie lumineuse, et libère du « dioxygène ».",
+      "difficulty": 2,
+      "tags": ["photosynthese", "metabolisme"],
+      "source": "Programme de seconde — SVT"
+    },
+    {
+      "id": "svt-005",
+      "type": "text",
+      "subject": "svt",
+      "chapter": "genetique",
+      "front": "Quelle est la différence entre un gène et un allèle ?",
+      "back": "Un gène est un segment d’ADN codant un caractère héréditaire ; un allèle est l’une des versions possibles de ce gène (par exemple : yeux bruns ou yeux bleus).",
+      "difficulty": 3,
+      "tags": ["genetique", "adn"],
+      "source": "Programme de seconde — SVT"
+    },
+    {
+      "id": "svt-006",
+      "type": "text",
+      "subject": "svt",
+      "chapter": "metabolisme",
+      "front": "Qu’est-ce qu’un organisme autotrophe ?",
+      "back": "Un organisme capable de fabriquer sa propre matière organique à partir de matière minérale (notamment grâce à la photosynthèse), contrairement aux hétérotrophes qui l’absorbent.",
+      "difficulty": 2,
+      "tags": ["nutrition", "ecologie"],
+      "source": "Programme de seconde — SVT"
+    },
+    {
+      "id": "svt-007",
+      "type": "visual",
+      "subject": "svt",
+      "chapter": "genetique",
+      "front": "Combien de brins composent la molécule d’ADN représentée ici ?",
+      "back": "Deux brins antiparallèles enroulés en double hélice, reliés par des paires de bases (A–T, C–G).",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 170\" role=\"img\" aria-label=\"Double hélice d’ADN schématique\"><path d=\"M70 15 Q130 45 70 75 Q10 105 70 135\" fill=\"none\" stroke=\"#4576c2\" stroke-width=\"3\"/><path d=\"M70 15 Q10 45 70 75 Q130 105 70 135\" fill=\"none\" stroke=\"#6a5bc4\" stroke-width=\"3\"/><line x1=\"52\" y1=\"24\" x2=\"88\" y2=\"24\" stroke=\"#1f7d54\" stroke-width=\"2\"/><line x1=\"28\" y1=\"36\" x2=\"112\" y2=\"36\" stroke=\"#1f7d54\" stroke-width=\"2\"/><line x1=\"28\" y1=\"96\" x2=\"112\" y2=\"96\" stroke=\"#1f7d54\" stroke-width=\"2\"/><line x1=\"4\" y1=\"108\" x2=\"136\" y2=\"108\" stroke=\"#1f7d54\" stroke-width=\"2\"/><text x=\"140\" y=\"20\" font-size=\"10\" fill=\"#4576c2\" font-family=\"sans-serif\">brin 1</text><text x=\"140\" y=\"132\" font-size=\"10\" fill=\"#6a5bc4\" font-family=\"sans-serif\">brin 2</text></svg>",
+      "difficulty": 2,
+      "tags": ["adn", "genetique"],
+      "source": "Schéma STUDYX"
+    },
+    {
+      "id": "svt-008",
+      "type": "text",
+      "subject": "svt",
+      "chapter": "systeme-nerveux",
+      "front": "Qu’est-ce qu’un neurone ?",
+      "back": "La cellule spécialisée de l’information nerveuse : un corps cellulaire, des dendrites qui reçoivent les signaux et un axone qui conduit le message vers d’autres cellules.",
+      "difficulty": 2,
+      "tags": ["neurone", "nerveux"],
+      "source": "Programme de seconde — SVT"
+    },
+    {
+      "id": "svt-009",
+      "type": "text",
+      "subject": "svt",
+      "chapter": "reproduction",
+      "front": "Que produit la méiose et quelle est sa particularité génétique ?",
+      "back": "Quatre cellules haploïdes (n chromosomes au lieu de 2n), dont le matériel génétique diffère d’une cellule à l’autre grâce au brassage chromosomique.",
+      "difficulty": 3,
+      "tags": ["meiose", "reproduction"],
+      "source": "Programme de seconde — SVT"
+    }
+  ]
+}

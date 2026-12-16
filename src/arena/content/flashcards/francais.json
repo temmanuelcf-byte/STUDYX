@@ -1,0 +1,128 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "francais",
+  "title": "Français — Seconde",
+  "subject": "fr",
+  "language": "fr",
+  "source": "Programme de seconde — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "francais-001",
+      "type": "text",
+      "subject": "fr",
+      "chapter": "figures-de-style",
+      "front": "Qu’est-ce qu’une anaphore ?",
+      "back": "Répétition d’un même mot ou groupe de mots en tête de phrases ou de vers successifs.",
+      "extra": "Repère : le même groupe de mots ouvre plusieurs phrases ou plusieurs vers consécutifs.",
+      "difficulty": 2,
+      "tags": ["figure-de-style", "litteraire"],
+      "source": "Notion de programme de seconde"
+    },
+    {
+      "id": "francais-002",
+      "type": "text",
+      "subject": "fr",
+      "chapter": "figures-de-style",
+      "front": "Qu’est-ce qu’une litote ? Donne un exemple classique.",
+      "back": "Dire moins pour suggérer davantage : affirmation réduite à sa plus simple expression.",
+      "extra": "Exemple : « Va, je ne te hais point. » (Racine, Phèdre).",
+      "difficulty": 2,
+      "tags": ["figure-de-style", "litteraire"],
+      "source": "Notion de programme de seconde"
+    },
+    {
+      "id": "francais-003",
+      "type": "cloze",
+      "subject": "fr",
+      "chapter": "syntaxe-discours",
+      "front": "Le discours indirect est le plus souvent introduit par la conjonction de subordination [[que]], et les pronoms personnels y sont [[reportés en arrière]] par rapport au discours direct.",
+      "back": "Le discours indirect est le plus souvent introduit par la conjonction de subordination « que », et les pronoms personnels y sont « reportés en arrière » par rapport au discours direct.",
+      "difficulty": 3,
+      "tags": ["syntaxe", "discours"],
+      "source": "Grammaire de seconde"
+    },
+    {
+      "id": "francais-004",
+      "type": "text",
+      "subject": "fr",
+      "chapter": "figures-de-style",
+      "front": "Qu’est-ce qu’une métaphore ?",
+      "back": "Comparaison implicite, sans mot comparatif (comme, tel, ainsi que) : une image à comprendre au figuré.",
+      "extra": "Exemple : « Ses yeux sont deux étoiles » — image à comprendre au figuré.",
+      "difficulty": 1,
+      "tags": ["figure-de-style"],
+      "source": "Notion de programme de seconde"
+    },
+    {
+      "id": "francais-005",
+      "type": "text",
+      "subject": "fr",
+      "chapter": "figures-de-style",
+      "front": "Qu’est-ce qu’une antithèse ?",
+      "back": "Opposition de deux idées ou de deux termes mis en contraste dans une même phrase ou dans tout le texte.",
+      "extra": "Repère : deux termes opposés mis en parallèle (souvent liés par et, mais, ou).",
+      "difficulty": 2,
+      "tags": ["figure-de-style", "argumentation"],
+      "source": "Notion de programme de seconde"
+    },
+    {
+      "id": "francais-006",
+      "type": "cloze",
+      "subject": "fr",
+      "chapter": "grammaire-accords",
+      "front": "Avec l’auxiliaire AVOIR, le participe passé s’accorde avec le [[complément d’objet direct]] seulement s’il est placé [[avant]] le verbe.",
+      "back": "Avec l’auxiliaire AVOIR, le participe passé s’accorde avec le « complément d’objet direct » seulement s’il est placé « avant » le verbe.",
+      "difficulty": 3,
+      "tags": ["grammaire", "accord"],
+      "source": "Grammaire de seconde"
+    },
+    {
+      "id": "francais-007",
+      "type": "text",
+      "subject": "fr",
+      "chapter": "narration",
+      "front": "Qu’est-ce qu’un narrateur omniscient ?",
+      "back": "Un narrateur qui sait tout des personnages et des événements : il connaît leurs pensées, leurs sentiments et peut se déplacer dans le temps.",
+      "extra": "À distinguer du narrateur personnage, limité à son propre point de vue.",
+      "difficulty": 2,
+      "tags": ["narration", "point-de-vue"],
+      "source": "Notion de programme de seconde"
+    },
+    {
+      "id": "francais-008",
+      "type": "text",
+      "subject": "fr",
+      "chapter": "methode-dissertation",
+      "front": "Que doit contenir l’introduction d’une dissertation ?",
+      "back": "Une amorce, une problématique (question précise et ouverte) et l’annonce du plan.",
+      "extra": "La conclusion répond à la problématique sans simplement répéter l’introduction.",
+      "difficulty": 2,
+      "tags": ["methode", "dissertation"],
+      "source": "Méthodologie de seconde"
+    },
+    {
+      "id": "francais-009",
+      "type": "cloze",
+      "subject": "fr",
+      "chapter": "temps-du-recit",
+      "front": "Dans la tradition littéraire, le [[passé simple]] est le temps de l’action principale du récit, tandis que l’[[imparfait]] sert au déroulement, à la description et au cadre.",
+      "back": "Dans la tradition littéraire, le « passé simple » est le temps de l’action principale du récit, tandis que l’imparfait sert au déroulement, à la description et au cadre.",
+      "difficulty": 3,
+      "tags": ["temps", "narration"],
+      "source": "Grammaire de seconde"
+    },
+    {
+      "id": "francais-010",
+      "type": "text",
+      "subject": "fr",
+      "chapter": "enonciation",
+      "front": "Qu’est-ce que l’énonciation ?",
+      "back": "L’acte de produire un énoncé : il faut un énonciateur qui parle ou écrit, un énoncé, et un destinataire, dans une situation de communication.",
+      "extra": "Les mots je / tu / ici / maintenant (marques d’énonciation) en dépendent.",
+      "difficulty": 3,
+      "tags": ["enonciation", "grammaire"],
+      "source": "Notion de programme de seconde"
+    }
+  ]
+}
