@@ -1,0 +1,749 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-HG-10",
+  "slug": "risques-environnementaux-vulnerabilite-adaptation",
+  "title": "Sociétés et environnements : risques, vulnérabilité et adaptation",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "hg",
+    "label": "Histoire-Géographie",
+    "short": "H.-Géo",
+    "color": "#B07A32"
+  },
+  "chapter": {
+    "id": "sx2-hg-risques",
+    "title": "Environnements et risques",
+    "domain": "Géographie",
+    "order": 10
+  },
+  "order": 10,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer aléa et risque.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Analyser la vulnérabilité d’un territoire.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Identifier des mesures de prévention.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Relier développement et pression environnementale.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Milieux et sociétés",
+      "conceptId": "c_milieux_societes",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Milieux et sociétés » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Développement durable",
+      "conceptId": "c_developpement_durable",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Développement durable » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Distinguer aléa et risque",
+      "short": "Distinguer aléa et risque",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C2",
+      "label": "Analyser une vulnérabilité",
+      "short": "Analyser une vulnérabilité",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C3",
+      "label": "Proposer une adaptation",
+      "short": "Proposer une adaptation",
+      "domain": "Histoire-Géographie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Aléa, enjeu, risque",
+      "text": "Un aléa est un phénomène naturel ou technologique potentiellement dangereux. Un enjeu est ce qui peut être affecté : populations, biens, activités. Le risque résulte de la combinaison d’un aléa et d’une vulnérabilité."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Vulnérabilité et adaptation",
+      "items": [
+        "La vulnérabilité dépend de l’exposition, de la densité de population, de la qualité des constructions et des capacités de réponse.",
+        "Les pays et les groupes sociaux ne sont pas égaux face aux risques.",
+        "La prévention combine information, aménagement, normes de construction et secours.",
+        "L’adaptation au changement climatique peut réduire certains risques, mais elle peut aussi déplacer les problèmes."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Un aléa n’est pas un risque",
+      "text": "Un séisme en plein désert est un aléa, mais il ne constitue un risque majeur que s’il existe des enjeux exposés. Le risque dépend donc aussi des sociétés et de leurs choix d’aménagement.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Aléa",
+      "text": "Phénomène potentiellement dangereux, naturel ou technologique."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Risque",
+      "text": "Combinaison d’un aléa et de la vulnérabilité des enjeux exposés."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Vulnérabilité",
+      "text": "Degré auquel un territoire ou une population peut être affecté par un aléa."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Résilience",
+      "text": "Capacité à absorber une perturbation et à se reconstruire."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Adaptation",
+      "text": "Mesures qui réduisent les effets d’un changement ou d’un risque."
+    },
+    {
+      "id": "DEF-6",
+      "term": "Enjeu",
+      "text": "Personnes, biens ou activités susceptibles d’être affectés."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Risque",
+      "expression": "risque = aléa × vulnérabilité",
+      "latex": "enjeux exposés"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Vulnérabilité",
+      "expression": "exposition + fragilité + capacité de réponse",
+      "latex": "analyse territoriale"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Prévention",
+      "expression": "information + aménagement + secours",
+      "latex": "réduire le risque"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Distinguer aléa et risque",
+      "statement": "Une crue forte traverse une zone inhabitée. S’agit-il d’un risque majeur ?",
+      "steps": [
+        {
+          "text": "La crue est un aléa."
+        },
+        {
+          "text": "Il n’y a pas d’enjeux exposés."
+        },
+        {
+          "text": "Le risque pour les populations est donc faible."
+        }
+      ],
+      "answer": "C’est un aléa, mais le risque est faible faute d’enjeux exposés."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Analyser une vulnérabilité",
+      "statement": "Deux quartiers sont exposés à une même crue : l’un a des constructions légères, l’autre des digues et un plan d’évacuation. Lequel est plus vulnérable ?",
+      "steps": [
+        {
+          "text": "La vulnérabilité dépend de la fragilité et de la capacité de réponse."
+        },
+        {
+          "text": "Le premier quartier est plus fragile et moins préparé."
+        },
+        {
+          "text": "Il est donc plus vulnérable."
+        }
+      ],
+      "answer": "Le quartier sans digue ni plan d’évacuation."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "La fabrique du risque",
+      "caption": "Le risque naît de la rencontre entre un aléa et des enjeux vulnérables.",
+      "alt": "Carte reliant aléa, enjeux, vulnérabilité, risque et prévention.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Aléa"
+        },
+        {
+          "id": "N-2",
+          "label": "Enjeux"
+        },
+        {
+          "id": "N-3",
+          "label": "Vulnérabilité"
+        },
+        {
+          "id": "N-4",
+          "label": "Risque"
+        },
+        {
+          "id": "N-5",
+          "label": "Prévention"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-4",
+          "label": "danger potentiel",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-3",
+          "label": "exposition",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-4",
+          "label": "amplifie",
+          "id": "E-3"
+        },
+        {
+          "from": "N-5",
+          "to": "N-4",
+          "label": "réduit",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Distinguer aléa et risque »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Une crue forte traverse une zone inhabitée. S’agit-il d’un risque majeur ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "La crue est un aléa."
+        },
+        {
+          "id": "MS-3",
+          "label": "Il n’y a pas d’enjeux exposés."
+        },
+        {
+          "id": "MS-4",
+          "label": "Le risque pour les populations est donc faible."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : C’est un aléa, mais le risque est faible faute d’enjeux exposés."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir l’aléa",
+      "prompt": "Un aléa désigne…",
+      "kind": "qcm",
+      "choices": [
+        "un phénomène potentiellement dangereux",
+        "une population exposée",
+        "une assurance",
+        "une digue"
+      ],
+      "answer": "un phénomène potentiellement dangereux",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il peut être naturel ou technologique.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’aléa est le phénomène dangereux.",
+        "steps": [
+          "Le risque dépend aussi des enjeux et de la vulnérabilité."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_risques",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Risque et enjeux",
+      "prompt": "Un séisme dans une zone inhabitée constitue-t-il un risque majeur pour les populations ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "non",
+      "alternatives": [
+        "Non"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le risque dépend des enjeux exposés.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Non : il manque des enjeux exposés.",
+        "steps": [
+          "L’aléa existe, mais la vulnérabilité des populations est faible."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_risques",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Facteur de vulnérabilité",
+      "prompt": "Lequel augmente la vulnérabilité face à une crue ?",
+      "kind": "qcm",
+      "choices": [
+        "Des constructions en zone inondable",
+        "Un système d’alerte",
+        "Des digues entretenues",
+        "Un plan d’évacuation"
+      ],
+      "answer": "Des constructions en zone inondable",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’exposition et la fragilité augmentent le risque.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Construire en zone inondable augmente l’exposition.",
+        "steps": [
+          "La vulnérabilité dépend aussi de la qualité des défenses."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_risques",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Prévention",
+      "prompt": "La prévention des risques combine…",
+      "kind": "qcm",
+      "choices": [
+        "information, aménagement et secours",
+        "seulement des assurances",
+        "l’ignorance des aléas",
+        "la suppression de toute construction"
+      ],
+      "answer": "information, aménagement et secours",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle agit avant, pendant et après.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La prévention est multidimensionnelle.",
+        "steps": [
+          "Elle associe normes, éducation, aménagement et intervention."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_risques",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le risque résulte…",
+      "choices": [
+        "de l’aléa et de la vulnérabilité",
+        "de l’aléa seul",
+        "des assurances",
+        "de la météo uniquement"
+      ],
+      "answerIndex": 0,
+      "correction": "Il dépend aussi des enjeux exposés.",
+      "competencyId": "C1",
+      "conceptId": "c_risques"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "La vulnérabilité dépend…",
+      "choices": [
+        "de l’exposition et de la capacité de réponse",
+        "de la latitude",
+        "du nombre de routes uniquement",
+        "de la couleur des bâtiments"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle combine exposition, fragilité et réaction.",
+      "competencyId": "C1",
+      "conceptId": "c_risques"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Une mesure d’adaptation est…",
+      "choices": [
+        "un plan d’évacuation",
+        "une augmentation de l’exposition",
+        "l’ignorance du risque",
+        "la suppression des secours"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle réduit les effets d’un risque.",
+      "competencyId": "C1",
+      "conceptId": "c_risques"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La résilience est…",
+      "choices": [
+        "la capacité à se reconstruire après une perturbation",
+        "l’absence de risque",
+        "une énergie fossile",
+        "une frontière"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle inclut l’absorption et la reconstruction.",
+      "competencyId": "C1",
+      "conceptId": "c_risques"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Distinguer aléa et risque",
+        "successCriteria": [
+          "Mobiliser « Distinguer aléa et risque » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Analyser une vulnérabilité",
+        "successCriteria": [
+          "Mobiliser « Analyser une vulnérabilité » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Proposer une adaptation",
+        "successCriteria": [
+          "Mobiliser « Proposer une adaptation » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-HG-01"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_risques"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_risques",
+          "label": "Risques et adaptation des sociétés",
+          "prerequisiteIds": [
+            "c_milieux_societes",
+            "c_developpement_durable"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · H.-Géo",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Aléa",
+          "back": "phénomène dangereux"
+        },
+        {
+          "id": "FC-2",
+          "front": "Risque",
+          "back": "aléa × vulnérabilité"
+        },
+        {
+          "id": "FC-3",
+          "front": "Vulnérabilité",
+          "back": "exposition + fragilité"
+        },
+        {
+          "id": "FC-4",
+          "front": "Résilience",
+          "back": "capacité à se reconstruire"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

@@ -27,6 +27,7 @@ const MODULE_LABELS: Record<string, { label: string; tone: 'primary' | 'ok' | 'w
   languages: { label: 'Languages', tone: 'violet' },
   atlas: { label: 'Atlas', tone: 'warn' },
   code: { label: 'Code', tone: 'ok' },
+  sessions: { label: 'Sessions', tone: 'violet' },
   command: { label: 'Command', tone: 'default' },
   system: { label: 'Système', tone: 'default' },
 };

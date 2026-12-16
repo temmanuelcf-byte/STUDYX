@@ -1,0 +1,704 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-PC-05",
+  "slug": "configuration-electronique-couches-valence",
+  "title": "Configuration électronique : couches et électrons de valence",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "pc",
+    "label": "Physique-Chimie",
+    "short": "Phys.-Chimie",
+    "color": "#08B0D1"
+  },
+  "chapter": {
+    "id": "sx2-pc-configuration",
+    "title": "Structure électronique des atomes",
+    "domain": "Chimie",
+    "order": 5
+  },
+  "order": 5,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Écrire la configuration électronique d’un atome.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Identifier les électrons de valence.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Prévoir la charge d’un ion usuel.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Relier configuration et position dans le tableau.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Notation atomique",
+      "conceptId": "c_atome",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notation atomique » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Tableau périodique",
+      "conceptId": "c_tableau_periodique",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Tableau périodique » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Écrire une configuration",
+      "short": "Écrire une configuration",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C2",
+      "label": "Identifier la valence",
+      "short": "Identifier la valence",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C3",
+      "label": "Prévoir un ion",
+      "short": "Prévoir un ion",
+      "domain": "Physique-Chimie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Remplir les couches",
+      "text": "Les électrons occupent des couches K, L, M… La première couche contient au maximum 2 électrons, la deuxième 8, la troisième 18. Pour les éléments usuels de la seconde, on écrit la configuration sous la forme K2 L8 M1, etc."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Valence et stabilité",
+      "items": [
+        "Les électrons de valence sont ceux de la couche externe.",
+        "Les atomes tendent vers une couche externe saturée : duet pour l’hydrogène et l’hélium, octet pour les autres.",
+        "Le sodium K2 L8 M1 perd son électron de valence et forme Na⁺ ; le chlore K2 L8 M7 gagne un électron et forme Cl⁻."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Ne pas dépasser la capacité",
+      "text": "La couche M peut contenir jusqu’à 18 électrons, mais pour les atomes de numéro atomique faible on la remplit après L. Une configuration comme K2 L9 est impossible : la couche L est saturée à 8.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Couche électronique",
+      "text": "Niveau d’énergie occupé par des électrons, noté K, L, M…"
+    },
+    {
+      "id": "DEF-2",
+      "term": "Électrons de valence",
+      "text": "Électrons de la couche externe, qui participent aux transformations chimiques."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Configuration électronique",
+      "text": "Répartition des électrons dans les couches, par exemple K2 L8 M1."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Règle de l’octet",
+      "text": "Tendance à obtenir huit électrons sur la couche externe."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Capacité maximale",
+      "expression": "2n² électrons sur la couche n",
+      "latex": "2n^2"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Sodium",
+      "expression": "K2 L8 M1",
+      "latex": "Z = 11"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Chlore",
+      "expression": "K2 L8 M7",
+      "latex": "Z = 17"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Configuration du sodium",
+      "statement": "Écrire la configuration électronique du sodium (Z = 11).",
+      "steps": [
+        {
+          "text": "On remplit K avec 2 électrons."
+        },
+        {
+          "text": "On remplit L avec 8 électrons."
+        },
+        {
+          "text": "Il reste 1 électron sur M."
+        },
+        {
+          "text": "Configuration : K2 L8 M1."
+        }
+      ],
+      "answer": "K2 L8 M1 ; un électron de valence."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Ion du chlore",
+      "statement": "Le chlore a pour configuration K2 L8 M7. Quelle est la charge de son ion usuel ?",
+      "steps": [
+        {
+          "text": "Il lui manque un électron pour saturer la couche M à 8."
+        },
+        {
+          "text": "Il gagne donc un électron."
+        },
+        {
+          "text": "La charge est −1."
+        }
+      ],
+      "answer": "Cl⁻."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "layers",
+      "title": "Couches du sodium",
+      "caption": "Le sodium possède un seul électron de valence sur la couche M.",
+      "alt": "Couches K2, L8, M1 du sodium.",
+      "layers": [
+        {
+          "id": "L-1",
+          "label": ""
+        },
+        {
+          "id": "L-2",
+          "label": ""
+        },
+        {
+          "id": "L-3",
+          "label": ""
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Configuration du sodium »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Écrire la configuration électronique du sodium (Z = 11)."
+        },
+        {
+          "id": "MS-2",
+          "label": "On remplit K avec 2 électrons."
+        },
+        {
+          "id": "MS-3",
+          "label": "On remplit L avec 8 électrons."
+        },
+        {
+          "id": "MS-4",
+          "label": "Il reste 1 électron sur M."
+        },
+        {
+          "id": "MS-5",
+          "label": "Configuration : K2 L8 M1."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : K2 L8 M1 ; un électron de valence."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Configuration du chlore",
+      "prompt": "Quelle est la configuration électronique du chlore (Z = 17) ?",
+      "kind": "qcm",
+      "choices": [
+        "K2 L8 M7",
+        "K2 L7 M8",
+        "K2 L8 M8",
+        "K2 L9 M6"
+      ],
+      "answer": "K2 L8 M7",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Remplis K (2), puis L (8), puis le reste sur M.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "K2 L8 M7.",
+        "steps": [
+          "2 + 8 + 7 = 17 électrons."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_configuration",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Électrons de valence",
+      "prompt": "Combien d’électrons de valence possède l’atome de chlore K2 L8 M7 ?",
+      "kind": "calcul",
+      "answer": "7",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Ce sont les électrons de la couche externe.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "7 électrons de valence.",
+        "steps": [
+          "La couche externe est M, occupée par 7 électrons."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_configuration",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Prévoir un ion",
+      "prompt": "L’atome d’oxygène a pour configuration K2 L6. Quelle charge a son ion usuel ?",
+      "kind": "qcm",
+      "choices": [
+        "−2",
+        "+2",
+        "−1",
+        "+6"
+      ],
+      "answer": "−2",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il lui manque 2 électrons pour saturer L à 8.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’ion oxyde O²⁻ porte une charge −2.",
+        "steps": [
+          "Il gagne 2 électrons : la charge est −2."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_configuration",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Capacité d’une couche",
+      "prompt": "Combien d’électrons la couche L peut-elle contenir au maximum ?",
+      "kind": "calcul",
+      "answer": "8",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "C’est la règle de l’octet pour les couches externes des éléments usuels.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "8 électrons.",
+        "steps": [
+          "La couche L est saturée avec 8 électrons."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_configuration",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Les électrons de valence sont…",
+      "choices": [
+        "ceux de la couche externe",
+        "ceux du noyau",
+        "tous les électrons",
+        "les neutrons"
+      ],
+      "answerIndex": 0,
+      "correction": "Ils déterminent les propriétés chimiques.",
+      "competencyId": "C1",
+      "conceptId": "c_configuration"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le sodium forme…",
+      "choices": [
+        "Na⁺",
+        "Na⁻",
+        "Na²⁺",
+        "Na²⁻"
+      ],
+      "answerIndex": 0,
+      "correction": "Il perd son unique électron de valence.",
+      "competencyId": "C1",
+      "conceptId": "c_configuration"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La configuration K2 L8 correspond à…",
+      "choices": [
+        "10 électrons",
+        "8 électrons",
+        "2 électrons",
+        "18 électrons"
+      ],
+      "answerIndex": 0,
+      "correction": "2 + 8 = 10.",
+      "competencyId": "C1",
+      "conceptId": "c_configuration"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La règle de l’octet concerne…",
+      "choices": [
+        "huit électrons sur la couche externe",
+        "huit protons",
+        "huit neutrons",
+        "huit couches"
+      ],
+      "answerIndex": 0,
+      "correction": "Les atomes tendent vers une couche externe à 8 électrons.",
+      "competencyId": "C1",
+      "conceptId": "c_configuration"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Écrire une configuration",
+        "successCriteria": [
+          "Mobiliser « Écrire une configuration » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Identifier la valence",
+        "successCriteria": [
+          "Mobiliser « Identifier la valence » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Prévoir un ion",
+        "successCriteria": [
+          "Mobiliser « Prévoir un ion » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-PC-06"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_configuration"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_configuration",
+          "label": "Configuration électronique et valence",
+          "prerequisiteIds": [
+            "c_atome",
+            "c_tableau_periodique"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Phys.-Chimie",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Couche K",
+          "back": "2 électrons max"
+        },
+        {
+          "id": "FC-2",
+          "front": "Couche L",
+          "back": "8 électrons max"
+        },
+        {
+          "id": "FC-3",
+          "front": "Électrons de valence",
+          "back": "couche externe"
+        },
+        {
+          "id": "FC-4",
+          "front": "Na",
+          "back": "K2 L8 M1"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

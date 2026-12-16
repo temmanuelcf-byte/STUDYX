@@ -1,0 +1,784 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-ZH-04",
+  "slug": "famille-possessif-de",
+  "title": "La famille et le possessif 的",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "zh",
+    "label": "Chinois LV2",
+    "short": "Chinois",
+    "color": "#B23A48"
+  },
+  "chapter": {
+    "id": "sx2-zh-famille",
+    "title": "Famille et possession",
+    "domain": "Vocabulaire",
+    "order": 4
+  },
+  "order": 4,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Nommer les membres de la famille.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Utiliser 的 pour exprimer la possession.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Présenter sa famille.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Distinguer les termes proches.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Salutations et présentations",
+      "conceptId": "c_salutations",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Salutations et présentations » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Pronoms personnels",
+      "conceptId": "c_zh_pronoms",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Pronoms personnels » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Utiliser le vocabulaire",
+      "short": "Utiliser le vocabulaire",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C2",
+      "label": "Exprimer la possession",
+      "short": "Exprimer la possession",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C3",
+      "label": "Présenter sa famille",
+      "short": "Présenter sa famille",
+      "domain": "Chinois LV2"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Les membres de la famille",
+      "text": "爸爸 bàba (père), 妈妈 māma (mère), 哥哥 gēge (frère aîné), 弟弟 dìdi (frère cadet), 姐姐 jiějie (sœur aînée), 妹妹 mèimei (sœur cadette). 家人 jiārén désigne la famille."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Le possessif 的",
+      "items": [
+        "On place 的 entre le possesseur et l’objet possédé : 我的妈妈 (ma mère).",
+        "我 = je/mon, 你 = tu/ton, 他 = il/son, 她 = elle/son.",
+        "Avec les membres de la famille proches, 的 peut parfois être omis, mais il reste correct et clair.",
+        "L’ordre est possesseur + 的 + nom."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "哥哥 n’est pas 弟弟",
+      "text": "Le chinois distingue l’âge relatif : 哥哥 est le frère aîné, 弟弟 le frère cadet. Une simple traduction par « frère » efface cette information.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "爸爸",
+      "text": "Père : 爸爸 (bàba)."
+    },
+    {
+      "id": "DEF-2",
+      "term": "妈妈",
+      "text": "Mère : 妈妈 (māma)."
+    },
+    {
+      "id": "DEF-3",
+      "term": "的",
+      "text": "Particule de possession ou de détermination."
+    },
+    {
+      "id": "DEF-4",
+      "term": "家人",
+      "text": "Les membres de la famille."
+    },
+    {
+      "id": "DEF-5",
+      "term": "哥哥",
+      "text": "Frère aîné : 哥哥 (gēge)."
+    },
+    {
+      "id": "DEF-6",
+      "term": "妹妹",
+      "text": "Sœur cadette : 妹妹 (mèimei)."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Possession",
+      "expression": "possesseur + 的 + nom",
+      "latex": "我的妈妈"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Mon / ma",
+      "expression": "我的 + nom",
+      "latex": "wǒ de…"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Famille",
+      "expression": "爸爸、妈妈、哥哥…",
+      "latex": "énumération avec 、"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Dire « ma mère »",
+      "statement": "Comment dit-on « ma mère » ?",
+      "steps": [
+        {
+          "text": "我 = je."
+        },
+        {
+          "text": "On ajoute 的."
+        },
+        {
+          "text": "妈妈 = mère."
+        },
+        {
+          "text": "我的妈妈."
+        }
+      ],
+      "answer": "我的妈妈 (wǒ de māma)."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Distinguer les frères",
+      "statement": "Comment dit-on « mon petit frère » ?",
+      "steps": [
+        {
+          "text": "我 = mon."
+        },
+        {
+          "text": "的 = possession."
+        },
+        {
+          "text": "弟弟 = frère cadet."
+        },
+        {
+          "text": "我的弟弟."
+        }
+      ],
+      "answer": "我的弟弟 (wǒ de dìdi)."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "La famille en chinois",
+      "caption": "Les termes distinguent le sexe et l’âge relatif.",
+      "alt": "Carte de la famille avec père, mère, frère aîné, frère cadet, sœur aînée, sœur cadette.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "家人"
+        },
+        {
+          "id": "N-2",
+          "label": "爸爸"
+        },
+        {
+          "id": "N-3",
+          "label": "妈妈"
+        },
+        {
+          "id": "N-4",
+          "label": "哥哥"
+        },
+        {
+          "id": "N-5",
+          "label": "弟弟"
+        },
+        {
+          "id": "N-6",
+          "label": "姐姐"
+        },
+        {
+          "id": "N-7",
+          "label": "妹妹"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-2",
+          "label": "père",
+          "id": "E-1"
+        },
+        {
+          "from": "N-1",
+          "to": "N-3",
+          "label": "mère",
+          "id": "E-2"
+        },
+        {
+          "from": "N-1",
+          "to": "N-4",
+          "label": "frère aîné",
+          "id": "E-3"
+        },
+        {
+          "from": "N-1",
+          "to": "N-5",
+          "label": "frère cadet",
+          "id": "E-4"
+        },
+        {
+          "from": "N-1",
+          "to": "N-6",
+          "label": "sœur aînée",
+          "id": "E-5"
+        },
+        {
+          "from": "N-1",
+          "to": "N-7",
+          "label": "sœur cadette",
+          "id": "E-6"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Dire « ma mère » »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Comment dit-on « ma mère » ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "我 = je."
+        },
+        {
+          "id": "MS-3",
+          "label": "On ajoute 的."
+        },
+        {
+          "id": "MS-4",
+          "label": "妈妈 = mère."
+        },
+        {
+          "id": "MS-5",
+          "label": "我的妈妈."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : 我的妈妈 (wǒ de māma)."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Vocabulaire",
+      "prompt": "Que signifie 妈妈 ?",
+      "kind": "qcm",
+      "choices": [
+        "mère",
+        "père",
+        "sœur",
+        "frère"
+      ],
+      "answer": "mère",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le mot se prononce māma.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "妈妈 = mère.",
+        "steps": [
+          "爸爸 = père."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_famille",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Possessif",
+      "prompt": "Comment dit-on « ma mère » ?",
+      "kind": "qcm",
+      "choices": [
+        "我的妈妈",
+        "我妈妈",
+        "妈妈我",
+        "我的爸爸"
+      ],
+      "answer": "我的妈妈",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Possesseur + 的 + nom.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "我的妈妈.",
+        "steps": [
+          "我 = je/mon ; 的 = possession."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_famille",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Frère aîné",
+      "prompt": "Quel mot désigne le frère aîné ?",
+      "kind": "qcm",
+      "choices": [
+        "哥哥",
+        "弟弟",
+        "姐姐",
+        "妹妹"
+      ],
+      "answer": "哥哥",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "哥 se répète.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "哥哥 = frère aîné.",
+        "steps": [
+          "弟弟 = frère cadet."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_famille",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Sœur cadette",
+      "prompt": "Comment dit-on « ma sœur cadette » ?",
+      "kind": "qcm",
+      "choices": [
+        "我的妹妹",
+        "我的姐姐",
+        "我的弟弟",
+        "我的妈妈"
+      ],
+      "answer": "我的妹妹",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "妹妹 = sœur cadette.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "我的妹妹.",
+        "steps": [
+          "姐姐 = sœur aînée."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_famille",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "爸爸 signifie…",
+      "choices": [
+        "père",
+        "mère",
+        "frère",
+        "sœur"
+      ],
+      "answerIndex": 0,
+      "correction": "爸爸 (bàba) signifie père.",
+      "competencyId": "C1",
+      "conceptId": "c_famille"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "La particule possessive est…",
+      "choices": [
+        "的",
+        "了",
+        "吗",
+        "是"
+      ],
+      "answerIndex": 0,
+      "correction": "La particule possessive est 的 (de).",
+      "competencyId": "C1",
+      "conceptId": "c_famille"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le mot 哥哥 désigne…",
+      "choices": [
+        "le frère aîné",
+        "le frère cadet",
+        "la sœur aînée",
+        "le père"
+      ],
+      "answerIndex": 0,
+      "correction": "Le chinois distingue l’âge relatif.",
+      "competencyId": "C1",
+      "conceptId": "c_famille"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "「我的」 signifie…",
+      "choices": [
+        "mon / ma",
+        "ton / ta",
+        "son / sa",
+        "notre"
+      ],
+      "answerIndex": 0,
+      "correction": "« Mon / ma » se dit 我的 : 我 + 的.",
+      "competencyId": "C1",
+      "conceptId": "c_famille"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Utiliser le vocabulaire",
+        "successCriteria": [
+          "Mobiliser « Utiliser le vocabulaire » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Exprimer la possession",
+        "successCriteria": [
+          "Mobiliser « Exprimer la possession » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Présenter sa famille",
+        "successCriteria": [
+          "Mobiliser « Présenter sa famille » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-ZH-05"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_famille"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_famille",
+          "label": "Famille et possession",
+          "prerequisiteIds": [
+            "c_salutations",
+            "c_zh_pronoms"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Chinois",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "爸爸 / 妈妈",
+          "back": "père / mère"
+        },
+        {
+          "id": "FC-2",
+          "front": "哥哥 / 弟弟",
+          "back": "frère aîné / cadet"
+        },
+        {
+          "id": "FC-3",
+          "front": "姐姐 / 妹妹",
+          "back": "sœur aînée / cadette"
+        },
+        {
+          "id": "FC-4",
+          "front": "的 (particule possessive)",
+          "back": "possession"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

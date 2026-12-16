@@ -1,0 +1,745 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-ZH-06",
+  "slug": "classificateurs-ge-ben-zhang",
+  "title": "Les classificateurs : 个, 本, 张 et les autres",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "zh",
+    "label": "Chinois LV2",
+    "short": "Chinois",
+    "color": "#B23A48"
+  },
+  "chapter": {
+    "id": "sx2-zh-classificateurs",
+    "title": "Classificateurs",
+    "domain": "Grammaire",
+    "order": 6
+  },
+  "order": 6,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Comprendre le rôle du classificateur.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Choisir 个, 本 ou 张.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Compter des objets.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Éviter l’usage systématique de 个.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Nombres",
+      "conceptId": "c_nombres",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Nombres » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Noms courants",
+      "conceptId": "c_zh_noms",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Noms courants » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Comprendre le classificateur",
+      "short": "Comprendre le classificat…",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C2",
+      "label": "Choisir le bon mot",
+      "short": "Choisir le bon mot",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C3",
+      "label": "Compter avec un classificateur",
+      "short": "Compter avec un classific…",
+      "domain": "Chinois LV2"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un mot entre le nombre et le nom",
+      "text": "En chinois, on ne dit pas « trois livres » mais « trois + classificateur + livres ». Le classificateur dépend de la catégorie du nom."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Les classificateurs usuels",
+      "items": [
+        "个 gè : classificateur général, pour les personnes et de nombreux objets.",
+        "本 běn : livres et documents reliés.",
+        "张 zhāng : objets plats (feuille, table, billet).",
+        "只 zhī : animaux, souvent petits.",
+        "杯 bēi : verres et tasses.",
+        "Exemple : 三本书 = trois livres ; 两张纸 = deux feuilles de papier."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "个 n’est pas universel",
+      "text": "个 est très fréquent, mais l’employer partout peut produire des formulations maladroites. Pour les livres, on dit 本书 ; pour les feuilles, 张纸. Le classificateur apporte une information sur l’objet.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Classificateur",
+      "text": "Mot placé entre un nombre et un nom pour indiquer la catégorie de l’objet."
+    },
+    {
+      "id": "DEF-2",
+      "term": "个",
+      "text": "Classificateur général."
+    },
+    {
+      "id": "DEF-3",
+      "term": "本",
+      "text": "Classificateur des livres et documents."
+    },
+    {
+      "id": "DEF-4",
+      "term": "张",
+      "text": "Classificateur des objets plats."
+    },
+    {
+      "id": "DEF-5",
+      "term": "只",
+      "text": "Classificateur de nombreux animaux."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Structure",
+      "expression": "nombre + classificateur + nom",
+      "latex": "三本书"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Livre",
+      "expression": "本 + 书",
+      "latex": "一本书"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Objet plat",
+      "expression": "张 + 纸",
+      "latex": "一张纸"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Compter des livres",
+      "statement": "Comment dit-on « trois livres » ?",
+      "steps": [
+        {
+          "text": "3 = 三."
+        },
+        {
+          "text": "Classificateur des livres = 本."
+        },
+        {
+          "text": "Livre = 书."
+        },
+        {
+          "text": "三本书."
+        }
+      ],
+      "answer": "三本书 (sān běn shū)."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Compter des feuilles",
+      "statement": "Comment dit-on « deux feuilles de papier » ?",
+      "steps": [
+        {
+          "text": "2 = 两 (liǎng) devant un classificateur."
+        },
+        {
+          "text": "Classificateur des objets plats = 张."
+        },
+        {
+          "text": "Papier = 纸."
+        },
+        {
+          "text": "两张纸."
+        }
+      ],
+      "answer": "两张纸 (liǎng zhāng zhǐ)."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Choisir un classificateur",
+      "caption": "Le classificateur dépend de la catégorie du nom.",
+      "alt": "Tableau des classificateurs 个, 本, 张, 只 et 杯.",
+      "headers": [
+        "Classificateur",
+        "Emploi",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "个",
+          "général",
+          "一个人"
+        ],
+        [
+          "本",
+          "livres",
+          "一本书"
+        ],
+        [
+          "张",
+          "objets plats",
+          "一张纸"
+        ],
+        [
+          "只",
+          "animaux",
+          "一只猫"
+        ],
+        [
+          "杯",
+          "boissons",
+          "一杯茶"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Compter des livres »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Comment dit-on « trois livres » ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "3 = 三."
+        },
+        {
+          "id": "MS-3",
+          "label": "Classificateur des livres = 本."
+        },
+        {
+          "id": "MS-4",
+          "label": "Livre = 书."
+        },
+        {
+          "id": "MS-5",
+          "label": "三本书."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : 三本书 (sān běn shū)."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Classificateur du livre",
+      "prompt": "Quel classificateur convient pour 书 (livre) ?",
+      "kind": "qcm",
+      "choices": [
+        "本",
+        "张",
+        "只",
+        "杯"
+      ],
+      "answer": "本",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "C’est le classificateur des livres.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le classificateur des livres est 本.",
+        "steps": [
+          "一本书 = un livre."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_classificateurs",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Objet plat",
+      "prompt": "Quel classificateur convient pour 纸 (papier) ?",
+      "kind": "qcm",
+      "choices": [
+        "张",
+        "本",
+        "只",
+        "个"
+      ],
+      "answer": "张",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le papier est un objet plat.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le classificateur des objets plats est 张.",
+        "steps": [
+          "一张纸 = une feuille."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_classificateurs",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Compter",
+      "prompt": "Comment dit-on « trois livres » ?",
+      "kind": "qcm",
+      "choices": [
+        "三本书",
+        "三个书",
+        "三书",
+        "本书三"
+      ],
+      "answer": "三本书",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Nombre + classificateur + nom.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Trois livres se disent 三本书.",
+        "steps": [
+          "三 = 3 ; 本 = classificateur ; 书 = livre."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_classificateurs",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Le nombre deux",
+      "prompt": "Devant un classificateur, « deux » se dit souvent…",
+      "kind": "qcm",
+      "choices": [
+        "两",
+        "二",
+        "双",
+        "俩"
+      ],
+      "answer": "两",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "On utilise 两 devant un classificateur.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "两 (liǎng).",
+        "steps": [
+          "两个人 = deux personnes."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_classificateurs",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le classificateur se place…",
+      "choices": [
+        "entre le nombre et le nom",
+        "après le nom",
+        "avant le nombre",
+        "en fin de phrase"
+      ],
+      "answerIndex": 0,
+      "correction": "La structure correcte est 三本书.",
+      "competencyId": "C1",
+      "conceptId": "c_classificateurs"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "本 est utilisé pour…",
+      "choices": [
+        "les livres",
+        "les animaux",
+        "les boissons",
+        "les personnes"
+      ],
+      "answerIndex": 0,
+      "correction": "Un livre se dit 一本书.",
+      "competencyId": "C1",
+      "conceptId": "c_classificateurs"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "张 est utilisé pour…",
+      "choices": [
+        "les objets plats",
+        "les livres",
+        "les animaux",
+        "les personnes"
+      ],
+      "answerIndex": 0,
+      "correction": "Une feuille se dit 一张纸.",
+      "competencyId": "C1",
+      "conceptId": "c_classificateurs"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "« Deux personnes » se dit…",
+      "choices": [
+        "两个人",
+        "二个人",
+        "两本",
+        "二人个"
+      ],
+      "answerIndex": 0,
+      "correction": "两 devant un classificateur.",
+      "competencyId": "C1",
+      "conceptId": "c_classificateurs"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Comprendre le classificateur",
+        "successCriteria": [
+          "Mobiliser « Comprendre le classificateur » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Choisir le bon mot",
+        "successCriteria": [
+          "Mobiliser « Choisir le bon mot » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Compter avec un classificateur",
+        "successCriteria": [
+          "Mobiliser « Compter avec un classificateur » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-ZH-07"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_classificateurs"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_classificateurs",
+          "label": "Classificateurs",
+          "prerequisiteIds": [
+            "c_nombres",
+            "c_zh_noms"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Chinois",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "个 (classificateur général)",
+          "back": "classificateur général"
+        },
+        {
+          "id": "FC-2",
+          "front": "本 (livres)",
+          "back": "livres"
+        },
+        {
+          "id": "FC-3",
+          "front": "张 (objets plats)",
+          "back": "objets plats"
+        },
+        {
+          "id": "FC-4",
+          "front": "两 (deux)",
+          "back": "deux devant un classificateur"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

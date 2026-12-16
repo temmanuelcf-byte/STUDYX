@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-MATH-01",
+  "slug": "vecteurs-coordonnees-colinearite-parallelogrammes",
+  "title": "Vecteurs : coordonnées, norme, Chasles, colinéarité et parallélogrammes",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "math",
+    "label": "Mathématiques",
+    "short": "Maths",
+    "color": "#43129A"
+  },
+  "chapter": {
+    "id": "sx2-math-geometrie-reperee",
+    "title": "Géométrie repérée — vecteurs du plan",
+    "domain": "Géométrie",
+    "order": 1
+  },
+  "order": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "validee",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Lire et calculer les coordonnées d’un vecteur dans un repère orthonormé.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Calculer la norme d’un vecteur et l’interpréter comme une longueur.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Utiliser la relation de Chasles, l’addition et la multiplication par un réel.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Décider de la colinéarité de deux vecteurs avec le déterminant.",
+      "level": "analyser"
+    },
+    {
+      "id": "OBJ-5",
+      "text": "Caractériser un parallélogramme par une égalité vectorielle et résoudre un problème de configuration.",
+      "level": "maitriser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Repérage d’un point dans le plan",
+      "conceptId": "c_reperage_plan",
+      "refresher": "Savoir lire une abscisse et une ordonnée, et placer un point à coordonnées entières."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Théorème de Pythagore",
+      "conceptId": "c_pythagore",
+      "refresher": "La norme d’un vecteur se calcule avec Pythagore dans un triangle rectangle."
+    },
+    {
+      "id": "PRE-3",
+      "label": "Parallélogrammes et milieux",
+      "conceptId": "c_parallelogramme_college",
+      "refresher": "Revoir la définition d’un parallélogramme et la propriété des diagonales qui se coupent en leur milieu."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Calculer et interpréter des coordonnées et une norme",
+      "short": "Coordonnées & norme",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C2",
+      "label": "Choisir et appliquer les opérations vectorielles",
+      "short": "Opérations & Chasles",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C3",
+      "label": "Décider d’une colinéarité avec le déterminant",
+      "short": "Déterminant",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C4",
+      "label": "Modéliser une configuration avec des vecteurs",
+      "short": "Configurations",
+      "domain": "Mathématiques"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un vecteur décrit un déplacement",
+      "text": "Un vecteur est un objet mathématique défini par une direction, un sens et une longueur. Le vecteur AB représente le déplacement du point A vers le point B. Deux représentants d’un même vecteur ont mêmes direction, sens et longueur, même s’ils ne partent pas du même point. On note u = AB = CD."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Coordonnées dans un repère",
+      "items": [
+        "Dans un repère (O ; I, J), les coordonnées du vecteur AB sont (xB − xA ; yB − yA).",
+        "On soustrait toujours les coordonnées de l’origine du vecteur à celles de son extrémité.",
+        "Le vecteur nul a pour coordonnées (0 ; 0) ; sa direction n’est pas définie."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "bullets",
+      "title": "Norme, opérations et relation de Chasles",
+      "items": [
+        "La norme ‖AB‖ est la longueur AB. Elle est toujours positive ou nulle.",
+        "Pour additionner deux vecteurs, on additionne leurs coordonnées composante par composante.",
+        "Pour multiplier un vecteur par un réel k, on multiplie chaque coordonnée par k.",
+        "Relation de Chasles : AB + BC = AC, pour tous points A, B et C."
+      ]
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Déterminant et colinéarité",
+      "text": "Deux vecteurs u(x ; y) et v(x′ ; y′) sont colinéaires si et seulement si det(u,v) = x y′ − y x′ = 0. La colinéarité signifie que les deux vecteurs ont la même direction, ou que l’un est nul. Elle ne dit rien, à elle seule, sur le sens ni sur la longueur.",
+      "tone": "info"
+    },
+    {
+      "id": "B-5",
+      "kind": "paragraph",
+      "title": "Parallélogrammes et vecteurs",
+      "text": "ABCD est un parallélogramme si et seulement si AB = DC. Cette égalité vectorielle contient à la fois le parallélisme, l’égalité des longueurs et le bon sens de parcours. Elle équivaut aussi à A + C = B + D (milieux des diagonales confondus). Pour trouver le quatrième sommet D connaissant A, B et C dans cet ordre, on écrit D = A + C − B."
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Vecteur",
+      "text": "Objet défini par une direction, un sens et une longueur. Le vecteur AB représente le déplacement de A vers B.",
+      "latex": "\\vec{AB}"
+    },
+    {
+      "id": "DEF-2",
+      "term": "Coordonnées d’un vecteur",
+      "text": "Dans un repère, les coordonnées de AB sont (xB − xA ; yB − yA).",
+      "latex": "\\vec{AB}\\,(x_B-x_A\\,;\\,y_B-y_A)"
+    },
+    {
+      "id": "DEF-3",
+      "term": "Norme d’un vecteur",
+      "text": "Longueur du vecteur, notée ‖u‖. Elle vaut la racine carrée de la somme des carrés des coordonnées.",
+      "latex": "\\lVert \\vec{u}\\rVert=\\sqrt{x^2+y^2}"
+    },
+    {
+      "id": "DEF-4",
+      "term": "Relation de Chasles",
+      "text": "Pour tous points A, B et C, la somme AB + BC est égale à AC.",
+      "latex": "\\vec{AB}+\\vec{BC}=\\vec{AC}"
+    },
+    {
+      "id": "DEF-5",
+      "term": "Somme de vecteurs",
+      "text": "Vecteur dont les coordonnées sont les sommes des coordonnées correspondantes.",
+      "latex": "\\vec{u}+\\vec{v}\\,(x+x'\\,;\\,y+y')"
+    },
+    {
+      "id": "DEF-6",
+      "term": "Multiplication par un réel",
+      "text": "Vecteur de même direction que u, de longueur |k| fois celle de u, et de sens opposé si k < 0.",
+      "latex": "k\\vec{u}\\,(kx\\,;\\,ky)"
+    },
+    {
+      "id": "DEF-7",
+      "term": "Déterminant",
+      "text": "Nombre det(u,v) = x y′ − y x′ associé à deux vecteurs. Il mesure l’écart à la colinéarité.",
+      "latex": "\\det(\\vec{u},\\vec{v})=xy'-yx'"
+    },
+    {
+      "id": "DEF-8",
+      "term": "Vecteurs colinéaires",
+      "text": "Deux vecteurs non nuls sont colinéaires lorsqu’ils ont la même direction, c’est-à-dire lorsqu’il existe un réel k tel que v = k u.",
+      "latex": "\\vec{v}=k\\vec{u}"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Coordonnées de AB",
+      "expression": "AB = (xB − xA ; yB − yA)",
+      "latex": "\\vec{AB}\\,(x_B-x_A\\,;\\,y_B-y_A)"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Norme",
+      "expression": "‖u‖ = √(x² + y²)",
+      "latex": "\\lVert\\vec{u}\\rVert=\\sqrt{x^2+y^2}"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Relation de Chasles",
+      "expression": "AB + BC = AC",
+      "latex": "\\vec{AB}+\\vec{BC}=\\vec{AC}"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Addition",
+      "expression": "u + v = (x + x′ ; y + y′)",
+      "latex": "\\vec{u}+\\vec{v}=(x+x'\\,;\\,y+y')"
+    },
+    {
+      "id": "FOR-5",
+      "label": "Multiplication par un réel",
+      "expression": "k u = (k x ; k y)",
+      "latex": "k\\vec{u}=(kx\\,;\\,ky)"
+    },
+    {
+      "id": "FOR-6",
+      "label": "Déterminant",
+      "expression": "det(u,v) = x y′ − y x′",
+      "latex": "\\det(\\vec{u},\\vec{v})=xy'-yx'"
+    },
+    {
+      "id": "FOR-7",
+      "label": "Colinéarité",
+      "expression": "u et v colinéaires ⇔ det(u,v) = 0",
+      "latex": "\\det(\\vec{u},\\vec{v})=0"
+    },
+    {
+      "id": "FOR-8",
+      "label": "Milieu de [AB]",
+      "expression": "M a pour coordonnées ((xA + xB)/2 ; (yA + yB)/2)",
+      "latex": "M\\left(\\frac{x_A+x_B}{2}\\,;\\,\\frac{y_A+y_B}{2}\\right)"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Coordonnées et norme d’un vecteur",
+      "statement": "On donne A(−1 ; 2) et B(2 ; 6). Calculer les coordonnées de AB puis sa norme.",
+      "steps": [
+        {
+          "text": "On soustrait les coordonnées de A à celles de B.",
+          "latex": "\\vec{AB}(2-(-1)\\,;\\,6-2)=(3\\,;\\,4)"
+        },
+        {
+          "text": "On applique la formule de la norme.",
+          "latex": "\\lVert\\vec{AB}\\rVert=\\sqrt{3^2+4^2}=\\sqrt{25}=5"
+        }
+      ],
+      "answer": "AB(3 ; 4) et ‖AB‖ = 5.",
+      "pitfall": "Ne pas oublier que 2 − (−1) = 3 : soustraire un négatif revient à ajouter."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Décomposer avec Chasles",
+      "statement": "On sait que AB(2 ; 1) et BC(−3 ; 4). Calculer AC.",
+      "steps": [
+        {
+          "text": "La relation de Chasles permet d’enchaîner les déplacements.",
+          "latex": "\\vec{AC}=\\vec{AB}+\\vec{BC}"
+        },
+        {
+          "text": "On additionne les coordonnées.",
+          "latex": "\\vec{AC}(2-3\\,;\\,1+4)=(-1\\,;\\,5)"
+        }
+      ],
+      "answer": "AC(−1 ; 5)."
+    },
+    {
+      "id": "EXM-3",
+      "title": "Décider une colinéarité",
+      "statement": "Les vecteurs u(3 ; −2) et v(−6 ; 4) sont-ils colinéaires ?",
+      "steps": [
+        {
+          "text": "On calcule le déterminant.",
+          "latex": "\\det(\\vec{u},\\vec{v})=3\\times4-(-2)\\times(-6)=12-12=0"
+        },
+        {
+          "text": "Le déterminant est nul : les vecteurs sont colinéaires. On remarque même que v = −2u."
+        }
+      ],
+      "answer": "Oui, u et v sont colinéaires (v = −2u).",
+      "pitfall": "Le produit (−2) × (−6) est positif : le déterminant vaut 12 − 12, et non 12 + 12."
+    },
+    {
+      "id": "EXM-4",
+      "title": "Trouver le quatrième sommet d’un parallélogramme",
+      "statement": "ABCD est un parallélogramme avec A(1 ; 1), B(4 ; 2) et C(6 ; 5). Calculer les coordonnées de D.",
+      "steps": [
+        {
+          "text": "Dans un parallélogramme ABCD, on a AB = DC.",
+          "latex": "\\vec{AB}=\\vec{DC}"
+        },
+        {
+          "text": "On calcule AB puis on exprime DC.",
+          "latex": "\\vec{AB}(3\\,;\\,1)\\quad\\text{et}\\quad \\vec{DC}(6-x_D\\,;\\,5-y_D)"
+        },
+        {
+          "text": "On identifie les coordonnées : 6 − xD = 3 et 5 − yD = 1.",
+          "latex": "x_D=3\\quad;\\quad y_D=4"
+        }
+      ],
+      "answer": "D(3 ; 4). On vérifie que AB(3 ; 1) et DC(3 ; 1)."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "vector-plane",
+      "title": "Somme et parallélogramme",
+      "caption": "La somme u + v se lit comme la diagonale du parallélogramme construit sur u et v.",
+      "alt": "Repère orthonormé avec les vecteurs u, v, leur somme u+v et le parallélogramme associé.",
+      "points": [
+        {
+          "id": "P-1",
+          "x": 0,
+          "y": 0,
+          "label": "O"
+        },
+        {
+          "id": "P-2",
+          "x": 3,
+          "y": 1,
+          "label": "A"
+        },
+        {
+          "id": "P-3",
+          "x": 1,
+          "y": 3,
+          "label": "B"
+        },
+        {
+          "id": "P-4",
+          "x": 4,
+          "y": 4,
+          "label": "C"
+        }
+      ],
+      "vectors": [
+        {
+          "id": "V-1",
+          "from": "P-1",
+          "to": "P-2",
+          "label": "u"
+        },
+        {
+          "id": "V-2",
+          "from": "P-1",
+          "to": "P-3",
+          "label": "v"
+        },
+        {
+          "id": "V-3",
+          "from": "P-1",
+          "to": "P-4",
+          "label": "u+v"
+        }
+      ],
+      "parallelogram": {
+        "points": [
+          "P-1",
+          "P-2",
+          "P-4",
+          "P-3"
+        ],
+        "label": "parallélogramme OACB"
+      }
+    },
+    {
+      "id": "D-2",
+      "kind": "concept-map",
+      "title": "Carte des notions vectorielles",
+      "caption": "Les opérations se relient à la colinéarité, puis aux configurations géométriques.",
+      "alt": "Carte conceptuelle reliant coordonnées, norme, Chasles, déterminant, colinéarité et parallélogramme.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Coordonnées"
+        },
+        {
+          "id": "N-2",
+          "label": "Norme"
+        },
+        {
+          "id": "N-3",
+          "label": "Chasles"
+        },
+        {
+          "id": "N-4",
+          "label": "Addition"
+        },
+        {
+          "id": "N-5",
+          "label": "Multiplication par k"
+        },
+        {
+          "id": "N-6",
+          "label": "Déterminant"
+        },
+        {
+          "id": "N-7",
+          "label": "Colinéarité"
+        },
+        {
+          "id": "N-8",
+          "label": "Parallélogramme"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-2",
+          "label": "Pythagore",
+          "id": "E-1"
+        },
+        {
+          "from": "N-1",
+          "to": "N-4",
+          "label": "composante par composante",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-4",
+          "label": "déplacements enchaînés",
+          "id": "E-3"
+        },
+        {
+          "from": "N-5",
+          "to": "N-7",
+          "label": "v = k u",
+          "id": "E-4"
+        },
+        {
+          "from": "N-6",
+          "to": "N-7",
+          "label": "det = 0",
+          "id": "E-5"
+        },
+        {
+          "from": "N-7",
+          "to": "N-8",
+          "label": "côtés parallèles",
+          "id": "E-6"
+        },
+        {
+          "from": "N-4",
+          "to": "N-8",
+          "label": "diagonale",
+          "id": "E-7"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "vectors-two-points",
+      "title": "Laboratoire vectoriel — deux points déplaçables",
+      "instructions": "Déplace A et B dans le repère orthonormé (souris, doigt ou flèches du clavier après avoir sélectionné un point). Observe en direct les coordonnées de A et B, le vecteur AB, sa norme, le déterminant de OA et OB, et le parallélogramme O-A-(A+B)-B. Réalise les cinq missions.",
+      "initial": {
+        "A": [
+          2,
+          1
+        ],
+        "B": [
+          -1,
+          3
+        ]
+      },
+      "bounds": {
+        "min": -6,
+        "max": 6
+      },
+      "tasks": [
+        {
+          "id": "LT-1",
+          "label": "Placer A et B pour que AB = (3 ; −1).",
+          "check": "ab-equals",
+          "value": [
+            3,
+            -1
+          ]
+        },
+        {
+          "id": "LT-2",
+          "label": "Placer A et B pour que ‖AB‖ = 5.",
+          "check": "norm-equals",
+          "value": 5
+        },
+        {
+          "id": "LT-3",
+          "label": "Rendre OA et OB colinéaires (det = 0).",
+          "check": "collinear",
+          "value": 0
+        },
+        {
+          "id": "LT-4",
+          "label": "Rendre OA et OB perpendiculaires (produit scalaire nul).",
+          "check": "perpendicular",
+          "value": 0
+        },
+        {
+          "id": "LT-5",
+          "label": "Obtenir une aire de parallélogramme égale à 6.",
+          "check": "area-equals",
+          "value": 6
+        }
+      ],
+      "observations": [
+        "Le déterminant est l’aire orientée du parallélogramme : il change de signe quand on échange A et B.",
+        "Lorsque OA et OB sont colinéaires, le parallélogramme est aplati et son aire est nulle.",
+        "La norme de AB ne dépend que de la différence B − A, pas de la position absolue des deux points."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Coordonnées d’un vecteur",
+      "prompt": "A(1 ; 2) et B(4 ; 6). Quelles sont les coordonnées du vecteur AB ? Réponds sous la forme x;y.",
+      "kind": "saisie",
+      "answer": "3;4",
+      "alternatives": [
+        "(3;4)",
+        "3 ; 4"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Souviens-toi : AB = (xB − xA ; yB − yA).",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Calcule 4 − 1 puis 6 − 2.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "AB(3 ; 4).",
+        "steps": [
+          "x = xB − xA = 4 − 1 = 3.",
+          "y = yB − yA = 6 − 2 = 4.",
+          "Donc AB(3 ; 4)."
+        ],
+        "pitfall": "Ne pas inverser A et B : BA serait (−3 ; −4)."
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_vecteurs",
+      "timeSec": 90
+    },
+    {
+      "id": "EXE-2",
+      "title": "Norme et longueur",
+      "prompt": "On reprend AB(3 ; 4). Calcule la norme ‖AB‖.",
+      "kind": "calcul",
+      "answer": "5",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Applique ‖AB‖ = √(x² + y²).",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Calcule 3² + 4².",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "‖AB‖ = 5.",
+        "steps": [
+          "3² + 4² = 9 + 16 = 25.",
+          "√25 = 5."
+        ],
+        "pitfall": "La norme est une longueur positive : elle ne peut pas valoir −5."
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_vecteurs",
+      "timeSec": 90
+    },
+    {
+      "id": "EXE-3",
+      "title": "Addition de vecteurs",
+      "prompt": "u(2 ; −3) et v(−1 ; 5). Calcule les coordonnées de u + v sous la forme x;y.",
+      "kind": "saisie",
+      "answer": "1;2",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Additionne les abscisses entre elles et les ordonnées entre elles.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "2 + (−1) = 1 et (−3) + 5 = 2.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "u + v = (1 ; 2).",
+        "steps": [
+          "x = 2 + (−1) = 1.",
+          "y = (−3) + 5 = 2.",
+          "Donc u + v(1 ; 2)."
+        ],
+        "pitfall": "Ne pas multiplier les coordonnées : on additionne composante par composante."
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_vecteurs",
+      "timeSec": 120
+    },
+    {
+      "id": "EXE-4",
+      "title": "Utiliser Chasles",
+      "prompt": "AB(2 ; −1) et BC(3 ; 4). Calcule les coordonnées de AC sous la forme x;y.",
+      "kind": "saisie",
+      "answer": "5;3",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Écris AC = AB + BC.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Additionne ensuite les coordonnées.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "AC(5 ; 3).",
+        "steps": [
+          "D’après Chasles, AC = AB + BC.",
+          "x = 2 + 3 = 5.",
+          "y = (−1) + 4 = 3."
+        ],
+        "pitfall": "Chasles exige que l’extrémité du premier vecteur soit l’origine du second : AB puis BC, pas AB puis CB."
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_vecteurs",
+      "timeSec": 150
+    },
+    {
+      "id": "EXE-5",
+      "title": "Déterminant et colinéarité",
+      "prompt": "u(3 ; 4) et v(−6 ; −8). Calcule det(u,v).",
+      "kind": "calcul",
+      "answer": "0",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "det(u,v) = x_u × y_v − y_u × x_v.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Attention au signe du produit (−8) × 3.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "det(u,v) = 0, donc u et v sont colinéaires.",
+        "steps": [
+          "det(u,v) = 3 × (−8) − 4 × (−6).",
+          "= −24 + 24 = 0.",
+          "Un déterminant nul signifie que u et v sont colinéaires ; ici v = −2u."
+        ],
+        "pitfall": "Le déterminant est nul, mais les vecteurs ne sont pas nuls : ils sont colinéaires de sens opposés."
+      },
+      "difficulty": 3,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_vecteurs",
+      "timeSec": 150
+    },
+    {
+      "id": "EXE-6",
+      "title": "Trouver une coordonnée pour être colinéaire",
+      "prompt": "u(−2 ; 5) et v(4 ; y). Quelle valeur de y rend u et v colinéaires ?",
+      "kind": "calcul",
+      "answer": "-10",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Écris det(u,v) = 0.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "(−2) × y − 5 × 4 = 0.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "y = −10.",
+        "steps": [
+          "det(u,v) = (−2)y − 5 × 4 = −2y − 20.",
+          "On résout −2y − 20 = 0.",
+          "−2y = 20, donc y = −10."
+        ],
+        "pitfall": "En divisant par −2, le signe change : y = −10 et non 10."
+      },
+      "difficulty": 3,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_vecteurs",
+      "timeSec": 210
+    },
+    {
+      "id": "EXE-7",
+      "title": "Quatrième sommet d’un parallélogramme",
+      "prompt": "ABCD est un parallélogramme avec A(−1 ; 2), B(3 ; 3) et C(5 ; 8). Calcule les coordonnées de D sous la forme x;y.",
+      "kind": "saisie",
+      "answer": "1;7",
+      "alternatives": [
+        "(1;7)"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Dans ABCD, on a AB = DC.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "AB(4 ; 1) et DC(5 − xD ; 8 − yD).",
+          "cost": 1
+        },
+        {
+          "id": "H-3",
+          "text": "Résous 5 − xD = 4 et 8 − yD = 1.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "D(1 ; 7).",
+        "steps": [
+          "AB = (3 − (−1) ; 3 − 2) = (4 ; 1).",
+          "DC = (5 − xD ; 8 − yD).",
+          "On identifie : 5 − xD = 4 donc xD = 1 ; 8 − yD = 1 donc yD = 7.",
+          "Vérification : DC(4 ; 1) = AB."
+        ],
+        "pitfall": "L’égalité est AB = DC, pas AB = CD : l’ordre des lettres du parallélogramme fixe le sens."
+      },
+      "difficulty": 4,
+      "progression": 4,
+      "competencyId": "C4",
+      "conceptId": "c_parallelogramme",
+      "timeSec": 300
+    },
+    {
+      "id": "EXE-8",
+      "title": "Modéliser un parallélogramme",
+      "prompt": "A(−2 ; 1), B(1 ; 3) et C(3 ; 0). Quel point D forme le parallélogramme ABCD ? Réponds sous la forme x;y.",
+      "kind": "saisie",
+      "answer": "0;-2",
+      "alternatives": [
+        "(0;-2)"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Écris la relation vectorielle du parallélogramme ABCD.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "D = A + C − B.",
+          "cost": 1
+        },
+        {
+          "id": "H-3",
+          "text": "Calcule les deux coordonnées séparément.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "D(0 ; −2).",
+        "steps": [
+          "ABCD parallélogramme signifie AB = DC.",
+          "AB = (1 − (−2) ; 3 − 1) = (3 ; 2).",
+          "DC = (3 − xD ; 0 − yD). On résout 3 − xD = 3 et 0 − yD = 2.",
+          "xD = 0 et yD = −2."
+        ],
+        "pitfall": "La formule D = B + C − A correspond à un autre ordre des sommets ; il faut toujours revenir à l’égalité vectorielle ABCD."
+      },
+      "difficulty": 4,
+      "progression": 4,
+      "competencyId": "C4",
+      "conceptId": "c_parallelogramme",
+      "timeSec": 300
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "A(2 ; −1), B(−1 ; 3). Quelles sont les coordonnées de AB ?",
+      "choices": [
+        "(−3 ; 4)",
+        "(3 ; −4)",
+        "(−1 ; 2)",
+        "(1 ; −2)"
+      ],
+      "answerIndex": 0,
+      "correction": "AB = (−1 − 2 ; 3 − (−1)) = (−3 ; 4).",
+      "competencyId": "C1",
+      "conceptId": "c_vecteurs"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Quelle est la norme du vecteur (6 ; 8) ?",
+      "choices": [
+        "10",
+        "14",
+        "48",
+        "√14"
+      ],
+      "answerIndex": 0,
+      "correction": "‖u‖ = √(6² + 8²) = √100 = 10.",
+      "competencyId": "C1",
+      "conceptId": "c_vecteurs"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Quelle égalité traduit la relation de Chasles ?",
+      "choices": [
+        "AB + BC = AC",
+        "AB + AC = BC",
+        "AB − BC = AC",
+        "AB × BC = AC"
+      ],
+      "answerIndex": 0,
+      "correction": "En enchaînant le déplacement de A vers B puis de B vers C, on va de A vers C.",
+      "competencyId": "C2",
+      "conceptId": "c_vecteurs"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "u(2 ; 3) et v(4 ; 6). Que peut-on affirmer ?",
+      "choices": [
+        "u et v sont colinéaires car det(u,v) = 0",
+        "u et v sont orthogonaux",
+        "u et v sont égaux",
+        "det(u,v) = 2"
+      ],
+      "answerIndex": 0,
+      "correction": "det(u,v) = 2 × 6 − 3 × 4 = 12 − 12 = 0, donc u et v sont colinéaires (v = 2u).",
+      "competencyId": "C3",
+      "conceptId": "c_vecteurs"
+    },
+    {
+      "id": "Q-5",
+      "prompt": "u(3 ; −1). Que vaut −2u ?",
+      "choices": [
+        "(−6 ; 2)",
+        "(6 ; −2)",
+        "(−6 ; −2)",
+        "(1 ; −3)"
+      ],
+      "answerIndex": 0,
+      "correction": "On multiplie chaque coordonnée par −2 : (−6 ; 2).",
+      "competencyId": "C2",
+      "conceptId": "c_vecteurs"
+    },
+    {
+      "id": "Q-6",
+      "prompt": "ABCD est un parallélogramme. Quelle égalité vectorielle est toujours vraie ?",
+      "choices": [
+        "AB = DC",
+        "AB = CD",
+        "AB = BC",
+        "AC = BD"
+      ],
+      "answerIndex": 0,
+      "correction": "Les côtés opposés [AB] et [DC] sont parallèles, de même longueur et parcourus dans le même sens : AB = DC.",
+      "competencyId": "C4",
+      "conceptId": "c_parallelogramme"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Calculer et interpréter des coordonnées et une norme",
+        "successCriteria": [
+          "Calculer les coordonnées de AB à partir de A et B.",
+          "Calculer une norme et l’interpréter comme une longueur."
+        ],
+        "ifFragile": "Reprends la formule AB(xB−xA ; yB−yA), puis vérifie chaque soustraction sur un exemple avec des signes négatifs."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Choisir et appliquer les opérations vectorielles",
+        "successCriteria": [
+          "Additionner deux vecteurs coordonnée par coordonnée.",
+          "Décomposer un vecteur avec la relation de Chasles.",
+          "Multiplier un vecteur par un réel."
+        ],
+        "ifFragile": "Refais les exercices 3 et 4 en écrivant à chaque fois la formule utilisée avant de calculer."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Décider d’une colinéarité avec le déterminant",
+        "successCriteria": [
+          "Calculer det(u,v) = x_u y_v − y_u x_v.",
+          "Conclure à la colinéarité lorsque le déterminant est nul."
+        ],
+        "ifFragile": "Écris le déterminant en croix et vérifie le signe du produit soustrait : c’est l’erreur la plus fréquente."
+      },
+      {
+        "competencyId": "C4",
+        "label": "Modéliser une configuration avec des vecteurs",
+        "successCriteria": [
+          "Traduire un parallélogramme par AB = DC.",
+          "Utiliser la somme de deux vecteurs pour trouver un quatrième sommet."
+        ],
+        "ifFragile": "Dessine la configuration, place les sommets dans l’ordre A-B-C-D, puis écris l’égalité vectorielle avant tout calcul."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-MATH-02"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_vecteurs",
+        "c_parallelogramme"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_vecteurs",
+          "label": "Vecteurs du plan : coordonnées, norme, opérations, colinéarité",
+          "prerequisiteIds": [
+            "c_reperage_plan",
+            "c_pythagore"
+          ]
+        },
+        {
+          "id": "c_parallelogramme",
+          "label": "Parallélogrammes et égalités vectorielles",
+          "prerequisiteIds": [
+            "c_vecteurs",
+            "c_parallelogramme_college"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Maths",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Coordonnées de AB",
+          "back": "(xB − xA ; yB − yA)"
+        },
+        {
+          "id": "FC-2",
+          "front": "Norme de u(x ; y)",
+          "back": "‖u‖ = √(x² + y²)"
+        },
+        {
+          "id": "FC-3",
+          "front": "Relation de Chasles",
+          "back": "AB + BC = AC"
+        },
+        {
+          "id": "FC-4",
+          "front": "Condition de colinéarité",
+          "back": "det(u,v) = xy′ − yx′ = 0"
+        },
+        {
+          "id": "FC-5",
+          "front": "Parallélogramme ABCD",
+          "back": "AB = DC (donc D = A + C − B)"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "validee",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées",
+      "relecture éditoriale des formulations et des corrigés"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé et relecture éditoriale",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance prioritaire : structure, calculs, corrigés, schémas et intégrations vérifiés. Contenu original, sans source externe non vérifiée."
+  }
+}

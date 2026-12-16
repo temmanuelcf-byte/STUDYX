@@ -1,0 +1,759 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SES-05",
+  "slug": "emploi-chomage-population-active",
+  "title": "Emploi et chômage : population active et mesures",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "ses",
+    "label": "Sciences économiques et sociales",
+    "short": "SES",
+    "color": "#7A5A00"
+  },
+  "chapter": {
+    "id": "sx2-ses-emploi",
+    "title": "Emploi et chômage",
+    "domain": "Économie",
+    "order": 5
+  },
+  "order": 5,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Définir population active et chômage.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Calculer un taux de chômage.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Distinguer les formes de chômage.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Interpréter une statistique.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Ménages et revenus",
+      "conceptId": "c_ses_menages",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Ménages et revenus » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Pourcentage",
+      "conceptId": "c_ses_pourcentage",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Pourcentage » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Maîtriser les définitions",
+      "short": "Maîtriser les définitions",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C2",
+      "label": "Calculer un taux",
+      "short": "Calculer un taux",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser les formes",
+      "short": "Analyser les formes",
+      "domain": "Sciences économiques et sociales"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Population active et emploi",
+      "text": "La population active regroupe les personnes en emploi et les chômeurs. Un chômeur est une personne sans emploi, disponible pour travailler et qui cherche activement un emploi."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Mesurer le chômage",
+      "items": [
+        "Taux de chômage = chômeurs ÷ population active × 100.",
+        "Taux d’activité = population active ÷ population en âge de travailler × 100.",
+        "Le halo autour du chômage regroupe des personnes qui souhaitent travailler mais ne sont pas comptées comme chômeurs selon la définition retenue.",
+        "Les statistiques dépendent des définitions et des sources : il faut toujours préciser laquelle on utilise."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "bullets",
+      "title": "Des formes diverses",
+      "items": [
+        "Chômage conjoncturel : lié à une baisse temporaire de l’activité.",
+        "Chômage structurel : lié à des transformations durables de l’économie.",
+        "Chômage frictionnel : temps de recherche entre deux emplois.",
+        "Sous-emploi : travail à temps partiel subi ou emploi inadéquat."
+      ]
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Un taux n’est pas une personne",
+      "text": "Un taux de chômage de 10 % ne signifie pas que 10 % de la population totale est au chômage : le dénominateur est la population active.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Population active",
+      "text": "Personnes en emploi ou au chômage."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Chômeur",
+      "text": "Personne sans emploi, disponible et en recherche active."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Taux de chômage",
+      "text": "Chômeurs ÷ population active × 100."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Chômage structurel",
+      "text": "Chômage lié à des transformations durables."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Sous-emploi",
+      "text": "Situation de travail insuffisant ou inadéquat."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Taux de chômage",
+      "expression": "chômeurs ÷ population active × 100",
+      "latex": "%"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Taux d’activité",
+      "expression": "population active ÷ population en âge de travailler × 100",
+      "latex": "%"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Population active",
+      "expression": "emploi + chômage",
+      "latex": "ensemble"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Calculer un taux",
+      "statement": "Une population active compte 2 000 personnes, dont 200 chômeurs. Quel est le taux de chômage ?",
+      "steps": [
+        {
+          "text": "Taux = 200 ÷ 2 000."
+        },
+        {
+          "text": "200 ÷ 2 000 = 0,10."
+        },
+        {
+          "text": "0,10 × 100 = 10 %."
+        }
+      ],
+      "answer": "10 %."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Distinguer les formes",
+      "statement": "Une usine ferme durablement dans une région. Quel type de chômage peut en résulter ?",
+      "steps": [
+        {
+          "text": "La fermeture transforme durablement l’emploi local."
+        },
+        {
+          "text": "Le chômage lié à cette transformation est structurel."
+        },
+        {
+          "text": "Il peut aussi avoir des effets conjoncturels à court terme."
+        }
+      ],
+      "answer": "Un chômage structurel, avec des effets locaux."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "Population active et emploi",
+      "caption": "La population active se compose des personnes en emploi et des chômeurs.",
+      "alt": "Carte de la population active, emploi, chômage, inactivité.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Population en âge de travailler"
+        },
+        {
+          "id": "N-2",
+          "label": "Population active"
+        },
+        {
+          "id": "N-3",
+          "label": "Emploi"
+        },
+        {
+          "id": "N-4",
+          "label": "Chômage"
+        },
+        {
+          "id": "N-5",
+          "label": "Inactivité"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-2",
+          "label": "en emploi ou au chômage",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-3",
+          "label": "travaille",
+          "id": "E-2"
+        },
+        {
+          "from": "N-2",
+          "to": "N-4",
+          "label": "cherche",
+          "id": "E-3"
+        },
+        {
+          "from": "N-1",
+          "to": "N-5",
+          "label": "hors population active",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Calculer un taux »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Une population active compte 2 000 personnes, dont 200 chômeurs. Quel est le taux de chômage ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Taux = 200 ÷ 2 000."
+        },
+        {
+          "id": "MS-3",
+          "label": "200 ÷ 2 000 = 0,10."
+        },
+        {
+          "id": "MS-4",
+          "label": "0,10 × 100 = 10 %."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 10 %."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définition",
+      "prompt": "Un chômeur est une personne…",
+      "kind": "qcm",
+      "choices": [
+        "sans emploi, disponible et en recherche",
+        "sans aucune ressource",
+        "à temps partiel",
+        "retraitée"
+      ],
+      "answer": "sans emploi, disponible et en recherche",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Trois conditions cumulatives.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Sans emploi, disponible et en recherche active.",
+        "steps": [
+          "La définition statistique est précise."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_ses_emploi",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Calcul",
+      "prompt": "Population active : 1 000 ; chômeurs : 80. Quel est le taux de chômage ?",
+      "kind": "qcm",
+      "choices": [
+        "8 %",
+        "80 %",
+        "0,8 %",
+        "12 %"
+      ],
+      "answer": "8 %",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "80 ÷ 1 000 = 0,08.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le taux de chômage est de 8 %.",
+        "steps": [
+          "On rapporte à la population active."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_ses_emploi",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Forme de chômage",
+      "prompt": "Le chômage lié à une transformation durable de l’économie est…",
+      "kind": "qcm",
+      "choices": [
+        "structurel",
+        "frictionnel",
+        "conjoncturel",
+        "saisonnier"
+      ],
+      "answer": "structurel",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il touche la structure de l’économie.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Structurel.",
+        "steps": [
+          "Le chômage conjoncturel est lié à une baisse temporaire."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_ses_emploi",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Dénominateur",
+      "prompt": "Le taux de chômage se calcule sur…",
+      "kind": "qcm",
+      "choices": [
+        "la population active",
+        "la population totale",
+        "les seuls jeunes",
+        "les entreprises"
+      ],
+      "answer": "la population active",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il ne s’agit pas de toute la population.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La population active.",
+        "steps": [
+          "D’où l’importance de la définition."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_ses_emploi",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La population active comprend…",
+      "choices": [
+        "emploi et chômage",
+        "toute la population",
+        "les retraités seulement",
+        "les enfants"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle réunit les personnes qui travaillent ou cherchent.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_emploi"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le taux de chômage est…",
+      "choices": [
+        "chômeurs ÷ population active",
+        "chômeurs ÷ population totale",
+        "emploi ÷ chômeurs",
+        "population active ÷ emploi"
+      ],
+      "answerIndex": 0,
+      "correction": "Le dénominateur est la population active.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_emploi"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le chômage frictionnel est…",
+      "choices": [
+        "le temps de recherche entre deux emplois",
+        "une crise durable",
+        "un emploi à temps plein",
+        "une retraite"
+      ],
+      "answerIndex": 0,
+      "correction": "Il correspond à la transition.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_emploi"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Le sous-emploi…",
+      "choices": [
+        "correspond à un travail insuffisant",
+        "est un emploi stable",
+        "est un loisir",
+        "est un impôt"
+      ],
+      "answerIndex": 0,
+      "correction": "Temps partiel subi ou emploi inadéquat.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_emploi"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Maîtriser les définitions",
+        "successCriteria": [
+          "Mobiliser « Maîtriser les définitions » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Calculer un taux",
+        "successCriteria": [
+          "Mobiliser « Calculer un taux » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser les formes",
+        "successCriteria": [
+          "Mobiliser « Analyser les formes » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SES-06"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_ses_emploi"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_ses_emploi",
+          "label": "Emploi et chômage",
+          "prerequisiteIds": [
+            "c_ses_menages",
+            "c_ses_pourcentage"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SES",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Population active",
+          "back": "emploi + chômage"
+        },
+        {
+          "id": "FC-2",
+          "front": "Taux de chômage",
+          "back": "chômeurs / actifs × 100"
+        },
+        {
+          "id": "FC-3",
+          "front": "Structurel",
+          "back": "transformation durable"
+        },
+        {
+          "id": "FC-4",
+          "front": "Frictionnel",
+          "back": "recherche d’emploi"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

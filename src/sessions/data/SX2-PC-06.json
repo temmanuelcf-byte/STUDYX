@@ -1,0 +1,721 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-PC-06",
+  "slug": "lumiere-spectres-longueur-onde",
+  "title": "Lumière et spectres : longueur d’onde et signatures",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "pc",
+    "label": "Physique-Chimie",
+    "short": "Phys.-Chimie",
+    "color": "#08B0D1"
+  },
+  "chapter": {
+    "id": "sx2-pc-lumiere",
+    "title": "Lumière et spectres",
+    "domain": "Physique",
+    "order": 6
+  },
+  "order": 6,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Décrire un spectre continu ou de raies.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Relier couleur et longueur d’onde.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Utiliser la relation entre fréquence et longueur d’onde.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Identifier une espèce par son spectre.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Ondes et signaux",
+      "conceptId": "c_ondes_signaux",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Ondes et signaux » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Unités et conversions",
+      "conceptId": "c_unites_conversions",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Unités et conversions » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Lire un spectre",
+      "short": "Lire un spectre",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C2",
+      "label": "Calculer une fréquence",
+      "short": "Calculer une fréquence",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C3",
+      "label": "Interpréter une signature",
+      "short": "Interpréter une signature",
+      "domain": "Physique-Chimie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Deux familles de spectres",
+      "text": "Un spectre continu contient toutes les longueurs d’onde d’un intervalle ; il est produit par un corps chaud. Un spectre de raies ne contient que quelques longueurs d’onde ; il est caractéristique des atomes excités."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Couleur et longueur d’onde",
+      "items": [
+        "Le domaine visible s’étend environ de 400 nm (violet) à 800 nm (rouge).",
+        "La fréquence et la longueur d’onde sont liées par c = λν, avec c ≈ 3,00 × 10⁸ m·s⁻¹.",
+        "Une raie sombre dans un spectre continu correspond à une absorption ; une raie brillante sur fond noir correspond à une émission."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Une signature, pas une couleur unique",
+      "text": "Un atome ne produit pas toutes les couleurs : il émet ou absorbe des radiations précises. Le spectre de raies est donc une signature de l’espèce chimique, utilisée en astronomie pour analyser la composition des étoiles.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Spectre",
+      "text": "Décomposition de la lumière selon les longueurs d’onde."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Longueur d’onde",
+      "text": "Distance entre deux motifs identiques d’une onde, notée λ, en mètres."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Spectre de raies",
+      "text": "Spectre composé de radiations isolées, caractéristique d’une espèce."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Fréquence",
+      "text": "Nombre d’oscillations par seconde, en hertz (Hz)."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Relation onde",
+      "expression": "c = λ × ν",
+      "latex": "c=\\lambda\\nu",
+      "conditions": "c = 3,00 × 10⁸ m·s⁻¹"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Conversion",
+      "expression": "1 nm = 10⁻⁹ m",
+      "latex": "1\\,\\text{nm}=10^{-9}\\,\\text{m}"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Fréquence",
+      "expression": "ν = c/λ",
+      "latex": "\\nu=\\frac{c}{\\lambda}"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Calculer une fréquence",
+      "statement": "Une radiation a une longueur d’onde λ = 500 nm. Calculer sa fréquence.",
+      "steps": [
+        {
+          "text": "λ = 500 × 10⁻⁹ m = 5,00 × 10⁻⁷ m."
+        },
+        {
+          "text": "ν = c/λ."
+        },
+        {
+          "text": "ν = 3,00 × 10⁸ / 5,00 × 10⁻⁷ = 6,00 × 10¹⁴ Hz."
+        }
+      ],
+      "answer": "6,0 × 10¹⁴ Hz."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Lire un spectre",
+      "statement": "Un spectre présente une raie brillante à 589 nm sur fond noir. Que peut-on dire ?",
+      "steps": [
+        {
+          "text": "Le fond noir indique un spectre d’émission."
+        },
+        {
+          "text": "La raie isolée est caractéristique d’un atome excité."
+        },
+        {
+          "text": "Elle peut servir de signature, par exemple celle du sodium."
+        }
+      ],
+      "answer": "Spectre d’émission de raies, signature d’une espèce."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Couleurs et longueurs d’onde",
+      "caption": "Les frontières sont indicatives : la perception est continue.",
+      "alt": "Tableau des couleurs et longueurs d’onde approximatives.",
+      "headers": [
+        "Couleur",
+        "Longueur d’onde"
+      ],
+      "rows": [
+        [
+          "Violet",
+          "400–450 nm"
+        ],
+        [
+          "Vert",
+          "500–550 nm"
+        ],
+        [
+          "Rouge",
+          "620–800 nm"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Calculer une fréquence »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Une radiation a une longueur d’onde λ = 500 nm. Calculer sa fréquence."
+        },
+        {
+          "id": "MS-2",
+          "label": "λ = 500 × 10⁻⁹ m = 5,00 × 10⁻⁷ m."
+        },
+        {
+          "id": "MS-3",
+          "label": "ν = c/λ."
+        },
+        {
+          "id": "MS-4",
+          "label": "ν = 3,00 × 10⁸ / 5,00 × 10⁻⁷ = 6,00 × 10¹⁴ Hz."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 6,0 × 10¹⁴ Hz."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Convertir une longueur d’onde",
+      "prompt": "Convertis 500 nm en mètres. Donne le résultat en notation scientifique, par exemple 5e-7.",
+      "kind": "saisie",
+      "answer": "5e-7",
+      "alternatives": [
+        "5.0e-7",
+        "5×10^-7",
+        "0.0000005"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "1 nm = 10⁻⁹ m.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "500 × 10⁻⁹ = 5 × 10⁻⁷.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "500 nm = 5,0 × 10⁻⁷ m.",
+        "steps": [
+          "500 nm = 500 × 10⁻⁹ m.",
+          "= 5,0 × 10⁻⁷ m."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 1,
+      "competencyId": "C2",
+      "conceptId": "c_lumiere",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Calculer une fréquence",
+      "prompt": "Pour λ = 500 nm, calcule la fréquence en Hz. Donne la puissance de dix, par exemple 6e14.",
+      "kind": "saisie",
+      "answer": "6e14",
+      "alternatives": [
+        "6.0e14",
+        "6×10^14"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Convertis en mètres puis utilise ν = c/λ.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "3,00 × 10⁸ / 5,00 × 10⁻⁷.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "ν = 6,0 × 10¹⁴ Hz.",
+        "steps": [
+          "λ = 5,00 × 10⁻⁷ m.",
+          "ν = 3,00 × 10⁸ / 5,00 × 10⁻⁷.",
+          "ν = 6,0 × 10¹⁴ Hz."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_lumiere",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Type de spectre",
+      "prompt": "Un spectre composé de raies brillantes sur fond noir est un spectre…",
+      "kind": "qcm",
+      "choices": [
+        "d’émission",
+        "continu",
+        "d’absorption",
+        "de réflexion"
+      ],
+      "answer": "d’émission",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les raies brillantes sont émises par l’atome.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Spectre d’émission de raies.",
+        "steps": [
+          "Un spectre continu ne présente pas de raies isolées."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C1",
+      "conceptId": "c_lumiere",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Signature spectrale",
+      "prompt": "Pourquoi un spectre de raies permet-il d’identifier une espèce ?",
+      "kind": "qcm",
+      "choices": [
+        "Les raies sont caractéristiques de ses atomes",
+        "Toutes les espèces ont le même spectre",
+        "Il donne la masse de l’atome",
+        "Il indique la température uniquement"
+      ],
+      "answer": "Les raies sont caractéristiques de ses atomes",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Chaque atome possède des niveaux d’énergie qui lui sont propres.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Les raies forment une signature de l’espèce.",
+        "steps": [
+          "Les transitions électroniques produisent des radiations précises."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_lumiere",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La vitesse de la lumière dans le vide vaut environ…",
+      "choices": [
+        "3,00 × 10⁸ m·s⁻¹",
+        "3,00 × 10⁶ m·s⁻¹",
+        "340 m·s⁻¹",
+        "1,00 × 10⁹ m·s⁻¹"
+      ],
+      "answerIndex": 0,
+      "correction": "c ≈ 3,00 × 10⁸ m·s⁻¹.",
+      "competencyId": "C1",
+      "conceptId": "c_lumiere"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Un spectre continu est produit par…",
+      "choices": [
+        "un corps chaud",
+        "un atome isolé excité",
+        "un prisme froid",
+        "un filtre"
+      ],
+      "answerIndex": 0,
+      "correction": "Un corps chaud émet un continuum de radiations.",
+      "competencyId": "C1",
+      "conceptId": "c_lumiere"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "500 nm valent…",
+      "choices": [
+        "5 × 10⁻⁷ m",
+        "5 × 10⁻⁹ m",
+        "5 × 10⁷ m",
+        "5 × 10⁻⁵ m"
+      ],
+      "answerIndex": 0,
+      "correction": "1 nm = 10⁻⁹ m.",
+      "competencyId": "C1",
+      "conceptId": "c_lumiere"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Une raie d’absorption apparaît…",
+      "choices": [
+        "sombre sur un spectre continu",
+        "brillante sur fond noir",
+        "toujours verte",
+        "dans le domaine radio"
+      ],
+      "answerIndex": 0,
+      "correction": "L’atome absorbe certaines radiations du continuum.",
+      "competencyId": "C1",
+      "conceptId": "c_lumiere"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Lire un spectre",
+        "successCriteria": [
+          "Mobiliser « Lire un spectre » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Calculer une fréquence",
+        "successCriteria": [
+          "Mobiliser « Calculer une fréquence » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Interpréter une signature",
+        "successCriteria": [
+          "Mobiliser « Interpréter une signature » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-PC-07"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_lumiere"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_lumiere",
+          "label": "Lumière et spectres",
+          "prerequisiteIds": [
+            "c_ondes_signaux",
+            "c_unites_conversions"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Phys.-Chimie",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "c (vitesse de la lumière)",
+          "back": "3,00 × 10⁸ m·s⁻¹"
+        },
+        {
+          "id": "FC-2",
+          "front": "Relation onde",
+          "back": "c = λν"
+        },
+        {
+          "id": "FC-3",
+          "front": "1 nm",
+          "back": "10⁻⁹ m"
+        },
+        {
+          "id": "FC-4",
+          "front": "Spectre de raies",
+          "back": "signature de l’espèce"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

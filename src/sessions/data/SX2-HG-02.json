@@ -1,0 +1,729 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-HG-02",
+  "slug": "revolution-francaise-1789-1799",
+  "title": "La Révolution française (1789-1799) : ruptures et héritages",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "hg",
+    "label": "Histoire-Géographie",
+    "short": "H.-Géo",
+    "color": "#B07A32"
+  },
+  "chapter": {
+    "id": "sx2-hg-revolution",
+    "title": "La Révolution française",
+    "domain": "Histoire",
+    "order": 2
+  },
+  "order": 2,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Situer les grandes étapes de la Révolution.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Identifier les principes nouveaux.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Expliquer les divisions politiques.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Relier les événements à leurs héritages.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Monarchie absolue et société d’ordres",
+      "conceptId": "c_lumieres",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Monarchie absolue et société d’ordres » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Notion de souveraineté",
+      "conceptId": "c_souverainete",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de souveraineté » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Situer les étapes",
+      "short": "Situer les étapes",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C2",
+      "label": "Analyser un principe politique",
+      "short": "Analyser un principe poli…",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C3",
+      "label": "Interpréter un héritage",
+      "short": "Interpréter un héritage",
+      "domain": "Histoire-Géographie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une rupture politique",
+      "text": "En 1789, la convocation des États généraux débouche sur une révolution politique. Le tiers état se proclame Assemblée nationale, le 17 juin 1789. La prise de la Bastille, le 14 juillet, devient le symbole de l’insurrection parisienne."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Principes et divisions",
+      "items": [
+        "La Déclaration des droits de l’homme et du citoyen est adoptée le 26 août 1789.",
+        "Elle affirme la liberté, l’égalité devant la loi et la souveraineté nationale.",
+        "La monarchie constitutionnelle échoue ; la République est proclamée en septembre 1792.",
+        "La Terreur (1793-1794) divise les révolutionnaires ; la chute de Robespierre ouvre une phase plus modérée.",
+        "Le coup d’État de Bonaparte met fin au Directoire en 1799."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Des droits universels, une application limitée",
+      "text": "La Déclaration de 1789 proclame des droits universels, mais leur application est limitée : les femmes en sont largement exclues, et l’esclavage n’est aboli qu’en 1794 avant d’être rétabli en 1802. L’écart entre le texte et les pratiques est un objet d’analyse historique.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Souveraineté nationale",
+      "text": "Principe selon lequel la souveraineté appartient à la nation, non au roi."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Citoyen",
+      "text": "Membre de la nation disposant de droits politiques, selon les conditions fixées par la loi."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Constitution",
+      "text": "Ensemble des règles qui organisent les pouvoirs d’un État."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Terreur",
+      "text": "Période de répression politique intense sous la Révolution, en 1793-1794."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Suffrage censitaire",
+      "text": "Droit de vote réservé aux citoyens payant un certain niveau d’impôt."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Date clé",
+      "expression": "14 juillet 1789",
+      "latex": "prise de la Bastille"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Déclaration",
+      "expression": "26 août 1789",
+      "latex": "droits de l’homme et du citoyen"
+    },
+    {
+      "id": "FOR-3",
+      "label": "République",
+      "expression": "septembre 1792",
+      "latex": "fin de la monarchie"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Fin",
+      "expression": "1799",
+      "latex": "coup d’État de Bonaparte"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Lire un principe",
+      "statement": "« La souveraineté réside essentiellement dans la nation. » Quel changement par rapport à l’Ancien Régime ?",
+      "steps": [
+        {
+          "text": "Sous l’Ancien Régime, le pouvoir venait de Dieu et du roi."
+        },
+        {
+          "text": "Ici, la nation est la source de l’autorité."
+        },
+        {
+          "text": "Le fondement du pouvoir devient politique, non divin."
+        }
+      ],
+      "answer": "Le pouvoir ne vient plus du roi mais de la nation."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Situer une étape",
+      "statement": "Quand la République est-elle proclamée en France ?",
+      "steps": [
+        {
+          "text": "La monarchie constitutionnelle échoue après 1791."
+        },
+        {
+          "text": "Une insurrection renverse la royauté en août 1792."
+        },
+        {
+          "text": "La République est proclamée en septembre 1792."
+        }
+      ],
+      "answer": "En septembre 1792."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "timeline",
+      "title": "Les étapes de la Révolution",
+      "caption": "La Révolution ne suit pas un seul cours : elle alterne ruptures, réformes et violences.",
+      "alt": "Frise de 1789 à 1799 : États généraux, Bastille, Déclaration, République, Terreur, 1799.",
+      "events": [
+        {
+          "id": "T-1",
+          "date": "1789",
+          "label": "États généraux et Bastille",
+          "detail": "rupture"
+        },
+        {
+          "id": "T-2",
+          "date": "1792",
+          "label": "République",
+          "detail": "fin de la monarchie"
+        },
+        {
+          "id": "T-3",
+          "date": "1793-1794",
+          "label": "Terreur",
+          "detail": "répression"
+        },
+        {
+          "id": "T-4",
+          "date": "1799",
+          "label": "Coup d’État de Bonaparte",
+          "detail": "fin du Directoire"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Lire un principe »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : « La souveraineté réside essentiellement dans la nation. » Quel changement par rapport à l’Ancien Régime ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Sous l’Ancien Régime, le pouvoir venait de Dieu et du roi."
+        },
+        {
+          "id": "MS-3",
+          "label": "Ici, la nation est la source de l’autorité."
+        },
+        {
+          "id": "MS-4",
+          "label": "Le fondement du pouvoir devient politique, non divin."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Le pouvoir ne vient plus du roi mais de la nation."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Date symbolique",
+      "prompt": "Quelle date correspond à la prise de la Bastille ?",
+      "kind": "saisie",
+      "answer": "14 juillet 1789",
+      "alternatives": [
+        "14 juillet 1789",
+        "1789-07-14"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La fête nationale française commémore cet événement.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le 14 juillet 1789.",
+        "steps": [
+          "La forteresse est prise par les Parisiens.",
+          "L’événement devient un symbole de la Révolution."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_revolution",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Principe de 1789",
+      "prompt": "Quel principe affirme la Déclaration de 1789 ?",
+      "kind": "qcm",
+      "choices": [
+        "L’égalité devant la loi",
+        "Le droit divin du roi",
+        "Les privilèges de la noblesse",
+        "Le suffrage universel immédiat"
+      ],
+      "answer": "L’égalité devant la loi",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La Déclaration affirme des droits universels.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’égalité devant la loi est affirmée, même si son application reste limitée.",
+        "steps": [
+          "Tous les citoyens sont égaux devant la loi, mais tous n’ont pas les mêmes droits politiques."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_revolution",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Proclamation de la République",
+      "prompt": "En quelle année la République est-elle proclamée en France ?",
+      "kind": "calcul",
+      "answer": "1792",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Quelques années après 1789.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "La monarchie tombe en août 1792.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "En septembre 1792.",
+        "steps": [
+          "La royauté est renversée en août.",
+          "La République est proclamée le 21 septembre 1792."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_revolution",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Héritage nuancé",
+      "prompt": "La Déclaration de 1789 a-t-elle immédiatement donné les mêmes droits politiques à tous ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "non",
+      "alternatives": [
+        "Non"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Pense au suffrage censitaire et à l’exclusion des femmes.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Non : l’universalité proclamée coexiste avec des exclusions.",
+        "steps": [
+          "Le suffrage est censitaire.",
+          "Les femmes sont exclues de la citoyenneté politique.",
+          "L’esclavage est aboli en 1794 puis rétabli en 1802."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_revolution",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La Déclaration des droits de l’homme et du citoyen date du…",
+      "choices": [
+        "26 août 1789",
+        "14 juillet 1789",
+        "21 septembre 1792",
+        "9 novembre 1799"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle est adoptée le 26 août 1789.",
+      "competencyId": "C1",
+      "conceptId": "c_revolution"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "La République est proclamée en…",
+      "choices": [
+        "1792",
+        "1789",
+        "1794",
+        "1799"
+      ],
+      "answerIndex": 0,
+      "correction": "Après la chute de la monarchie.",
+      "competencyId": "C1",
+      "conceptId": "c_revolution"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La Terreur se déroule surtout en…",
+      "choices": [
+        "1793-1794",
+        "1789-1790",
+        "1795-1796",
+        "1799-1800"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle est marquée par une répression politique intense.",
+      "competencyId": "C1",
+      "conceptId": "c_revolution"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La souveraineté nationale signifie que…",
+      "choices": [
+        "la nation est la source du pouvoir",
+        "le roi tient son pouvoir de Dieu",
+        "les nobles votent seuls",
+        "la Constitution est impossible"
+      ],
+      "answerIndex": 0,
+      "correction": "Le fondement du pouvoir est politique.",
+      "competencyId": "C1",
+      "conceptId": "c_revolution"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Situer les étapes",
+        "successCriteria": [
+          "Mobiliser « Situer les étapes » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Analyser un principe politique",
+        "successCriteria": [
+          "Mobiliser « Analyser un principe politique » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Interpréter un héritage",
+        "successCriteria": [
+          "Mobiliser « Interpréter un héritage » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-HG-03"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_revolution"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_revolution",
+          "label": "Révolution française",
+          "prerequisiteIds": [
+            "c_lumieres",
+            "c_souverainete"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · H.-Géo",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "1789",
+          "back": "Bastille et Déclaration"
+        },
+        {
+          "id": "FC-2",
+          "front": "1792",
+          "back": "République"
+        },
+        {
+          "id": "FC-3",
+          "front": "1793-1794",
+          "back": "Terreur"
+        },
+        {
+          "id": "FC-4",
+          "front": "1799",
+          "back": "Bonaparte met fin au Directoire"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

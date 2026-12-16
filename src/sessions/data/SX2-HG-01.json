@@ -1,0 +1,834 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-HG-01",
+  "slug": "europe-lumieres-absolutisme-xviiie",
+  "title": "L’Europe du XVIIIe siècle : absolutisme et Lumières",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "hg",
+    "label": "Histoire-Géographie",
+    "short": "H.-Géo",
+    "color": "#B07A32"
+  },
+  "chapter": {
+    "id": "sx2-hg-lumieres",
+    "title": "XVIIIe siècle : Lumières et révolutions",
+    "domain": "Histoire",
+    "order": 1
+  },
+  "order": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "validee",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Décrire les pouvoirs d’un monarque absolu.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Identifier les idées portées par les Lumières.",
+      "level": "analyser"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Expliquer les tensions de la société d’ordres.",
+      "level": "analyser"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Lire une frise et situer les grandes dates du siècle.",
+      "level": "appliquer"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "La monarchie en France",
+      "conceptId": "c_monarchie_france",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « La monarchie en France » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Société d’ordres et privilèges",
+      "conceptId": "c_societe_ordres",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Société d’ordres et privilèges » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-3",
+      "label": "Notion de diffusion des idées",
+      "conceptId": "c_diffusion_idees",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de diffusion des idées » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Caractériser un régime politique",
+      "short": "Régime politique",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C2",
+      "label": "Analyser les idées des Lumières",
+      "short": "Lumières",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C3",
+      "label": "Situer dans le temps",
+      "short": "Chronologie",
+      "domain": "Histoire-Géographie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un pouvoir absolu",
+      "text": "Au XVIIIe siècle, la France est une monarchie absolue. Le roi concentre le pouvoir exécutif, législatif et judiciaire. Il gouverne par des lettres de cachet, contrôle l’Église gallicane et justifie son autorité par le droit divin. Louis XIV (règne 1643–1715) en est la figure majeure ; Louis XV puis Louis XVI poursuivent ce modèle, confronté à des difficultés financières."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Une société d’ordres",
+      "items": [
+        "La société est divisée en trois ordres : clergé, noblesse et tiers état.",
+        "Les deux premiers ordres bénéficient de privilèges, notamment fiscaux.",
+        "Le tiers état représente la grande majorité de la population et paie l’essentiel des impôts.",
+        "Les tensions sociales et fiscales s’aggravent à la fin du siècle."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "paragraph",
+      "title": "Les Lumières",
+      "text": "Les philosophes des Lumières critiquent l’absolutisme, les privilèges et l’intolérance religieuse. Ils défendent la raison, la liberté, l’égalité devant la loi et la diffusion des savoirs. Montesquieu propose la séparation des pouvoirs dans De l’esprit des lois (1748). Rousseau développe l’idée de souveraineté du peuple dans Du contrat social (1762). Diderot et d’Alembert dirigent l’Encyclopédie, dont les premiers volumes paraissent à partir de 1751."
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Lumières et révolution : un lien à nuancer",
+      "text": "Les Lumières ne causent pas mécaniquement la Révolution. Elles fournissent un vocabulaire et des arguments aux réformateurs, tandis que la crise financière, les tensions sociales et les décisions politiques jouent un rôle décisif.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Monarchie absolue",
+      "text": "Régime dans lequel le roi concentre l’essentiel des pouvoirs et ne les partage pas avec une assemblée représentative."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Droit divin",
+      "text": "Justification du pouvoir royal par la volonté de Dieu."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Société d’ordres",
+      "text": "Organisation sociale en trois ordres inégaux : clergé, noblesse, tiers état."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Lumières",
+      "text": "Mouvement intellectuel du XVIIIe siècle qui défend la raison, la liberté, l’égalité et la critique des préjugés."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Censure",
+      "text": "Contrôle de la publication et de la diffusion des textes par l’autorité politique ou religieuse."
+    },
+    {
+      "id": "DEF-6",
+      "term": "Salon",
+      "text": "Lieu de sociabilité où des idées et des œuvres circulent, souvent animé par une femme de lettres."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Séparation des pouvoirs",
+      "expression": "exécutif ≠ législatif ≠ judiciaire",
+      "latex": "Montesquieu, 1748"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Souveraineté",
+      "expression": "droit divin → souveraineté nationale",
+      "latex": "déplacement du fondement du pouvoir"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Société d’ordres",
+      "expression": "clergé + noblesse + tiers état",
+      "latex": "privilèges inégaux"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Analyser un pouvoir absolu",
+      "statement": "« Le roi ne tient sa couronne que de Dieu. » Quelle conception du pouvoir cette phrase exprime-t-elle ?",
+      "steps": [
+        {
+          "text": "Le pouvoir vient de Dieu, non du peuple."
+        },
+        {
+          "text": "Le roi n’a donc pas à rendre compte à une assemblée."
+        },
+        {
+          "text": "C’est la conception du droit divin."
+        }
+      ],
+      "answer": "La phrase exprime le droit divin, fondement de la monarchie absolue."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Relier une idée à un auteur",
+      "statement": "Qui défend la séparation des pouvoirs dans De l’esprit des lois ?",
+      "steps": [
+        {
+          "text": "L’œuvre est publiée en 1748."
+        },
+        {
+          "text": "Son auteur critique la concentration des pouvoirs."
+        },
+        {
+          "text": "Il s’agit de Montesquieu."
+        }
+      ],
+      "answer": "Montesquieu."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "timeline",
+      "title": "Repères du XVIIIe siècle",
+      "caption": "Les idées des Lumières circulent avant la Révolution, sans la déclencher à elles seules.",
+      "alt": "Frise avec la révocation de l’édit de Nantes, De l’esprit des lois, l’Encyclopédie et 1789.",
+      "events": [
+        {
+          "id": "T-1",
+          "date": "1685",
+          "label": "Révocation de l’édit de Nantes",
+          "detail": "durcissement religieux"
+        },
+        {
+          "id": "T-2",
+          "date": "1748",
+          "label": "De l’esprit des lois",
+          "detail": "Montesquieu"
+        },
+        {
+          "id": "T-3",
+          "date": "1751",
+          "label": "Premier volume de l’Encyclopédie",
+          "detail": "diffusion des savoirs"
+        },
+        {
+          "id": "T-4",
+          "date": "1762",
+          "label": "Du contrat social",
+          "detail": "Rousseau"
+        },
+        {
+          "id": "T-5",
+          "date": "1789",
+          "label": "Révolution française",
+          "detail": "fin de la monarchie absolue"
+        }
+      ]
+    },
+    {
+      "id": "D-2",
+      "kind": "concept-map",
+      "title": "Critiques et propositions des Lumières",
+      "caption": "Les philosophes critiquent l’ordre établi et proposent de nouveaux principes.",
+      "alt": "Carte reliant absolutisme, privilèges, intolérance à raison, liberté, égalité et séparation des pouvoirs.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Absolutisme"
+        },
+        {
+          "id": "N-2",
+          "label": "Privilèges"
+        },
+        {
+          "id": "N-3",
+          "label": "Intolérance"
+        },
+        {
+          "id": "N-4",
+          "label": "Raison"
+        },
+        {
+          "id": "N-5",
+          "label": "Liberté"
+        },
+        {
+          "id": "N-6",
+          "label": "Égalité devant la loi"
+        },
+        {
+          "id": "N-7",
+          "label": "Séparation des pouvoirs"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-4",
+          "to": "N-1",
+          "label": "critique",
+          "id": "E-1"
+        },
+        {
+          "from": "N-6",
+          "to": "N-2",
+          "label": "critique",
+          "id": "E-2"
+        },
+        {
+          "from": "N-5",
+          "to": "N-3",
+          "label": "critique",
+          "id": "E-3"
+        },
+        {
+          "from": "N-7",
+          "to": "N-1",
+          "label": "alternative",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Analyser un pouvoir absolu »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : « Le roi ne tient sa couronne que de Dieu. » Quelle conception du pouvoir cette phrase exprime-t-elle ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Le pouvoir vient de Dieu, non du peuple."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le roi n’a donc pas à rendre compte à une assemblée."
+        },
+        {
+          "id": "MS-4",
+          "label": "C’est la conception du droit divin."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : La phrase exprime le droit divin, fondement de la monarchie absolue."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Reconnaître l’absolutisme",
+      "prompt": "Quel élément caractérise le mieux la monarchie absolue française du XVIIIe siècle ?",
+      "kind": "qcm",
+      "choices": [
+        "Le roi concentre l’essentiel des pouvoirs",
+        "Le roi est élu par le peuple",
+        "Le Parlement vote toutes les lois",
+        "Le pouvoir est partagé entre trois assemblées"
+      ],
+      "answer": "Le roi concentre l’essentiel des pouvoirs",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Pense à la concentration des pouvoirs exécutif, législatif et judiciaire.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le monarque absolu concentre les pouvoirs.",
+        "steps": [
+          "Il gouverne par lettres de cachet et ne partage pas la souveraineté avec une assemblée."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_lumieres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Identifier un ordre privilégié",
+      "prompt": "Au XVIIIe siècle, quel ordre est exempté de nombreux impôts ?",
+      "kind": "qcm",
+      "choices": [
+        "La noblesse",
+        "Le tiers état",
+        "Les paysans",
+        "Les artisans"
+      ],
+      "answer": "La noblesse",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les deux premiers ordres bénéficient de privilèges fiscaux.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La noblesse, comme le clergé, bénéficie de privilèges.",
+        "steps": [
+          "Le tiers état supporte l’essentiel de la fiscalité."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_lumieres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Associer auteur et idée",
+      "prompt": "Qui est l’auteur de De l’esprit des lois (1748) ?",
+      "kind": "saisie",
+      "answer": "Montesquieu",
+      "alternatives": [
+        "montesquieu"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il défend la séparation des pouvoirs.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Montesquieu.",
+        "steps": [
+          "De l’esprit des lois paraît en 1748.",
+          "Il y analyse les régimes politiques et propose la séparation des pouvoirs."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_lumieres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Situer une date",
+      "prompt": "En quelle année commence la Révolution française ?",
+      "kind": "calcul",
+      "answer": "1789",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La prise de la Bastille a lieu le 14 juillet de cette année.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "1789.",
+        "steps": [
+          "Les États généraux s’ouvrent en mai 1789.",
+          "La Bastille est prise le 14 juillet 1789."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_lumieres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-5",
+      "title": "Nuancer le rôle des Lumières",
+      "prompt": "Peut-on dire que les Lumières ont causé seules la Révolution française ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "non",
+      "alternatives": [
+        "Non"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Pense à la crise financière et aux tensions sociales.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Non : les Lumières diffusent des idées, mais d’autres facteurs pèsent.",
+        "steps": [
+          "La crise financière, les mauvaises récoltes et les blocages politiques jouent aussi un rôle."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_lumieres",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le droit divin justifie le pouvoir du roi par…",
+      "choices": [
+        "la volonté de Dieu",
+        "le vote",
+        "la naissance républicaine",
+        "la Constitution"
+      ],
+      "answerIndex": 0,
+      "correction": "Le roi gouverne au nom de Dieu.",
+      "competencyId": "C1",
+      "conceptId": "c_lumieres"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "La société d’ordres comprend…",
+      "choices": [
+        "clergé, noblesse, tiers état",
+        "bourgeoisie, ouvriers, paysans",
+        "roi, Parlement, peuple",
+        "riches, pauvres"
+      ],
+      "answerIndex": 0,
+      "correction": "Les trois ordres sont inégaux devant les privilèges.",
+      "competencyId": "C1",
+      "conceptId": "c_lumieres"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "L’Encyclopédie est dirigée par…",
+      "choices": [
+        "Diderot et d’Alembert",
+        "Montesquieu et Rousseau",
+        "Louis XIV et Colbert",
+        "Voltaire et Napoléon"
+      ],
+      "answerIndex": 0,
+      "correction": "Le premier volume paraît en 1751.",
+      "competencyId": "C1",
+      "conceptId": "c_lumieres"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La séparation des pouvoirs est défendue par…",
+      "choices": [
+        "Montesquieu",
+        "Louis XIV",
+        "Richelieu",
+        "Bossuet"
+      ],
+      "answerIndex": 0,
+      "correction": "Montesquieu l’analyse dans De l’esprit des lois.",
+      "competencyId": "C1",
+      "conceptId": "c_lumieres"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Caractériser un régime politique",
+        "successCriteria": [
+          "Définir l’absolutisme avec des exemples.",
+          "Distinguer pouvoir de droit divin et souveraineté nationale."
+        ],
+        "ifFragile": "Compare deux phrases : « le roi tient son pouvoir de Dieu » et « la nation est souveraine ». Relève ce qui change."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Analyser les idées des Lumières",
+        "successCriteria": [
+          "Associer un auteur à une idée sans l’inventer.",
+          "Expliquer pourquoi ces idées contestent l’ordre établi."
+        ],
+        "ifFragile": "Retiens un couple auteur-idée : Montesquieu et la séparation des pouvoirs, Rousseau et la souveraineté du peuple."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Situer dans le temps",
+        "successCriteria": [
+          "Placer une date sur une frise.",
+          "Relier une date à un événement précis."
+        ],
+        "ifFragile": "Associe chaque date à une phrase courte avant de la placer sur la frise."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-HG-02"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_lumieres"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_lumieres",
+          "label": "Lumières, absolutisme et société d’ordres",
+          "prerequisiteIds": [
+            "c_monarchie_france",
+            "c_societe_ordres",
+            "c_diffusion_idees"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · H.-Géo",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Monarchie absolue",
+          "back": "pouvoirs concentrés dans les mains du roi"
+        },
+        {
+          "id": "FC-2",
+          "front": "Trois ordres",
+          "back": "clergé, noblesse, tiers état"
+        },
+        {
+          "id": "FC-3",
+          "front": "Montesquieu",
+          "back": "séparation des pouvoirs (1748)"
+        },
+        {
+          "id": "FC-4",
+          "front": "Rousseau",
+          "back": "souveraineté du peuple (1762)"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "validee",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées",
+      "relecture éditoriale des formulations et des corrigés"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé et relecture éditoriale",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance prioritaire : structure, calculs, corrigés, schémas et intégrations vérifiés. Contenu original, sans source externe non vérifiée."
+  }
+}

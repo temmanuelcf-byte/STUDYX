@@ -1,0 +1,782 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SES-01",
+  "slug": "menages-consommation-budget",
+  "title": "Les ménages : revenus, consommation et budget",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "ses",
+    "label": "Sciences économiques et sociales",
+    "short": "SES",
+    "color": "#7A5A00"
+  },
+  "chapter": {
+    "id": "sx2-ses-menages",
+    "title": "Ménages et consommation",
+    "domain": "Économie",
+    "order": 1
+  },
+  "order": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "validee",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Définir un ménage et ses ressources.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Distinguer consommation et épargne.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Lire un budget et un coefficient budgétaire.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Interpréter la structure de la consommation.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Notion de besoin",
+      "conceptId": "c_ses_besoin",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de besoin » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Revenu",
+      "conceptId": "c_ses_revenu",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Revenu » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-3",
+      "label": "Pourcentage",
+      "conceptId": "c_ses_pourcentage",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Pourcentage » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Maîtriser les notions",
+      "short": "Notions",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C2",
+      "label": "Lire des données",
+      "short": "Données",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C3",
+      "label": "Interpréter",
+      "short": "Interprétation",
+      "domain": "Sciences économiques et sociales"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un ménage, des ressources",
+      "text": "Un ménage est un ensemble de personnes qui partagent un même lieu de vie et mettent en commun tout ou partie de leurs ressources. Ses ressources proviennent surtout du travail, du patrimoine et des prestations sociales."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Du revenu primaire au revenu disponible",
+      "items": [
+        "Les revenus primaires sont perçus en contrepartie d’une activité ou de la propriété d’un patrimoine.",
+        "Les prélèvements obligatoires (impôts, cotisations) réduisent ces revenus.",
+        "Les prestations sociales les augmentent.",
+        "Le revenu disponible = revenus primaires − prélèvements + prestations. Il est utilisé pour consommer ou épargner."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "bullets",
+      "title": "Consommer et épargner",
+      "items": [
+        "La consommation finale satisfait directement un besoin.",
+        "L’épargne est la partie du revenu non consommée.",
+        "Le coefficient budgétaire mesure la part d’une dépense dans le total : dépense ÷ total × 100.",
+        "La structure de consommation évolue avec le revenu : la part de l’alimentation tend à diminuer quand le revenu augmente, tandis que les dépenses de logement, de transport, de loisirs et de santé peuvent progresser."
+      ]
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Une tendance, pas une loi individuelle",
+      "text": "La baisse relative de la part de l’alimentation quand le revenu augmente est une tendance statistique. Un ménage précis peut avoir un budget très différent selon sa composition, son lieu de vie ou ses contraintes.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Ménage",
+      "text": "Ensemble de personnes partageant un lieu de vie et mettant en commun des ressources."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Revenu disponible",
+      "text": "Revenu dont dispose un ménage après prélèvements et prestations, pour consommer ou épargner."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Consommation finale",
+      "text": "Dépense qui satisfait directement un besoin."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Épargne",
+      "text": "Partie du revenu non consommée."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Coefficient budgétaire",
+      "text": "Part d’une dépense dans le total des dépenses, en pourcentage."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Revenu disponible",
+      "expression": "revenus primaires − prélèvements + prestations",
+      "latex": "RD"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Épargne",
+      "expression": "revenu disponible − consommation",
+      "latex": "E = RD − C"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Coefficient budgétaire",
+      "expression": "dépense ÷ total des dépenses × 100",
+      "latex": "en %"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Part dans le revenu",
+      "expression": "dépense ÷ revenu disponible × 100",
+      "latex": "en %"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Calculer un revenu disponible",
+      "statement": "Un ménage perçoit 2 500 € de revenus primaires, paie 400 € de prélèvements et reçoit 150 € de prestations. Quel est son revenu disponible ?",
+      "steps": [
+        {
+          "text": "On applique la formule : revenus primaires − prélèvements + prestations."
+        },
+        {
+          "text": "2 500 − 400 = 2 100."
+        },
+        {
+          "text": "2 100 + 150 = 2 250."
+        }
+      ],
+      "answer": "2 250 €."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Calculer un coefficient budgétaire",
+      "statement": "Un ménage dépense 600 € par mois pour le logement sur un total de 2 000 € de dépenses. Quelle est la part du logement ?",
+      "steps": [
+        {
+          "text": "Coefficient = 600 ÷ 2 000."
+        },
+        {
+          "text": "600 ÷ 2 000 = 0,30."
+        },
+        {
+          "text": "On multiplie par 100 : 30 %."
+        }
+      ],
+      "answer": "30 % des dépenses.",
+      "pitfall": "Ne pas confondre part des dépenses et part du revenu : le dénominateur n’est pas le même."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "Le circuit du revenu disponible",
+      "caption": "Les revenus primaires sont transformés par les prélèvements et les prestations.",
+      "alt": "Cycle : revenus primaires, prélèvements, prestations, revenu disponible, consommation et épargne.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Revenus primaires"
+        },
+        {
+          "id": "S-2",
+          "label": "Prélèvements et prestations"
+        },
+        {
+          "id": "S-3",
+          "label": "Revenu disponible"
+        },
+        {
+          "id": "S-4",
+          "label": "Consommation ou épargne"
+        }
+      ]
+    },
+    {
+      "id": "D-2",
+      "kind": "table",
+      "title": "Un budget mensuel simplifié",
+      "caption": "Les coefficients budgétaires se calculent sur le total des dépenses.",
+      "alt": "Tableau d’un budget avec logement, alimentation, transport, loisirs et total.",
+      "headers": [
+        "Poste",
+        "Montant",
+        "Part"
+      ],
+      "rows": [
+        [
+          "Logement",
+          "600 €",
+          "30 %"
+        ],
+        [
+          "Alimentation",
+          "400 €",
+          "20 %"
+        ],
+        [
+          "Transport",
+          "300 €",
+          "15 %"
+        ],
+        [
+          "Loisirs",
+          "200 €",
+          "10 %"
+        ],
+        [
+          "Autres",
+          "500 €",
+          "25 %"
+        ],
+        [
+          "Total",
+          "2 000 €",
+          "100 %"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Calculer un revenu disponible »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Un ménage perçoit 2 500 € de revenus primaires, paie 400 € de prélèvements et reçoit 150 € de prestations. Quel est son revenu disponible ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "On applique la formule : revenus primaires − prélèvements + prestations."
+        },
+        {
+          "id": "MS-3",
+          "label": "2 500 − 400 = 2 100."
+        },
+        {
+          "id": "MS-4",
+          "label": "2 100 + 150 = 2 250."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 2 250 €."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir le revenu disponible",
+      "prompt": "Le revenu disponible d’un ménage est…",
+      "kind": "qcm",
+      "choices": [
+        "le revenu après prélèvements et prestations",
+        "le revenu avant tout prélèvement",
+        "le total de l’épargne",
+        "le montant des seules prestations"
+      ],
+      "answer": "le revenu après prélèvements et prestations",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il sert à consommer ou à épargner.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "C’est le revenu dont le ménage dispose réellement.",
+        "steps": [
+          "Revenus primaires − prélèvements + prestations."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_ses_menages",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Calculer une épargne",
+      "prompt": "Un ménage a un revenu disponible de 2 200 € et consomme 1 900 €. Quelle est son épargne ?",
+      "kind": "calcul",
+      "answer": "300",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Épargne = revenu disponible − consommation.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "300 €.",
+        "steps": [
+          "2 200 − 1 900 = 300."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_ses_menages",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Coefficient budgétaire",
+      "prompt": "Un ménage consacre 450 € au transport sur 1 800 € de dépenses. Quelle part cela représente-t-il ?",
+      "kind": "qcm",
+      "choices": [
+        "25 %",
+        "20 %",
+        "30 %",
+        "40 %"
+      ],
+      "answer": "25 %",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "450 ÷ 1 800 = 0,25.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "25 %.",
+        "steps": [
+          "450 ÷ 1 800 = 0,25, soit 25 %."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_ses_menages",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Interpréter une structure",
+      "prompt": "Quand le revenu augmente, la part de l’alimentation dans les dépenses tend généralement à…",
+      "kind": "qcm",
+      "choices": [
+        "diminuer",
+        "augmenter fortement",
+        "rester exactement identique",
+        "disparaître"
+      ],
+      "answer": "diminuer",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les besoins alimentaires sont rapidement satisfaits.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Elle tend à diminuer en proportion.",
+        "steps": [
+          "Les dépenses de logement, transport et loisirs prennent une place relative plus grande."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_ses_menages",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Un ménage est…",
+      "choices": [
+        "un ensemble de personnes partageant un lieu de vie",
+        "une entreprise",
+        "une administration",
+        "une banque"
+      ],
+      "answerIndex": 0,
+      "correction": "Il met en commun tout ou partie de ses ressources.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_menages"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le revenu disponible sert à…",
+      "choices": [
+        "consommer et épargner",
+        "payer uniquement les impôts",
+        "créer de la monnaie",
+        "financer l’État seulement"
+      ],
+      "answerIndex": 0,
+      "correction": "C’est son affectation principale.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_menages"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le coefficient budgétaire est…",
+      "choices": [
+        "une part en pourcentage",
+        "un montant en euros",
+        "un taux d’intérêt",
+        "un impôt"
+      ],
+      "answerIndex": 0,
+      "correction": "Dépense ÷ total × 100.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_menages"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La structure de consommation…",
+      "choices": [
+        "varie avec le revenu et les contraintes",
+        "est identique pour tous",
+        "ne dépend que de la mode",
+        "est fixée par la loi"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle dépend de nombreux facteurs.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_menages"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Maîtriser les notions",
+        "successCriteria": [
+          "Définir ménage, revenu disponible, consommation et épargne.",
+          "Distinguer les emplois et les ressources du revenu."
+        ],
+        "ifFragile": "Reprends le circuit : revenus → prélèvements et prestations → revenu disponible → consommation + épargne."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Lire des données",
+        "successCriteria": [
+          "Calculer un coefficient budgétaire.",
+          "Comparer deux structures de consommation."
+        ],
+        "ifFragile": "Un coefficient budgétaire est une part : dépense ÷ total des dépenses × 100."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Interpréter",
+        "successCriteria": [
+          "Relier revenu et structure de consommation.",
+          "Nuancer une tendance générale."
+        ],
+        "ifFragile": "Une tendance moyenne ne décrit pas chaque ménage : le niveau de vie, la composition familiale et le lieu comptent."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SES-02"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_ses_menages"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_ses_menages",
+          "label": "Ménages et consommation",
+          "prerequisiteIds": [
+            "c_ses_besoin",
+            "c_ses_revenu",
+            "c_ses_pourcentage"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SES",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Ménage",
+          "back": "personnes partageant un lieu de vie"
+        },
+        {
+          "id": "FC-2",
+          "front": "Revenu disponible",
+          "back": "primaires − prélèvements + prestations"
+        },
+        {
+          "id": "FC-3",
+          "front": "Épargne",
+          "back": "revenu disponible − consommation"
+        },
+        {
+          "id": "FC-4",
+          "front": "Coefficient budgétaire",
+          "back": "dépense ÷ total × 100"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "validee",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées",
+      "relecture éditoriale des formulations et des corrigés"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé et relecture éditoriale",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance prioritaire : structure, calculs, corrigés, schémas et intégrations vérifiés. Contenu original, sans source externe non vérifiée."
+  }
+}

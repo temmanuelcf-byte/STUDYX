@@ -1,0 +1,767 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-FR-03",
+  "slug": "figures-de-style-identifier-interpreter",
+  "title": "Figures de style : identifier et interpréter",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "fr",
+    "label": "Français",
+    "short": "Français",
+    "color": "#792EF0"
+  },
+  "chapter": {
+    "id": "sx2-fr-figures",
+    "title": "Figures de style",
+    "domain": "Langue et style",
+    "order": 3
+  },
+  "order": 3,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Reconnaître les figures usuelles.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Distinguer comparaison et métaphore.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Interpréter une figure dans son contexte.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Éviter les identifications approximatives.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Vocabulaire du texte littéraire",
+      "conceptId": "c_vocabulaire_litteraire",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Vocabulaire du texte littéraire » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Lecture d’un texte narratif",
+      "conceptId": "c_lecture_narrative",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Lecture d’un texte narratif » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Identifier une figure",
+      "short": "Identifier une figure",
+      "domain": "Français"
+    },
+    {
+      "id": "C2",
+      "label": "Analyser sa construction",
+      "short": "Analyser sa construction",
+      "domain": "Français"
+    },
+    {
+      "id": "C3",
+      "label": "Interpréter son effet",
+      "short": "Interpréter son effet",
+      "domain": "Français"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Nommer avec précision",
+      "text": "Une figure se reconnaît à sa construction. La comparaison utilise un outil (comme, tel que, ressembler à). La métaphore rapproche sans outil. La personnification attribue des traits humains à une réalité non humaine. L’hyperbole exagère. L’anaphore répète un mot ou un groupe en tête de phrase."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "De l’identification à l’interprétation",
+      "items": [
+        "Identifier la figure ne suffit pas.",
+        "Il faut expliquer ce qu’elle fait au sens.",
+        "L’effet dépend toujours du contexte : une même figure peut produire des impressions différentes."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Comparaison ou métaphore ?",
+      "text": "« Il est fort comme un lion » est une comparaison. « C’est un lion » est une métaphore. La présence d’un outil de comparaison est le critère décisif.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Comparaison",
+      "text": "Rapprochement de deux réalités avec un outil de comparaison explicite."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Métaphore",
+      "text": "Rapprochement de deux réalités sans outil de comparaison."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Personnification",
+      "text": "Attribution de traits humains à une chose ou à un animal."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Anaphore",
+      "text": "Répétition d’un mot ou groupe de mots en début de phrase ou de vers."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Hyperbole",
+      "text": "Exagération volontaire pour renforcer une idée."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Comparaison",
+      "expression": "A comme B / A ressemble à B",
+      "latex": "outil explicite"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Métaphore",
+      "expression": "A est B (sans outil)",
+      "latex": "rapprochement direct"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Anaphore",
+      "expression": "Mot… Mot… Mot…",
+      "latex": "répétition en tête"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Interprétation",
+      "expression": "Figure + contexte → effet",
+      "latex": "jamais une liste"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Identifier et interpréter",
+      "statement": "Dans « les volets claquaient comme des applaudissements pressés », identifie la figure et explique son effet.",
+      "steps": [
+        {
+          "text": "La construction avec « comme » indique une comparaison entre les volets et des applaudissements."
+        },
+        {
+          "text": "Les applaudissements évoquent un public et une célébration."
+        },
+        {
+          "text": "Le réveil de la ville devient un spectacle joyeux."
+        }
+      ],
+      "answer": "Comparaison ; elle transforme le bruit du matin en scène collective et joyeuse."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Reconnaître une personnification",
+      "statement": "Dans « la ville s’éveillait », quelle figure reconnaît-on ?",
+      "steps": [
+        {
+          "text": "Le verbe « s’éveiller » s’applique habituellement à une personne."
+        },
+        {
+          "text": "Il est attribué à la ville."
+        },
+        {
+          "text": "C’est donc une personnification."
+        }
+      ],
+      "answer": "Une personnification : la ville est présentée comme un être vivant."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "Familles de figures",
+      "caption": "Les figures jouent sur l’analogie, la répétition ou l’insistance.",
+      "alt": "Carte des figures : analogie, répétition, insistance avec exemples.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Analogie"
+        },
+        {
+          "id": "N-2",
+          "label": "Répétition"
+        },
+        {
+          "id": "N-3",
+          "label": "Insistance"
+        },
+        {
+          "id": "N-4",
+          "label": "Comparaison"
+        },
+        {
+          "id": "N-5",
+          "label": "Métaphore"
+        },
+        {
+          "id": "N-6",
+          "label": "Anaphore"
+        },
+        {
+          "id": "N-7",
+          "label": "Hyperbole"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-4",
+          "label": "comme",
+          "id": "E-1"
+        },
+        {
+          "from": "N-1",
+          "to": "N-5",
+          "label": "sans outil",
+          "id": "E-2"
+        },
+        {
+          "from": "N-2",
+          "to": "N-6",
+          "label": "en tête",
+          "id": "E-3"
+        },
+        {
+          "from": "N-3",
+          "to": "N-7",
+          "label": "exagération",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Identifier et interpréter »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Dans « les volets claquaient comme des applaudissements pressés », identifie la figure et explique son effet."
+        },
+        {
+          "id": "MS-2",
+          "label": "La construction avec « comme » indique une comparaison entre les volets et des applaudissements."
+        },
+        {
+          "id": "MS-3",
+          "label": "Les applaudissements évoquent un public et une célébration."
+        },
+        {
+          "id": "MS-4",
+          "label": "Le réveil de la ville devient un spectacle joyeux."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Comparaison ; elle transforme le bruit du matin en scène collective et joyeuse."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Identifier une comparaison",
+      "prompt": "Quelle figure dans « ses yeux brillent comme des étoiles » ?",
+      "kind": "qcm",
+      "choices": [
+        "Une comparaison",
+        "Une métaphore",
+        "Une anaphore",
+        "Un oxymore"
+      ],
+      "answer": "Une comparaison",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Cherche l’outil « comme ».",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Comparaison.",
+        "steps": [
+          "Le mot « comme » rend le rapprochement explicite."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_figures_style",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Distinguer métaphore",
+      "prompt": "Quelle phrase contient une métaphore ?",
+      "kind": "qcm",
+      "choices": [
+        "La nuit est un océan sans rive.",
+        "Il court comme le vent.",
+        "Il est fort comme un lion.",
+        "Elle répète le mot trois fois."
+      ],
+      "answer": "La nuit est un océan sans rive.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La métaphore se passe d’outil de comparaison.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "« La nuit est un océan » est une métaphore.",
+        "steps": [
+          "Il n’y a pas de « comme » ni de « ressemble à »."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_figures_style",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Nommer une répétition",
+      "prompt": "Dans « Je marche. Je marche. Je marche encore. », quelle figure est mise en évidence ?",
+      "kind": "qcm",
+      "choices": [
+        "Une anaphore",
+        "Une comparaison",
+        "Un euphémisme",
+        "Une métonymie"
+      ],
+      "answer": "Une anaphore",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Observe le début des phrases.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Anaphore : répétition de « Je marche » en tête de phrase.",
+        "steps": [
+          "La répétition crée une insistance, voire une obsession."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_figures_style",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Interpréter un effet",
+      "prompt": "Quel effet peut produire la comparaison « comme des applaudissements pressés » ?",
+      "kind": "qcm",
+      "choices": [
+        "Elle donne au bruit une énergie joyeuse et collective.",
+        "Elle indique que des gens applaudissent au théâtre.",
+        "Elle prouve que les volets sont neufs.",
+        "Elle ralentit le récit."
+      ],
+      "answer": "Elle donne au bruit une énergie joyeuse et collective.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Une figure ne doit pas être lue au sens littéral.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La comparaison transforme le bruit quotidien en scène collective.",
+        "steps": [
+          "Les applaudissements évoquent un public.",
+          "Le mot « pressés » ajoute le rythme."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_figures_style",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Une comparaison se reconnaît à…",
+      "choices": [
+        "un outil de comparaison",
+        "l’absence de verbe",
+        "la répétition",
+        "la ponctuation"
+      ],
+      "answerIndex": 0,
+      "correction": "« Comme », « tel que », « ressembler à » rendent le rapprochement explicite.",
+      "competencyId": "C1",
+      "conceptId": "c_figures_style"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "« La lune est un miroir » est…",
+      "choices": [
+        "une métaphore",
+        "une comparaison",
+        "une anaphore",
+        "une hyperbole"
+      ],
+      "answerIndex": 0,
+      "correction": "Le rapprochement est direct, sans outil.",
+      "competencyId": "C1",
+      "conceptId": "c_figures_style"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "« Je pleure des océans » est…",
+      "choices": [
+        "une hyperbole",
+        "une litote",
+        "une anaphore",
+        "une personnification"
+      ],
+      "answerIndex": 0,
+      "correction": "L’exagération est volontaire.",
+      "competencyId": "C1",
+      "conceptId": "c_figures_style"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La personnification attribue…",
+      "choices": [
+        "des traits humains à un non-humain",
+        "un sens contraire",
+        "une exagération",
+        "une comparaison explicite"
+      ],
+      "answerIndex": 0,
+      "correction": "On prête des caractéristiques humaines à une chose, un animal ou une idée.",
+      "competencyId": "C1",
+      "conceptId": "c_figures_style"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Identifier une figure",
+        "successCriteria": [
+          "Mobiliser « Identifier une figure » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Analyser sa construction",
+        "successCriteria": [
+          "Mobiliser « Analyser sa construction » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Interpréter son effet",
+        "successCriteria": [
+          "Mobiliser « Interpréter son effet » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-FR-04"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_figures_style"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_figures_style",
+          "label": "Figures de style",
+          "prerequisiteIds": [
+            "c_vocabulaire_litteraire",
+            "c_lecture_narrative"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Français",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Comparaison",
+          "back": "rapprochement + outil"
+        },
+        {
+          "id": "FC-2",
+          "front": "Métaphore",
+          "back": "rapprochement sans outil"
+        },
+        {
+          "id": "FC-3",
+          "front": "Anaphore",
+          "back": "répétition en tête"
+        },
+        {
+          "id": "FC-4",
+          "front": "Hyperbole",
+          "back": "exagération"
+        },
+        {
+          "id": "FC-5",
+          "front": "Personnification",
+          "back": "traits humains sur du non-humain"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

@@ -1,0 +1,1670 @@
+{
+  "schemaVersion": "1.0.0",
+  "level": "seconde-generale",
+  "generatedAt": "2026-12-16",
+  "count": 100,
+  "subjects": [
+    {
+      "id": "math",
+      "label": "Mathématiques",
+      "short": "Maths",
+      "color": "#43129A"
+    },
+    {
+      "id": "fr",
+      "label": "Français",
+      "short": "Français",
+      "color": "#792EF0"
+    },
+    {
+      "id": "pc",
+      "label": "Physique-Chimie",
+      "short": "Phys.-Chimie",
+      "color": "#08B0D1"
+    },
+    {
+      "id": "svt",
+      "label": "Sciences de la vie et de la Terre",
+      "short": "SVT",
+      "color": "#2F8F6B"
+    },
+    {
+      "id": "hg",
+      "label": "Histoire-Géographie",
+      "short": "H.-Géo",
+      "color": "#B07A32"
+    },
+    {
+      "id": "emc",
+      "label": "Enseignement moral et civique",
+      "short": "EMC",
+      "color": "#8A5A44"
+    },
+    {
+      "id": "en",
+      "label": "Anglais",
+      "short": "Anglais",
+      "color": "#2D6CDF"
+    },
+    {
+      "id": "zh",
+      "label": "Chinois LV2",
+      "short": "Chinois",
+      "color": "#B23A48"
+    },
+    {
+      "id": "snt",
+      "label": "Sciences numériques et technologie",
+      "short": "SNT",
+      "color": "#126B7A"
+    },
+    {
+      "id": "ses",
+      "label": "Sciences économiques et sociales",
+      "short": "SES",
+      "color": "#7A5A00"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "SX2-MATH-01",
+      "slug": "vecteurs-coordonnees-colinearite-parallelogrammes",
+      "title": "Vecteurs : coordonnées, norme, Chasles, colinéarité et parallélogrammes",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Géométrie repérée — vecteurs du plan",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-MATH-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-02",
+      "slug": "fonctions-affines-equations-de-droites",
+      "title": "Fonctions affines et équations de droites",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Fonctions affines",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-MATH-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-03",
+      "slug": "second-degre-forme-canonique-discriminant",
+      "title": "Second degré : forme canonique, discriminant et racines",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Polynômes du second degré",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-MATH-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-04",
+      "slug": "statistiques-descriptives-seconde",
+      "title": "Statistiques descriptives : moyenne, médiane, quartiles et dispersion",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Statistiques descriptives",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-MATH-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-05",
+      "slug": "probabilites-univers-evenements",
+      "title": "Probabilités : univers, événements et calculs de base",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Probabilités",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-MATH-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-06",
+      "slug": "suites-arithmetiques-geometriques",
+      "title": "Suites numériques : arithmétiques et géométriques",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Suites numériques",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-MATH-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-07",
+      "slug": "fonctions-variations-tableau-de-signes",
+      "title": "Fonctions : ensemble de définition, variations et extremums",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Généralités sur les fonctions",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-MATH-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-08",
+      "slug": "distance-milieu-cercle-repere-orthonorme",
+      "title": "Repérage orthonormé : distance, milieu et cercle",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Repérage dans le plan",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-MATH-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-09",
+      "slug": "echantillonnage-fluctuations",
+      "title": "Échantillonnage et fluctuations d’une fréquence",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Échantillonnage",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-MATH-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-MATH-10",
+      "slug": "algorithmique-python-seconde",
+      "title": "Algorithmique et Python : variables, conditions et boucles",
+      "subject": "math",
+      "subjectLabel": "Mathématiques",
+      "chapter": "Algorithmique et programmation",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-MATH-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-01",
+      "slug": "commentaire-de-texte-methode",
+      "title": "Le commentaire de texte : analyser, organiser, rédiger",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Méthode du commentaire",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-FR-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-02",
+      "slug": "lecture-lineaire-mouvements-procedes",
+      "title": "La lecture linéaire : mouvements, procédés et citations",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Lecture linéaire",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-FR-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-03",
+      "slug": "figures-de-style-identifier-interpreter",
+      "title": "Figures de style : identifier et interpréter",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Figures de style",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-FR-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-04",
+      "slug": "argumenter-these-arguments-exemples",
+      "title": "Argumenter : thèse, arguments, exemples et concession",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Argumentation",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-FR-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-05",
+      "slug": "roman-personnage-point-de-vue-incipit",
+      "title": "Le roman : incipit, personnage et point de vue",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Le roman et ses procédés",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-FR-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-06",
+      "slug": "theatre-repliques-didascalies-double-enonciation",
+      "title": "Le théâtre : répliques, didascalies et double énonciation",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Théâtre",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-FR-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-07",
+      "slug": "poesie-versification-rythme-images",
+      "title": "Poésie : versification, rythme et images",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Poésie",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-FR-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-08",
+      "slug": "dissertation-problematique-plan",
+      "title": "La dissertation : problématique et plan dialectique",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Dissertation",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-FR-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-09",
+      "slug": "oral-lecture-expressive-entretien",
+      "title": "L’oral : lecture expressive, explication et entretien",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Oral du bac",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-FR-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-FR-10",
+      "slug": "langue-subordonnees-concordance-connecteurs",
+      "title": "Langue : subordonnées, concordance des temps et connecteurs",
+      "subject": "fr",
+      "subjectLabel": "Français",
+      "chapter": "Langue et grammaire",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-FR-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-01",
+      "slug": "atomes-ions-molecules-constitution-matiere",
+      "title": "Constituants de la matière : atomes, ions et molécules",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Constitution et transformations de la matière",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-PC-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-02",
+      "slug": "tableau-periodique-familles-chimiques",
+      "title": "Tableau périodique : périodes, colonnes et familles",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Classification périodique",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-PC-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-03",
+      "slug": "transformations-physiques-chimiques-equations",
+      "title": "Transformations physiques et chimiques : équations et conservation",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Transformations de la matière",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-PC-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-04",
+      "slug": "solutions-concentration-dilution",
+      "title": "Solutions aqueuses : concentration et dilution",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Solutions aqueuses",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-PC-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-05",
+      "slug": "configuration-electronique-couches-valence",
+      "title": "Configuration électronique : couches et électrons de valence",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Structure électronique des atomes",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-PC-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-06",
+      "slug": "lumiere-spectres-longueur-onde",
+      "title": "Lumière et spectres : longueur d’onde et signatures",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Lumière et spectres",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-PC-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-07",
+      "slug": "mouvement-vitesse-referentiel",
+      "title": "Mouvement et vitesse : référentiel, trajectoire et calculs",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Description d’un mouvement",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-PC-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-08",
+      "slug": "forces-poids-equilibre-principe-inertie",
+      "title": "Forces, poids et équilibre : première approche de l’inertie",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Forces et équilibre",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-PC-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-09",
+      "slug": "electricite-loi-ohm-circuits",
+      "title": "Électricité : loi d’Ohm et circuits",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Électricité",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-PC-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-PC-10",
+      "slug": "signaux-capteurs-mesures-periodes",
+      "title": "Signaux, capteurs et mesures : période, fréquence et incertitude",
+      "subject": "pc",
+      "subjectLabel": "Physique-Chimie",
+      "chapter": "Signaux et capteurs",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-PC-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-01",
+      "slug": "terre-planete-habitee-conditions-vie",
+      "title": "La Terre, une planète habitée : conditions et limites",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "La Terre et la vie",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-SVT-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-02",
+      "slug": "cellule-unite-du-vivant",
+      "title": "La cellule, unité structurale du vivant",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "La cellule",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-SVT-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-03",
+      "slug": "metabolisme-cellulaire-photosynthese-respiration",
+      "title": "Métabolisme cellulaire : photosynthèse et respiration",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Métabolisme cellulaire",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-SVT-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-04",
+      "slug": "adn-information-genetique-mutations",
+      "title": "ADN, information génétique et mutations",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Information génétique",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-SVT-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-05",
+      "slug": "reproduction-sexuee-diversite-genetique",
+      "title": "Reproduction sexuée et diversité génétique",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Reproduction et génétique",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-SVT-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-06",
+      "slug": "sante-pathogenes-immunite-vaccins",
+      "title": "Santé : agents pathogènes, immunité et prévention",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Santé et immunité",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-SVT-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-07",
+      "slug": "nutrition-digestion-absorption",
+      "title": "Nutrition : digestion, absorption et équilibre alimentaire",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Nutrition humaine",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-SVT-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-08",
+      "slug": "ecosystemes-biodiversite-reseaux-trophiques",
+      "title": "Écosystèmes et biodiversité : flux d’énergie et réseaux trophiques",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Écosystèmes",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-SVT-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-09",
+      "slug": "structure-terre-tectonique-plaques",
+      "title": "Structure interne de la Terre et tectonique des plaques",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Géologie",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-SVT-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SVT-10",
+      "slug": "evolution-classification-arbres-phylogenetiques",
+      "title": "Évolution et classification : lire un arbre phylogénétique",
+      "subject": "svt",
+      "subjectLabel": "Sciences de la vie et de la Terre",
+      "chapter": "Évolution du vivant",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-SVT-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-01",
+      "slug": "europe-lumieres-absolutisme-xviiie",
+      "title": "L’Europe du XVIIIe siècle : absolutisme et Lumières",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "XVIIIe siècle : Lumières et révolutions",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-HG-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-02",
+      "slug": "revolution-francaise-1789-1799",
+      "title": "La Révolution française (1789-1799) : ruptures et héritages",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "La Révolution française",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-HG-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-03",
+      "slug": "industrialisation-societes-xixe",
+      "title": "Industrialisation et transformations des sociétés au XIXe siècle",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "Le XIXe siècle industriel",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-HG-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-04",
+      "slug": "colonisation-empires-coloniaux",
+      "title": "Colonisation et empires coloniaux : dominations et résistances",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "Colonisation",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-HG-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-05",
+      "slug": "premiere-guerre-mondiale-guerre-totale",
+      "title": "La Première Guerre mondiale : une guerre totale",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "La Première Guerre mondiale",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-HG-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-06",
+      "slug": "entre-deux-guerres-totalitarismes",
+      "title": "L’entre-deux-guerres : crises et régimes totalitaires",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "L’entre-deux-guerres",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-HG-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-07",
+      "slug": "seconde-guerre-mondiale-guerre-aneantissement",
+      "title": "La Seconde Guerre mondiale : guerre d’anéantissement et Shoah",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "La Seconde Guerre mondiale",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-HG-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-08",
+      "slug": "metropolisation-amenagement-territoires",
+      "title": "Métropolisation et aménagement des territoires en France",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "Territoires et métropolisation",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-HG-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-09",
+      "slug": "mondialisation-flux-acteurs-territoires",
+      "title": "Mondialisation : flux, acteurs et territoires inégalement intégrés",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "Mondialisation",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-HG-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-HG-10",
+      "slug": "risques-environnementaux-vulnerabilite-adaptation",
+      "title": "Sociétés et environnements : risques, vulnérabilité et adaptation",
+      "subject": "hg",
+      "subjectLabel": "Histoire-Géographie",
+      "chapter": "Environnements et risques",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-HG-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-01",
+      "slug": "liberte-droits-responsabilites",
+      "title": "Liberté, droits et responsabilités",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Liberté et responsabilité",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-EMC-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-02",
+      "slug": "egalite-lutte-discriminations",
+      "title": "Égalité et lutte contre les discriminations",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Égalité",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-EMC-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-03",
+      "slug": "fraternite-solidarite-engagement",
+      "title": "Fraternité et solidarité : agir pour le bien commun",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Fraternité",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-EMC-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-04",
+      "slug": "laicite-principe-republique",
+      "title": "La laïcité : un principe de liberté et d’égalité",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Laïcité",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-EMC-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-05",
+      "slug": "democratie-vote-citoyennete",
+      "title": "Démocratie, vote et citoyenneté",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Démocratie",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-EMC-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-06",
+      "slug": "citoyennete-numerique-reseaux-sociaux",
+      "title": "Citoyenneté numérique : droits, traces et responsabilité",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Citoyenneté numérique",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-EMC-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-07",
+      "slug": "developpement-durable-responsabilite",
+      "title": "Développement durable et responsabilité collective",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Développement durable",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-EMC-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-08",
+      "slug": "justice-des-mineurs-droits-responsabilites",
+      "title": "La justice des mineurs : protéger, éduquer, sanctionner",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Justice des mineurs",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-EMC-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-09",
+      "slug": "institutions-republique-separation-pouvoirs",
+      "title": "Les institutions de la République et la séparation des pouvoirs",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Institutions",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-EMC-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EMC-10",
+      "slug": "engagement-citoyen-projet-collectif",
+      "title": "L’engagement citoyen : du projet individuel à l’action collective",
+      "subject": "emc",
+      "subjectLabel": "Enseignement moral et civique",
+      "chapter": "Engagement citoyen",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-EMC-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-01",
+      "slug": "present-perfect-emplois-marqueurs",
+      "title": "The present perfect: form, uses and time markers",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Present perfect",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-EN-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-02",
+      "slug": "past-simple-vs-present-perfect",
+      "title": "Past simple vs present perfect: choosing the right time",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Past simple and present perfect",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-EN-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-03",
+      "slug": "comparatives-superlatives",
+      "title": "Comparatives and superlatives: comparing people and things",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Comparatives and superlatives",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-EN-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-04",
+      "slug": "modals-obligation-advice",
+      "title": "Modals: obligation, prohibition and advice",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Modal verbs",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-EN-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-05",
+      "slug": "conditionals-type-1-2",
+      "title": "Conditionals type 1 and 2: real and hypothetical situations",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Conditionals",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-EN-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-06",
+      "slug": "passive-voice",
+      "title": "The passive voice: focus on the action",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Passive voice",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-EN-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-07",
+      "slug": "reported-speech",
+      "title": "Reported speech: reporting what someone said",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Reported speech",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-EN-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-08",
+      "slug": "argumentative-essay-debate",
+      "title": "Building an argument: essay and debate language",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Argumentation",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-EN-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-09",
+      "slug": "reading-strategies-media-literacy",
+      "title": "Reading strategies and media literacy",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Reading and media",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-EN-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-EN-10",
+      "slug": "formal-email-job-interview",
+      "title": "Everyday communication: formal email and job interview",
+      "subject": "en",
+      "subjectLabel": "Anglais",
+      "chapter": "Professional communication",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-EN-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-01",
+      "slug": "tons-pinyin-prononciation",
+      "title": "Les tons et le pinyin : prononcer le chinois",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Pinyin et tons",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-ZH-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-02",
+      "slug": "salutations-presentations",
+      "title": "Se saluer et se présenter en chinois",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Salutations",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-ZH-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-03",
+      "slug": "nombres-dates-chinois",
+      "title": "Les nombres et les dates en chinois",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Nombres et dates",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-ZH-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-04",
+      "slug": "famille-possessif-de",
+      "title": "La famille et le possessif 的",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Famille et possession",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-ZH-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-05",
+      "slug": "heure-emploi-du-temps",
+      "title": "L’heure et l’emploi du temps",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Temps et quotidien",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-ZH-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-06",
+      "slug": "classificateurs-ge-ben-zhang",
+      "title": "Les classificateurs : 个, 本, 张 et les autres",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Classificateurs",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-ZH-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-07",
+      "slug": "verbes-shi-you-negation",
+      "title": "Les verbes 是 et 有, et la négation",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Verbes et négation",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-ZH-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-08",
+      "slug": "questions-ma-ne-shenme-shei",
+      "title": "Poser des questions : 吗, 呢, 什么 et 谁",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Questions",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-ZH-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-09",
+      "slug": "caracteres-ordre-des-traits",
+      "title": "Les caractères : radicaux et ordre des traits",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Écriture chinoise",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-ZH-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-ZH-10",
+      "slug": "fetes-chinoises-culture",
+      "title": "Les fêtes chinoises : repères culturels",
+      "subject": "zh",
+      "subjectLabel": "Chinois LV2",
+      "chapter": "Culture chinoise",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-ZH-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-01",
+      "slug": "internet-reseaux-ip-dns-paquets",
+      "title": "Internet : réseaux, adresses IP, DNS et paquets",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Internet",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-SNT-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-02",
+      "slug": "web-url-http-html",
+      "title": "Le Web : URL, HTTP et HTML",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Le Web",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-SNT-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-03",
+      "slug": "donnees-structurees-tables-requetes",
+      "title": "Les données structurées : tables, CSV et requêtes",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Données structurées",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-SNT-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-04",
+      "slug": "algorithmes-python-boucles-conditions",
+      "title": "Algorithmes et Python : variables, conditions, boucles",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Algorithmique",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-SNT-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-05",
+      "slug": "reseaux-sociaux-graphes-recommandation",
+      "title": "Réseaux sociaux : graphes, recommandation et bulles",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Réseaux sociaux",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-SNT-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-06",
+      "slug": "objets-connectes-capteurs-actionneurs",
+      "title": "Objets connectés : capteurs, actionneurs et sécurité",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Objets connectés",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-SNT-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-07",
+      "slug": "photographie-numerique-pixels-metadonnees",
+      "title": "Photographie numérique : pixels, couleurs et métadonnées",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Photographie numérique",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-SNT-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-08",
+      "slug": "cartographie-coordonnees-sig",
+      "title": "Cartographie numérique : coordonnées, SIG et GPS",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Cartographie",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-SNT-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-09",
+      "slug": "intelligence-artificielle-donnees-biais",
+      "title": "Intelligence artificielle : données, apprentissage et biais",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Intelligence artificielle",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-SNT-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SNT-10",
+      "slug": "cybersecurite-menaces-protection",
+      "title": "Cybersécurité : menaces et protection",
+      "subject": "snt",
+      "subjectLabel": "Sciences numériques et technologie",
+      "chapter": "Cybersécurité",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-SNT-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-01",
+      "slug": "menages-consommation-budget",
+      "title": "Les ménages : revenus, consommation et budget",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Ménages et consommation",
+      "status": "validee",
+      "order": 1,
+      "file": "SX2-SES-01.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-02",
+      "slug": "entreprises-production-valeur-ajoutee",
+      "title": "Les entreprises : production, valeur ajoutée et profit",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Entreprises et production",
+      "status": "complete",
+      "order": 2,
+      "file": "SX2-SES-02.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-03",
+      "slug": "marches-prix-offre-demande",
+      "title": "Les marchés : offre, demande et prix",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Marchés et prix",
+      "status": "complete",
+      "order": 3,
+      "file": "SX2-SES-03.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-04",
+      "slug": "prix-inflation-pouvoir-achat",
+      "title": "Prix, inflation et pouvoir d’achat",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Inflation et pouvoir d’achat",
+      "status": "complete",
+      "order": 4,
+      "file": "SX2-SES-04.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-05",
+      "slug": "emploi-chomage-population-active",
+      "title": "Emploi et chômage : population active et mesures",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Emploi et chômage",
+      "status": "complete",
+      "order": 5,
+      "file": "SX2-SES-05.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-06",
+      "slug": "revenus-redistribution-prestations",
+      "title": "Revenus et redistribution",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Revenus et redistribution",
+      "status": "complete",
+      "order": 6,
+      "file": "SX2-SES-06.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-07",
+      "slug": "monnaie-moyens-paiement",
+      "title": "La monnaie et les moyens de paiement",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Monnaie",
+      "status": "complete",
+      "order": 7,
+      "file": "SX2-SES-07.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-08",
+      "slug": "banques-credit-taux-interet",
+      "title": "Les banques et le crédit",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Banques et crédit",
+      "status": "complete",
+      "order": 8,
+      "file": "SX2-SES-08.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-09",
+      "slug": "etat-budget-prelevements-depenses",
+      "title": "L’État et le budget public",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "État et budget",
+      "status": "complete",
+      "order": 9,
+      "file": "SX2-SES-09.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    },
+    {
+      "id": "SX2-SES-10",
+      "slug": "inegalites-justice-sociale",
+      "title": "Inégalités et justice sociale",
+      "subject": "ses",
+      "subjectLabel": "Sciences économiques et sociales",
+      "chapter": "Inégalités",
+      "status": "complete",
+      "order": 10,
+      "file": "SX2-SES-10.json",
+      "minutes": {
+        "express": 8,
+        "standard": 28,
+        "approfondi": 52
+      }
+    }
+  ]
+}

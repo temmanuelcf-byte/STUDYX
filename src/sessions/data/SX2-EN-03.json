@@ -1,0 +1,717 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-EN-03",
+  "slug": "comparatives-superlatives",
+  "title": "Comparatives and superlatives: comparing people and things",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "en",
+    "label": "Anglais",
+    "short": "Anglais",
+    "color": "#2D6CDF"
+  },
+  "chapter": {
+    "id": "sx2-en-comparatives",
+    "title": "Comparatives and superlatives",
+    "domain": "Grammar",
+    "order": 3
+  },
+  "order": 3,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Former un comparatif.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Former un superlatif.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Utiliser as…as et less…than.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Employer les formes irrégulières.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Adjectifs courants",
+      "conceptId": "c_en_adjectives",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Adjectifs courants » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Present simple",
+      "conceptId": "c_en_present_simple",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Present simple » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Former le comparatif",
+      "short": "Former le comparatif",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C2",
+      "label": "Former le superlatif",
+      "short": "Former le superlatif",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C3",
+      "label": "Comparer avec précision",
+      "short": "Comparer avec précision",
+      "domain": "Anglais"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Comparer deux éléments",
+      "text": "Les adjectifs courts prennent -er + than : taller than. Les adjectifs longs prennent more + adjectif + than : more interesting than. On peut aussi dire as tall as (aussi grand que) ou less expensive than (moins cher que)."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Le superlatif",
+      "items": [
+        "Adjectifs courts : the + adjectif + -est : the tallest.",
+        "Adjectifs longs : the most + adjectif : the most interesting.",
+        "Irréguliers : good → better → the best ; bad → worse → the worst ; far → further/farther → the furthest/farthest."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Ne pas doubler le marqueur",
+      "text": "On ne dit pas more taller ni the most tallest. Un seul marqueur suffit : either -er/-est, or more/most.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Comparative",
+      "text": "Forme qui compare deux éléments."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Superlative",
+      "text": "Forme qui situe un élément au sommet d’un groupe."
+    },
+    {
+      "id": "DEF-3",
+      "term": "As…as",
+      "text": "Structure d’égalité : aussi… que."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Irregular adjective",
+      "text": "Adjectif dont les formes comparatives et superlatives ne suivent pas la règle générale."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Comparatif court",
+      "expression": "adjectif + -er + than",
+      "latex": "taller than"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Comparatif long",
+      "expression": "more + adjectif + than",
+      "latex": "more interesting than"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Superlatif court",
+      "expression": "the + adjectif + -est",
+      "latex": "the tallest"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Superlatif long",
+      "expression": "the most + adjectif",
+      "latex": "the most interesting"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Comparer deux villes",
+      "statement": "Comparer London et Paris avec l’adjectif big.",
+      "steps": [
+        {
+          "text": "Big est un adjectif court."
+        },
+        {
+          "text": "On double la consonne finale : bigger."
+        },
+        {
+          "text": "On ajoute than."
+        },
+        {
+          "text": "London is bigger than Paris."
+        }
+      ],
+      "answer": "London is bigger than Paris."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Superlatif irrégulier",
+      "statement": "Dire que c’est le meilleur film.",
+      "steps": [
+        {
+          "text": "Good a pour comparatif better."
+        },
+        {
+          "text": "Le superlatif est the best."
+        },
+        {
+          "text": "It is the best film."
+        }
+      ],
+      "answer": "It is the best film."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Comparatifs et superlatifs",
+      "caption": "La longueur de l’adjectif détermine la formation.",
+      "alt": "Tableau des formes comparatives et superlatives.",
+      "headers": [
+        "Adjectif",
+        "Comparatif",
+        "Superlatif"
+      ],
+      "rows": [
+        [
+          "tall",
+          "taller",
+          "the tallest"
+        ],
+        [
+          "interesting",
+          "more interesting",
+          "the most interesting"
+        ],
+        [
+          "good",
+          "better",
+          "the best"
+        ],
+        [
+          "bad",
+          "worse",
+          "the worst"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Comparer deux villes »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Comparer London et Paris avec l’adjectif big."
+        },
+        {
+          "id": "MS-2",
+          "label": "Big est un adjectif court."
+        },
+        {
+          "id": "MS-3",
+          "label": "On double la consonne finale : bigger."
+        },
+        {
+          "id": "MS-4",
+          "label": "On ajoute than."
+        },
+        {
+          "id": "MS-5",
+          "label": "London is bigger than Paris."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : London is bigger than Paris."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Comparatif court",
+      "prompt": "Complete: This tree is ___ than that one. (tall)",
+      "kind": "saisie",
+      "answer": "taller",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Adjectif court : -er + than.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "taller.",
+        "steps": [
+          "Tall → taller than."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_comparatives",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Comparatif long",
+      "prompt": "Complete: This book is ___ than the other one. (interesting)",
+      "kind": "saisie",
+      "answer": "more interesting",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Adjectif long : more + adjectif.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "more interesting.",
+        "steps": [
+          "On ne dit pas interessanter."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_comparatives",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Superlatif",
+      "prompt": "Complete: She is ___ student in the class. (good)",
+      "kind": "saisie",
+      "answer": "the best",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Good est irrégulier.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "the best.",
+        "steps": [
+          "Good → better → the best."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_comparatives",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Égalité",
+      "prompt": "Choose the correct sentence.",
+      "kind": "qcm",
+      "choices": [
+        "She is as tall as her brother.",
+        "She is as taller as her brother.",
+        "She is more tall as her brother.",
+        "She is so tall than her brother."
+      ],
+      "answer": "She is as tall as her brother.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La structure d’égalité est as + adjectif + as.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "as tall as.",
+        "steps": [
+          "On ne met pas de -er dans la structure as…as."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_comparatives",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le comparatif de « big » est…",
+      "choices": [
+        "bigger",
+        "more big",
+        "biggest",
+        "big more"
+      ],
+      "answerIndex": 0,
+      "correction": "On double la consonne finale : bigger.",
+      "competencyId": "C1",
+      "conceptId": "c_comparatives"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le superlatif de « interesting » est…",
+      "choices": [
+        "the most interesting",
+        "the interestingest",
+        "more interesting",
+        "the more interesting"
+      ],
+      "answerIndex": 0,
+      "correction": "Adjectif long : the most + adjectif.",
+      "competencyId": "C1",
+      "conceptId": "c_comparatives"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "« Good » devient…",
+      "choices": [
+        "better / the best",
+        "gooder / the goodest",
+        "more good / the most good",
+        "best / better"
+      ],
+      "answerIndex": 0,
+      "correction": "Forme irrégulière.",
+      "competencyId": "C1",
+      "conceptId": "c_comparatives"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "« As…as » exprime…",
+      "choices": [
+        "l’égalité",
+        "la supériorité",
+        "l’infériorité",
+        "le superlatif"
+      ],
+      "answerIndex": 0,
+      "correction": "Aussi… que.",
+      "competencyId": "C1",
+      "conceptId": "c_comparatives"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Former le comparatif",
+        "successCriteria": [
+          "Mobiliser « Former le comparatif » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Former le superlatif",
+        "successCriteria": [
+          "Mobiliser « Former le superlatif » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Comparer avec précision",
+        "successCriteria": [
+          "Mobiliser « Comparer avec précision » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-EN-04"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_comparatives"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_comparatives",
+          "label": "Comparatifs et superlatifs",
+          "prerequisiteIds": [
+            "c_en_adjectives",
+            "c_en_present_simple"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Anglais",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Comparatif court",
+          "back": "-er + than"
+        },
+        {
+          "id": "FC-2",
+          "front": "Comparatif long",
+          "back": "more + adjectif + than"
+        },
+        {
+          "id": "FC-3",
+          "front": "Superlatif",
+          "back": "the + -est / the most"
+        },
+        {
+          "id": "FC-4",
+          "front": "Good",
+          "back": "better / the best"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

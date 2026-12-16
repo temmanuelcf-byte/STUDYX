@@ -1,0 +1,718 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-HG-04",
+  "slug": "colonisation-empires-coloniaux",
+  "title": "Colonisation et empires coloniaux : dominations et résistances",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "hg",
+    "label": "Histoire-Géographie",
+    "short": "H.-Géo",
+    "color": "#B07A32"
+  },
+  "chapter": {
+    "id": "sx2-hg-colonisation",
+    "title": "Colonisation",
+    "domain": "Histoire",
+    "order": 4
+  },
+  "order": 4,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Identifier les formes de domination coloniale.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Expliquer les motivations des puissances coloniales.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Analyser les résistances et les effets.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Déconstruire le discours justificatif colonial.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Industrialisation et puissances européennes",
+      "conceptId": "c_industrialisation",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Industrialisation et puissances européennes » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Échanges et empires",
+      "conceptId": "c_empires",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Échanges et empires » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Caractériser une domination",
+      "short": "Caractériser une dominati…",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C2",
+      "label": "Analyser un discours",
+      "short": "Analyser un discours",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C3",
+      "label": "Identifier une résistance",
+      "short": "Identifier une résistance",
+      "domain": "Histoire-Géographie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une expansion mondiale",
+      "text": "Au XIXe siècle, les puissances européennes étendent leur domination sur de vastes territoires, notamment en Afrique et en Asie. La conférence de Berlin (1884-1885) organise les règles de la partition de l’Afrique entre puissances européennes, sans les populations concernées."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Formes et justifications",
+      "items": [
+        "Colonies, protectorats et zones d’influence instituent des dominations inégales.",
+        "Les motivations sont économiques, stratégiques et politiques.",
+        "Le discours de la « mission civilisatrice » prétend justifier la domination par une prétendue supériorité culturelle.",
+        "Ce discours doit être analysé de façon critique : il masque l’exploitation et la violence."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Colonisation et mémoire",
+      "text": "L’étude de la colonisation demande de distinguer les faits, les discours des acteurs et les mémoires. Le vocabulaire colonial (« indigène », « mission civilisatrice ») est un objet d’analyse, pas une vérité à reprendre sans distance.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Colonie",
+      "text": "Territoire conquis et administré par une puissance étrangère."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Protectorat",
+      "text": "Régime dans lequel un État conserve une apparence d’autonomie mais est contrôlé par une puissance."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Empire colonial",
+      "text": "Ensemble des territoires dominés par une puissance."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Indigénat",
+      "text": "Statut juridique inférieur imposé aux populations colonisées."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Mission civilisatrice",
+      "text": "Discours européen prétendant justifier la colonisation par une mission culturelle."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Formes de domination",
+      "expression": "colonie / protectorat / influence",
+      "latex": "degré de contrôle variable"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Motivations",
+      "expression": "économie + stratégie + politique",
+      "latex": "puissances concurrentes"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Analyse critique",
+      "expression": "discours → intérêts → effets",
+      "latex": "ne pas reprendre les mots sans distance"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Distinguer colonie et protectorat",
+      "statement": "Dans un protectorat, le dirigeant local conserve-t-il une apparence de pouvoir ?",
+      "steps": [
+        {
+          "text": "Un protectorat maintient une autorité locale formelle."
+        },
+        {
+          "text": "La puissance étrangère contrôle les décisions essentielles."
+        },
+        {
+          "text": "L’autonomie est donc surtout apparente."
+        }
+      ],
+      "answer": "Oui, mais sous contrôle étranger : l’autonomie est limitée."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Analyser un discours",
+      "statement": "Un texte affirme que la colonisation apporte la « civilisation ». Que faut-il examiner ?",
+      "steps": [
+        {
+          "text": "Qui parle et dans quel intérêt ?"
+        },
+        {
+          "text": "Quels faits le discours ignore-t-il ?"
+        },
+        {
+          "text": "Quelles violences et quelles dominations sont masquées ?"
+        }
+      ],
+      "answer": "Un discours justificatif doit être confronté aux pratiques et aux voix des populations colonisées."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Formes de domination",
+      "caption": "Le degré de contrôle varie, mais l’inégalité de souveraineté demeure.",
+      "alt": "Tableau comparant colonie, protectorat et zone d’influence.",
+      "headers": [
+        "Forme",
+        "Autorité locale",
+        "Contrôle étranger"
+      ],
+      "rows": [
+        [
+          "Colonie",
+          "limitée",
+          "direct"
+        ],
+        [
+          "Protectorat",
+          "formelle",
+          "indirect mais réel"
+        ],
+        [
+          "Zone d’influence",
+          "variable",
+          "pressions économiques et politiques"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Distinguer colonie et protectorat »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Dans un protectorat, le dirigeant local conserve-t-il une apparence de pouvoir ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Un protectorat maintient une autorité locale formelle."
+        },
+        {
+          "id": "MS-3",
+          "label": "La puissance étrangère contrôle les décisions essentielles."
+        },
+        {
+          "id": "MS-4",
+          "label": "L’autonomie est donc surtout apparente."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Oui, mais sous contrôle étranger : l’autonomie est limitée."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir une colonie",
+      "prompt": "Une colonie est…",
+      "kind": "qcm",
+      "choices": [
+        "un territoire dominé par une puissance étrangère",
+        "un pays indépendant",
+        "une organisation internationale",
+        "une ville industrielle"
+      ],
+      "answer": "un territoire dominé par une puissance étrangère",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La souveraineté y est limitée ou supprimée.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Une colonie est administrée par une puissance étrangère.",
+        "steps": [
+          "Elle est privée d’une souveraineté pleine."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_colonisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Conférence de Berlin",
+      "prompt": "Que prépare principalement la conférence de Berlin de 1884-1885 ?",
+      "kind": "qcm",
+      "choices": [
+        "La partition de l’Afrique entre puissances européennes",
+        "La fin de l’esclavage",
+        "La création de l’ONU",
+        "L’indépendance de l’Inde"
+      ],
+      "answer": "La partition de l’Afrique entre puissances européennes",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les populations africaines ne participent pas aux décisions.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Elle fixe des règles de partage colonial.",
+        "steps": [
+          "Les puissances européennes organisent leurs zones d’influence."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_colonisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Analyser la mission civilisatrice",
+      "prompt": "La « mission civilisatrice » est…",
+      "kind": "qcm",
+      "choices": [
+        "un discours justifiant la colonisation",
+        "une loi sociale",
+        "un traité commercial",
+        "une preuve historique neutre"
+      ],
+      "answer": "un discours justifiant la colonisation",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il faut analyser ses intentions et ce qu’il masque.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "C’est un discours de légitimation.",
+        "steps": [
+          "Il prétend justifier la domination par une supériorité culturelle."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_colonisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Résistances",
+      "prompt": "Les populations colonisées ont-elles parfois résisté à la colonisation ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "oui",
+      "alternatives": [
+        "Oui"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Révoltes, grèves, mouvements nationalistes.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Oui, les résistances sont nombreuses et variées.",
+        "steps": [
+          "Elles prennent des formes locales, armées, politiques ou culturelles."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_colonisation",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Un protectorat se caractérise par…",
+      "choices": [
+        "une autonomie locale formelle sous contrôle étranger",
+        "une indépendance totale",
+        "l’absence de puissance étrangère",
+        "une égalité de droits"
+      ],
+      "answerIndex": 0,
+      "correction": "Le contrôle étranger demeure réel.",
+      "competencyId": "C1",
+      "conceptId": "c_colonisation"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "La conférence de Berlin a lieu en…",
+      "choices": [
+        "1884-1885",
+        "1789",
+        "1914",
+        "1945"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle organise la partition coloniale de l’Afrique.",
+      "competencyId": "C1",
+      "conceptId": "c_colonisation"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La « mission civilisatrice » est…",
+      "choices": [
+        "un discours de justification",
+        "une source neutre",
+        "une loi française",
+        "un mouvement ouvrier"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle doit être confrontée aux pratiques coloniales.",
+      "competencyId": "C1",
+      "conceptId": "c_colonisation"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Les empires coloniaux reposent sur…",
+      "choices": [
+        "une inégalité de souveraineté",
+        "l’égalité des citoyens",
+        "la fin des échanges",
+        "l’absence de violence"
+      ],
+      "answerIndex": 0,
+      "correction": "La domination politique et économique structure les empires.",
+      "competencyId": "C1",
+      "conceptId": "c_colonisation"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Caractériser une domination",
+        "successCriteria": [
+          "Mobiliser « Caractériser une domination » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Analyser un discours",
+        "successCriteria": [
+          "Mobiliser « Analyser un discours » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Identifier une résistance",
+        "successCriteria": [
+          "Mobiliser « Identifier une résistance » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-HG-05"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_colonisation"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_colonisation",
+          "label": "Colonisation et empires coloniaux",
+          "prerequisiteIds": [
+            "c_industrialisation",
+            "c_empires"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · H.-Géo",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Colonie",
+          "back": "territoire dominé"
+        },
+        {
+          "id": "FC-2",
+          "front": "Protectorat",
+          "back": "autonomie formelle, contrôle réel"
+        },
+        {
+          "id": "FC-3",
+          "front": "Berlin 1884-1885",
+          "back": "partition de l’Afrique"
+        },
+        {
+          "id": "FC-4",
+          "front": "Mission civilisatrice",
+          "back": "discours justificatif à analyser"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

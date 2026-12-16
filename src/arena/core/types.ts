@@ -88,7 +88,7 @@ export interface Exercise {
   tags?: string[];
 }
 
-export type AttemptSource = 'math' | 'languages' | 'code' | 'brain' | 'mistakes' | 'atlas';
+export type AttemptSource = 'math' | 'languages' | 'code' | 'brain' | 'mistakes' | 'atlas' | 'sessions';
 
 export interface Attempt {
   id: ID;
@@ -284,6 +284,7 @@ export type TimelineModule =
   | 'languages'
   | 'atlas'
   | 'code'
+  | 'sessions'
   | 'system';
 
 export interface TimelineEvent {

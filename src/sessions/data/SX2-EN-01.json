@@ -1,0 +1,890 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-EN-01",
+  "slug": "present-perfect-emplois-marqueurs",
+  "title": "The present perfect: form, uses and time markers",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "en",
+    "label": "Anglais",
+    "short": "Anglais",
+    "color": "#2D6CDF"
+  },
+  "chapter": {
+    "id": "sx2-en-present-perfect",
+    "title": "Present perfect",
+    "domain": "Grammar",
+    "order": 1
+  },
+  "order": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "validee",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Construire le present perfect à toutes les formes.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Distinguer expérience, bilan présent et action non terminée.",
+      "level": "analyser"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Choisir entre since et for.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Employer les marqueurs ever, never, just, already et yet.",
+      "level": "maitriser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Past simple et verbes irréguliers",
+      "conceptId": "c_en_past_simple",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Past simple et verbes irréguliers » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Pronoms personnels et auxiliaires",
+      "conceptId": "c_en_auxiliaires",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Pronoms personnels et auxiliaires » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-3",
+      "label": "Vocabulaire des activités quotidiennes",
+      "conceptId": "c_en_daily_life",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Vocabulaire des activités quotidiennes » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Construire la forme",
+      "short": "Forme",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C2",
+      "label": "Choisir le bon emploi",
+      "short": "Emploi",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C3",
+      "label": "Employer les marqueurs temporels",
+      "short": "Marqueurs",
+      "domain": "Anglais"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une forme composée",
+      "text": "Le present perfect se forme avec l’auxiliaire have ou has et le participe passé du verbe : I have worked, she has finished. À la forme négative : have not / has not + participe passé. À la forme interrogative, l’auxiliaire passe devant le sujet : Have you finished?"
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Trois emplois principaux",
+      "items": [
+        "Une expérience de vie, sans date précise : I have visited London.",
+        "Un bilan présent dont le résultat compte maintenant : She has lost her keys (elle ne les a toujours pas).",
+        "Une action commencée dans le passé et qui continue : We have lived here for five years.",
+        "Avec une date passée précise, on emploie le past simple : I visited London in 2023."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "bullets",
+      "title": "Les marqueurs",
+      "items": [
+        "since + point de départ : since 2020, since Monday.",
+        "for + durée : for three years, for a long time.",
+        "ever et never pour l’expérience.",
+        "just pour une action très récente, already pour une action accomplie plus tôt que prévu, yet dans les négations et questions."
+      ]
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Le piège du français",
+      "text": "Le présent français « je vis ici depuis cinq ans » se traduit par I have lived here for five years, et non par I live here since five years. Le present perfect est obligatoire avec since et for lorsqu’on parle d’une situation qui dure.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Present perfect",
+      "text": "Temps composé de l’anglais formé de have/has + participe passé."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Past participle",
+      "text": "Participe passé du verbe : worked, finished, gone, seen."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Since",
+      "text": "Préposition qui introduit un point de départ dans le temps."
+    },
+    {
+      "id": "DEF-4",
+      "term": "For",
+      "text": "Préposition qui introduit une durée."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Yet",
+      "text": "Adverbe utilisé dans les questions et les négations pour signifier « pas encore » ou « déjà »."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Affirmatif",
+      "expression": "subject + have/has + past participle",
+      "latex": "I have finished."
+    },
+    {
+      "id": "FOR-2",
+      "label": "Négatif",
+      "expression": "subject + have/has + not + past participle",
+      "latex": "She has not arrived."
+    },
+    {
+      "id": "FOR-3",
+      "label": "Interrogatif",
+      "expression": "have/has + subject + past participle ?",
+      "latex": "Have you seen it?"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Since / For",
+      "expression": "since + point de départ / for + durée",
+      "latex": "since 2020 ; for two years"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Exprimer une expérience",
+      "statement": "Traduire : « Je n’ai jamais visité l’Écosse. »",
+      "steps": [
+        {
+          "text": "On utilise le present perfect pour l’expérience de vie."
+        },
+        {
+          "text": "Le sujet I prend have."
+        },
+        {
+          "text": "Never se place entre l’auxiliaire et le participe."
+        },
+        {
+          "text": "I have never visited Scotland."
+        }
+      ],
+      "answer": "I have never visited Scotland."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Choisir since ou for",
+      "statement": "Compléter : She has worked here ___ 2019. / They have known each other ___ ten years.",
+      "steps": [
+        {
+          "text": "2019 est un point de départ : since."
+        },
+        {
+          "text": "Ten years est une durée : for."
+        }
+      ],
+      "answer": "since 2019 ; for ten years.",
+      "pitfall": "Ne pas traduire « depuis » systématiquement par since : une durée appelle for."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "timeline",
+      "title": "Past simple et present perfect",
+      "caption": "Une date passée précise appelle le past simple ; un lien avec le présent appelle le present perfect.",
+      "alt": "Frise montrant une action datée en 2023 et une expérience sans date reliée au présent.",
+      "events": [
+        {
+          "id": "T-1",
+          "date": "2023",
+          "label": "I visited London",
+          "detail": "date précise → past simple"
+        },
+        {
+          "id": "T-2",
+          "date": "Depuis 2020",
+          "label": "I have lived here",
+          "detail": "situation qui continue"
+        },
+        {
+          "id": "T-3",
+          "date": "Maintenant",
+          "label": "I have just finished",
+          "detail": "résultat présent"
+        }
+      ]
+    },
+    {
+      "id": "D-2",
+      "kind": "table",
+      "title": "Marqueurs temporels",
+      "caption": "Chaque marqueur oriente vers un emploi précis.",
+      "alt": "Tableau associant since, for, ever, never, just, already et yet à leur usage.",
+      "headers": [
+        "Marker",
+        "Use",
+        "Example"
+      ],
+      "rows": [
+        [
+          "since",
+          "point de départ",
+          "since Monday"
+        ],
+        [
+          "for",
+          "durée",
+          "for two years"
+        ],
+        [
+          "ever / never",
+          "expérience",
+          "Have you ever been…?"
+        ],
+        [
+          "just",
+          "très récent",
+          "She has just left."
+        ],
+        [
+          "already / yet",
+          "accompli / pas encore",
+          "I have already eaten. / Not yet."
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Exprimer une expérience »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Traduire : « Je n’ai jamais visité l’Écosse. »"
+        },
+        {
+          "id": "MS-2",
+          "label": "On utilise le present perfect pour l’expérience de vie."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le sujet I prend have."
+        },
+        {
+          "id": "MS-4",
+          "label": "Never se place entre l’auxiliaire et le participe."
+        },
+        {
+          "id": "MS-5",
+          "label": "I have never visited Scotland."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : I have never visited Scotland."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Choisir la forme",
+      "prompt": "Choose the correct sentence: She ___ in Paris since 2020.",
+      "kind": "qcm",
+      "choices": [
+        "has lived",
+        "lived",
+        "lives",
+        "is living"
+      ],
+      "answer": "has lived",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Since + point de départ indique une situation qui continue.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Le sujet she appelle has.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "She has lived in Paris since 2020.",
+        "steps": [
+          "La situation a commencé en 2020 et continue.",
+          "On emploie has + lived.",
+          "Since introduit le point de départ."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_present_perfect",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Since ou for",
+      "prompt": "Complete: They have been friends ___ ten years.",
+      "kind": "qcm",
+      "choices": [
+        "for",
+        "since",
+        "during",
+        "ago"
+      ],
+      "answer": "for",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Ten years est une durée.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "for ten years.",
+        "steps": [
+          "For introduit une durée.",
+          "Since introduirait un point de départ, par exemple since 2015."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C3",
+      "conceptId": "c_present_perfect",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Former une question",
+      "prompt": "Which question is correct?",
+      "kind": "qcm",
+      "choices": [
+        "Have you finished your homework?",
+        "You have finished your homework?",
+        "Did you have finished your homework?",
+        "Has you finished your homework?"
+      ],
+      "answer": "Have you finished your homework?",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’auxiliaire passe devant le sujet.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Avec you, on utilise have.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Have you finished your homework?",
+        "steps": [
+          "Ordre : have + sujet + participe passé.",
+          "You prend have, non has."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_present_perfect",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Past simple ou present perfect",
+      "prompt": "Choose: I ___ this film yesterday.",
+      "kind": "qcm",
+      "choices": [
+        "saw",
+        "have seen",
+        "have saw",
+        "seen"
+      ],
+      "answer": "saw",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Yesterday est une date passée précise.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "I saw this film yesterday.",
+        "steps": [
+          "Avec yesterday, on emploie le past simple.",
+          "Le present perfect ne s’emploie pas avec une date passée précise."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_present_perfect",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-5",
+      "title": "Placer yet",
+      "prompt": "Choose the correct sentence.",
+      "kind": "qcm",
+      "choices": [
+        "I haven’t finished yet.",
+        "I haven’t yet finished it yesterday.",
+        "I didn’t finish yet.",
+        "I have finished not yet."
+      ],
+      "answer": "I haven’t finished yet.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Yet se place souvent en fin de phrase négative.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Le present perfect s’impose pour « pas encore » avec un bilan présent.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "I haven’t finished yet.",
+        "steps": [
+          "Yet se place en fin de proposition.",
+          "Le present perfect exprime le bilan présent."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_present_perfect",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-6",
+      "title": "Just, already, never",
+      "prompt": "Complete: She has ___ arrived, so she is still carrying her bags.",
+      "kind": "qcm",
+      "choices": [
+        "just",
+        "yet",
+        "since",
+        "for"
+      ],
+      "answer": "just",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’action vient de se produire.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "has just arrived.",
+        "steps": [
+          "Just marque une action très récente.",
+          "Yet ne conviendrait pas dans une phrase affirmative de ce type."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_present_perfect",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le present perfect se forme avec…",
+      "choices": [
+        "have/has + participe passé",
+        "be + verbe-ing",
+        "did + infinitif",
+        "will + infinitif"
+      ],
+      "answerIndex": 0,
+      "correction": "I have worked / she has worked.",
+      "competencyId": "C1",
+      "conceptId": "c_present_perfect"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "« Depuis 2019 » se traduit par…",
+      "choices": [
+        "since 2019",
+        "for 2019",
+        "ago 2019",
+        "during 2019"
+      ],
+      "answerIndex": 0,
+      "correction": "Since introduit un point de départ.",
+      "competencyId": "C1",
+      "conceptId": "c_present_perfect"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Avec « yesterday », on emploie…",
+      "choices": [
+        "le past simple",
+        "le present perfect",
+        "le présent simple",
+        "le futur"
+      ],
+      "answerIndex": 0,
+      "correction": "Yesterday est une date passée précise.",
+      "competencyId": "C1",
+      "conceptId": "c_present_perfect"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "« Have you ever been to London? » exprime…",
+      "choices": [
+        "une expérience de vie",
+        "une action datée",
+        "un futur",
+        "une obligation"
+      ],
+      "answerIndex": 0,
+      "correction": "Ever interroge l’expérience, sans date précise.",
+      "competencyId": "C1",
+      "conceptId": "c_present_perfect"
+    },
+    {
+      "id": "Q-5",
+      "prompt": "La négation correcte est…",
+      "choices": [
+        "She hasn’t arrived.",
+        "She haven’t arrived.",
+        "She didn’t has arrived.",
+        "She not has arrived."
+      ],
+      "answerIndex": 0,
+      "correction": "Avec she, l’auxiliaire est has.",
+      "competencyId": "C1",
+      "conceptId": "c_present_perfect"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Construire la forme",
+        "successCriteria": [
+          "Utiliser have/has + participe passé.",
+          "Former une question et une négation correctes."
+        ],
+        "ifFragile": "Révise la troisième colonne des verbes irréguliers, puis entraîne-toi à transformer une phrase affirmative en question."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Choisir le bon emploi",
+        "successCriteria": [
+          "Identifier un bilan présent.",
+          "Distinguer une expérience d’une action datée."
+        ],
+        "ifFragile": "Pose-toi la question : « quand exactement ? ». Si la date est précise et passée, utilise le past simple."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Employer les marqueurs temporels",
+        "successCriteria": [
+          "Choisir since ou for.",
+          "Placer already, just et yet correctement."
+        ],
+        "ifFragile": "Retiens : since + point de départ, for + durée. Place yet en fin de phrase négative ou interrogative."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-EN-02"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_present_perfect"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_present_perfect",
+          "label": "Present perfect",
+          "prerequisiteIds": [
+            "c_en_past_simple",
+            "c_en_auxiliaires",
+            "c_en_daily_life"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Anglais",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Present perfect",
+          "back": "have/has + past participle"
+        },
+        {
+          "id": "FC-2",
+          "front": "Since",
+          "back": "point de départ"
+        },
+        {
+          "id": "FC-3",
+          "front": "For",
+          "back": "durée"
+        },
+        {
+          "id": "FC-4",
+          "front": "Yet",
+          "back": "négation / question, en fin de phrase"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "validee",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées",
+      "relecture éditoriale des formulations et des corrigés"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé et relecture éditoriale",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance prioritaire : structure, calculs, corrigés, schémas et intégrations vérifiés. Contenu original, sans source externe non vérifiée."
+  }
+}

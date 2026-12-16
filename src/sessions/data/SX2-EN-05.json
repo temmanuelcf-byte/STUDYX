@@ -1,0 +1,711 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-EN-05",
+  "slug": "conditionals-type-1-2",
+  "title": "Conditionals type 1 and 2: real and hypothetical situations",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "en",
+    "label": "Anglais",
+    "short": "Anglais",
+    "color": "#2D6CDF"
+  },
+  "chapter": {
+    "id": "sx2-en-conditionals",
+    "title": "Conditionals",
+    "domain": "Grammar",
+    "order": 5
+  },
+  "order": 5,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Former une condition réelle.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Former une hypothèse irréelle.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Distinguer will et would.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Employer if, unless et provided that.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Present simple",
+      "conceptId": "c_en_present_simple",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Present simple » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Modal will",
+      "conceptId": "c_en_will",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Modal will » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Former le conditionnel 1",
+      "short": "Former le conditionnel 1",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C2",
+      "label": "Former le conditionnel 2",
+      "short": "Former le conditionnel 2",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C3",
+      "label": "Choisir le degré d’hypothèse",
+      "short": "Choisir le degré d’hypoth…",
+      "domain": "Anglais"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Condition réelle",
+      "text": "Type 1 : if + present simple, will + infinitif. Il exprime une condition réalisable : If it rains, we will stay home."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Hypothèse irréelle",
+      "items": [
+        "Type 2 : if + past simple, would + infinitif. Il exprime une hypothèse présente ou future peu probable, ou contraire à la réalité : If I had more time, I would travel.",
+        "Avec be, on utilise souvent were à toutes les personnes : If I were you…",
+        "Unless signifie « sauf si » : Unless you hurry, you will be late."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Will et would",
+      "text": "On ne met pas will dans la proposition introduite par if : on dit If it rains, we will stay, et non If it will rain. Would appartient au type 2.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Conditional type 1",
+      "text": "Condition réelle et conséquence future possible."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Conditional type 2",
+      "text": "Hypothèse irréelle ou peu probable dans le présent ou le futur."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Unless",
+      "text": "Conjonction signifiant « sauf si »."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Would",
+      "text": "Modal du conditionnel, suivi de l’infinitif sans to."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Type 1",
+      "expression": "If + present simple, will + infinitif",
+      "latex": "If it rains, we will stay."
+    },
+    {
+      "id": "FOR-2",
+      "label": "Type 2",
+      "expression": "If + past simple, would + infinitif",
+      "latex": "If I had time, I would travel."
+    },
+    {
+      "id": "FOR-3",
+      "label": "Unless",
+      "expression": "Unless + présent, will…",
+      "latex": "Unless you hurry, you will be late."
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Condition réelle",
+      "statement": "Compléter : If you study, you ___ pass the exam.",
+      "steps": [
+        {
+          "text": "La condition est réalisable."
+        },
+        {
+          "text": "On emploie le type 1."
+        },
+        {
+          "text": "La conséquence prend will."
+        }
+      ],
+      "answer": "will pass."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Hypothèse",
+      "statement": "Compléter : If I ___ rich, I would travel the world.",
+      "steps": [
+        {
+          "text": "L’hypothèse est irréelle."
+        },
+        {
+          "text": "On emploie le type 2."
+        },
+        {
+          "text": "La forme be au passé est were."
+        }
+      ],
+      "answer": "were."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Deux conditionnels",
+      "caption": "Le degré de réalisme détermine la forme.",
+      "alt": "Tableau comparant conditionnel type 1 et type 2.",
+      "headers": [
+        "Type",
+        "If clause",
+        "Main clause"
+      ],
+      "rows": [
+        [
+          "1",
+          "present simple",
+          "will + infinitif"
+        ],
+        [
+          "2",
+          "past simple",
+          "would + infinitif"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Condition réelle »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Compléter : If you study, you ___ pass the exam."
+        },
+        {
+          "id": "MS-2",
+          "label": "La condition est réalisable."
+        },
+        {
+          "id": "MS-3",
+          "label": "On emploie le type 1."
+        },
+        {
+          "id": "MS-4",
+          "label": "La conséquence prend will."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : will pass."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Type 1",
+      "prompt": "Complete: If it rains, we ___ at home.",
+      "kind": "qcm",
+      "choices": [
+        "will stay",
+        "would stay",
+        "stayed",
+        "stay will"
+      ],
+      "answer": "will stay",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Condition réalisable → type 1.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "will stay.",
+        "steps": [
+          "If + present simple, will + infinitif."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_conditionals",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Type 2",
+      "prompt": "Complete: If I ___ more time, I would learn Chinese.",
+      "kind": "qcm",
+      "choices": [
+        "had",
+        "have",
+        "will have",
+        "would have"
+      ],
+      "answer": "had",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Hypothèse irréelle → type 2.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La forme correcte est had.",
+        "steps": [
+          "If + past simple, would + infinitif."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_conditionals",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Unless",
+      "prompt": "Complete: ___ you hurry, you will miss the train.",
+      "kind": "qcm",
+      "choices": [
+        "Unless",
+        "If",
+        "Although",
+        "Because"
+      ],
+      "answer": "Unless",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "« Sauf si » se traduit par unless.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Unless.",
+        "steps": [
+          "Unless = if not."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_conditionals",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Will dans if",
+      "prompt": "Choose the correct sentence.",
+      "kind": "qcm",
+      "choices": [
+        "If she calls, I will answer.",
+        "If she will call, I answer.",
+        "If she called, I will answer yesterday.",
+        "If she call, I would answer."
+      ],
+      "answer": "If she calls, I will answer.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Pas de will dans la proposition en if.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "If she calls, I will answer.",
+        "steps": [
+          "La proposition if reste au présent simple."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_conditionals",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le conditionnel type 1 utilise…",
+      "choices": [
+        "if + présent, will",
+        "if + passé, would",
+        "if + will, présent",
+        "if + would, passé"
+      ],
+      "answerIndex": 0,
+      "correction": "Condition réelle.",
+      "competencyId": "C1",
+      "conceptId": "c_conditionals"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le conditionnel type 2 utilise…",
+      "choices": [
+        "if + passé, would",
+        "if + présent, will",
+        "if + futur, can",
+        "if + impératif, would"
+      ],
+      "answerIndex": 0,
+      "correction": "Hypothèse irréelle.",
+      "competencyId": "C1",
+      "conceptId": "c_conditionals"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "« Unless » signifie…",
+      "choices": [
+        "sauf si",
+        "parce que",
+        "bien que",
+        "dès que"
+      ],
+      "answerIndex": 0,
+      "correction": "Unless = if not.",
+      "competencyId": "C1",
+      "conceptId": "c_conditionals"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Avec be au type 2, on emploie souvent…",
+      "choices": [
+        "were",
+        "was toujours",
+        "will be",
+        "being"
+      ],
+      "answerIndex": 0,
+      "correction": "If I were you…",
+      "competencyId": "C1",
+      "conceptId": "c_conditionals"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Former le conditionnel 1",
+        "successCriteria": [
+          "Mobiliser « Former le conditionnel 1 » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Former le conditionnel 2",
+        "successCriteria": [
+          "Mobiliser « Former le conditionnel 2 » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Choisir le degré d’hypothèse",
+        "successCriteria": [
+          "Mobiliser « Choisir le degré d’hypothèse » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-EN-06"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_conditionals"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_conditionals",
+          "label": "Conditionnels 1 et 2",
+          "prerequisiteIds": [
+            "c_en_present_simple",
+            "c_en_will"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Anglais",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Type 1",
+          "back": "if + présent, will + infinitif"
+        },
+        {
+          "id": "FC-2",
+          "front": "Type 2",
+          "back": "if + passé, would + infinitif"
+        },
+        {
+          "id": "FC-3",
+          "front": "Unless",
+          "back": "sauf si"
+        },
+        {
+          "id": "FC-4",
+          "front": "If I were you",
+          "back": "forme idiomatique de conseil"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

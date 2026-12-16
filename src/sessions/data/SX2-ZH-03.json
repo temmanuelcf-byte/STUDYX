@@ -1,0 +1,740 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-ZH-03",
+  "slug": "nombres-dates-chinois",
+  "title": "Les nombres et les dates en chinois",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "zh",
+    "label": "Chinois LV2",
+    "short": "Chinois",
+    "color": "#B23A48"
+  },
+  "chapter": {
+    "id": "sx2-zh-nombres",
+    "title": "Nombres et dates",
+    "domain": "Communication",
+    "order": 3
+  },
+  "order": 3,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Compter de 0 à 100.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Dire une date.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Utiliser les classificateurs de date.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Comprendre l’ordre année-mois-jour.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Tons et pinyin",
+      "conceptId": "c_tons",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Tons et pinyin » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Nombres de 1 à 10",
+      "conceptId": "c_zh_nombres_base",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Nombres de 1 à 10 » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Compter en chinois",
+      "short": "Compter en chinois",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C2",
+      "label": "Dire une date",
+      "short": "Dire une date",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C3",
+      "label": "Comprendre l’ordre chinois",
+      "short": "Comprendre l’ordre chinois",
+      "domain": "Chinois LV2"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une logique régulière",
+      "text": "Les nombres de 1 à 10 sont 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ, 六 liù, 七 qī, 八 bā, 九 jiǔ, 十 shí. 11 se dit 十一 (shíyī), 20 二十 (èrshí), 21 二十一 (èrshíyī)."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Les dates",
+      "items": [
+        "L’ordre est année + mois + jour.",
+        "年 (nián) = année, 月 (yuè) = mois, 日 (rì) ou 号 (hào) = jour.",
+        "Le 3 mai 2026 se dit 2026年5月3日.",
+        "Les mois se forment avec le numéro + 月 : 五月 = mai."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "L’ordre est essentiel",
+      "text": "On ne dit pas « 3 mai » dans l’ordre français. En chinois, on commence par l’année, puis le mois, puis le jour : 2026年5月3日.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "十",
+      "text": "Dix, base du système de numération."
+    },
+    {
+      "id": "DEF-2",
+      "term": "月",
+      "text": "Mois : unité du calendrier, utilisée après un nombre."
+    },
+    {
+      "id": "DEF-3",
+      "term": "年",
+      "text": "Année : unité du calendrier, utilisée avant le mois."
+    },
+    {
+      "id": "DEF-4",
+      "term": "日 / 号",
+      "text": "Jour du mois, noté 日 ou 号 dans une date."
+    },
+    {
+      "id": "DEF-5",
+      "term": "二",
+      "text": "Deux, forme utilisée pour compter et dans les nombres."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "11 à 19",
+      "expression": "十 + chiffre",
+      "latex": "十一 = 11"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Vingtaine",
+      "expression": "二 + 十 + chiffre",
+      "latex": "二十一 = 21"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Date",
+      "expression": "année 年 + mois 月 + jour 日",
+      "latex": "2026年5月3日"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Dire un nombre",
+      "statement": "Comment dit-on 21 ?",
+      "steps": [
+        {
+          "text": "20 = 二十."
+        },
+        {
+          "text": "On ajoute 1 : 一."
+        },
+        {
+          "text": "21 = 二十一 (èrshíyī)."
+        }
+      ],
+      "answer": "二十一 (èrshíyī)."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Dire une date",
+      "statement": "Comment dit-on le 3 mai 2026 ?",
+      "steps": [
+        {
+          "text": "Année : 2026年."
+        },
+        {
+          "text": "Mois : 5月."
+        },
+        {
+          "text": "Jour : 3日."
+        },
+        {
+          "text": "2026年5月3日."
+        }
+      ],
+      "answer": "2026年5月3日."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Nombres de base",
+      "caption": "Les dizaines se construisent avec 十.",
+      "alt": "Tableau des nombres 1 à 10 et exemples 11, 20, 21.",
+      "headers": [
+        "Nombre",
+        "Chinois",
+        "Pinyin"
+      ],
+      "rows": [
+        [
+          "1",
+          "一",
+          "yī"
+        ],
+        [
+          "5",
+          "五",
+          "wǔ"
+        ],
+        [
+          "10",
+          "十",
+          "shí"
+        ],
+        [
+          "11",
+          "十一",
+          "shíyī"
+        ],
+        [
+          "20",
+          "二十",
+          "èrshí"
+        ],
+        [
+          "21",
+          "二十一",
+          "èrshíyī"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Dire un nombre »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Comment dit-on 21 ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "20 = 二十."
+        },
+        {
+          "id": "MS-3",
+          "label": "On ajoute 1 : 一."
+        },
+        {
+          "id": "MS-4",
+          "label": "21 = 二十一 (èrshíyī)."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 二十一 (èrshíyī)."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Compter",
+      "prompt": "Comment dit-on 11 ?",
+      "kind": "qcm",
+      "choices": [
+        "十一",
+        "一十",
+        "十二",
+        "二十"
+      ],
+      "answer": "十一",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "On combine 十 (10) et 一 (1).",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "十一 (shíyī).",
+        "steps": [
+          "On combine 十 et 一."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_nombres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Dizaine",
+      "prompt": "Comment dit-on 20 ?",
+      "kind": "qcm",
+      "choices": [
+        "二十",
+        "十二",
+        "二百",
+        "十十"
+      ],
+      "answer": "二十",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Deux dizaines.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "二十 (èrshí).",
+        "steps": [
+          "二 = 2, 十 = 10."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_nombres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Ordre de la date",
+      "prompt": "Quel est l’ordre correct pour une date ?",
+      "kind": "qcm",
+      "choices": [
+        "année, mois, jour",
+        "jour, mois, année",
+        "mois, jour, année",
+        "jour, année, mois"
+      ],
+      "answer": "année, mois, jour",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "On commence par le plus grand.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Année 年, mois 月, jour 日.",
+        "steps": [
+          "C’est l’ordre du plus général au plus précis."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_nombres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Mois du calendrier",
+      "prompt": "Comment dit-on « mai » ?",
+      "kind": "qcm",
+      "choices": [
+        "五月",
+        "五号",
+        "五年",
+        "五个"
+      ],
+      "answer": "五月",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Mois = numéro + 月.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "五月 (wǔyuè).",
+        "steps": [
+          "五 = 5 ; 月 = mois."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_nombres",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le nombre 10 se dit…",
+      "choices": [
+        "十",
+        "一",
+        "百",
+        "零"
+      ],
+      "answerIndex": 0,
+      "correction": "Le nombre 10 se dit 十 (shí).",
+      "competencyId": "C1",
+      "conceptId": "c_nombres"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "20 se dit…",
+      "choices": [
+        "二十",
+        "十二",
+        "二",
+        "十"
+      ],
+      "answerIndex": 0,
+      "correction": "20 se dit 二十 (èrshí).",
+      "competencyId": "C1",
+      "conceptId": "c_nombres"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "L’ordre d’une date est…",
+      "choices": [
+        "année-mois-jour",
+        "jour-mois-année",
+        "mois-année-jour",
+        "jour-année-mois"
+      ],
+      "answerIndex": 0,
+      "correction": "年 avant 月 avant 日.",
+      "competencyId": "C1",
+      "conceptId": "c_nombres"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "月 signifie…",
+      "choices": [
+        "mois",
+        "année",
+        "jour",
+        "semaine"
+      ],
+      "answerIndex": 0,
+      "correction": "yuè = mois.",
+      "competencyId": "C1",
+      "conceptId": "c_nombres"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Compter en chinois",
+        "successCriteria": [
+          "Mobiliser « Compter en chinois » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Dire une date",
+        "successCriteria": [
+          "Mobiliser « Dire une date » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Comprendre l’ordre chinois",
+        "successCriteria": [
+          "Mobiliser « Comprendre l’ordre chinois » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-ZH-04"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_nombres"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_nombres",
+          "label": "Nombres et dates",
+          "prerequisiteIds": [
+            "c_tons",
+            "c_zh_nombres_base"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Chinois",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "一 à 十",
+          "back": "yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí"
+        },
+        {
+          "id": "FC-2",
+          "front": "11",
+          "back": "十一 shíyī"
+        },
+        {
+          "id": "FC-3",
+          "front": "20",
+          "back": "二十 èrshí"
+        },
+        {
+          "id": "FC-4",
+          "front": "Date",
+          "back": "année 年 + mois 月 + jour 日"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

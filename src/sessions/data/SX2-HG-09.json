@@ -1,0 +1,756 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-HG-09",
+  "slug": "mondialisation-flux-acteurs-territoires",
+  "title": "Mondialisation : flux, acteurs et territoires inégalement intégrés",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "hg",
+    "label": "Histoire-Géographie",
+    "short": "H.-Géo",
+    "color": "#B07A32"
+  },
+  "chapter": {
+    "id": "sx2-hg-mondialisation",
+    "title": "Mondialisation",
+    "domain": "Géographie",
+    "order": 9
+  },
+  "order": 9,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Définir la mondialisation.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Identifier les types de flux.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Repérer les principaux acteurs.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Analyser des territoires inégalement intégrés.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Échanges et transports",
+      "conceptId": "c_echanges_transports",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Échanges et transports » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Acteurs économiques",
+      "conceptId": "c_acteurs_economiques",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Acteurs économiques » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Définir un processus",
+      "short": "Définir un processus",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C2",
+      "label": "Classer des flux",
+      "short": "Classer des flux",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser une inégalité",
+      "short": "Analyser une inégalité",
+      "domain": "Histoire-Géographie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Des interdépendances à l’échelle mondiale",
+      "text": "La mondialisation est le processus d’intensification des échanges de biens, de services, de capitaux, d’informations et de personnes à l’échelle mondiale. Elle s’appuie sur des réseaux de transport et de communication."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Acteurs et territoires",
+      "items": [
+        "Les firmes transnationales organisent des chaînes de valeur mondiales.",
+        "Les États fixent des règles, des frontières et des politiques.",
+        "Les organisations internationales et les ONG jouent un rôle.",
+        "Les métropoles et les littoraux sont souvent les mieux connectés.",
+        "Certains territoires restent marginalisés ou dépendants ; la mondialisation produit aussi des inégalités."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Mondialisation n’est pas uniformisation totale",
+      "text": "La mondialisation met en relation des territoires, mais elle ne les rend pas identiques. Les cultures, les régulations politiques et les inégalités locales persistent et se recomposent.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Mondialisation",
+      "text": "Intensification des échanges et des interdépendances à l’échelle mondiale."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Flux",
+      "text": "Circulation de biens, personnes, capitaux, informations ou énergie."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Firme transnationale",
+      "text": "Entreprise implantée dans plusieurs pays et organisant sa production à l’échelle mondiale."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Littoralisation",
+      "text": "Concentration des populations et des activités sur les littoraux."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Chaîne de valeur",
+      "text": "Ensemble des étapes de production et de distribution d’un bien ou d’un service."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Flux",
+      "expression": "biens + personnes + capitaux + informations",
+      "latex": "échanges"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Acteurs",
+      "expression": "firmes + États + organisations + individus",
+      "latex": "échelles multiples"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Intégration",
+      "expression": "connexion + accessibilité + richesse",
+      "latex": "territoires inégaux"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Classer un flux",
+      "statement": "Un navire transporte des conteneurs entre deux ports. Quel type de flux ?",
+      "steps": [
+        {
+          "text": "Il s’agit de marchandises."
+        },
+        {
+          "text": "Le transport est maritime."
+        },
+        {
+          "text": "C’est un flux de biens."
+        }
+      ],
+      "answer": "Un flux de biens, matériel et maritime."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Analyser une inégalité",
+      "statement": "Deux villes ont la même population mais l’une est reliée à un grand port et l’autre est enclavée. Comment expliquer leurs intégrations différentes ?",
+      "steps": [
+        {
+          "text": "La connexion aux réseaux mondiaux facilite les échanges."
+        },
+        {
+          "text": "L’enclavement augmente les coûts de transport."
+        },
+        {
+          "text": "L’intégration dépend aussi des institutions et des capitaux."
+        }
+      ],
+      "answer": "Leur accessibilité et leurs réseaux les intègrent différemment à la mondialisation."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "Acteurs et flux de la mondialisation",
+      "caption": "Des acteurs multiples organisent des flux qui connectent inégalement les territoires.",
+      "alt": "Carte reliant firmes, États, organisations, flux et territoires.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Firmes transnationales"
+        },
+        {
+          "id": "N-2",
+          "label": "États"
+        },
+        {
+          "id": "N-3",
+          "label": "Organisations internationales"
+        },
+        {
+          "id": "N-4",
+          "label": "Flux"
+        },
+        {
+          "id": "N-5",
+          "label": "Territoires connectés"
+        },
+        {
+          "id": "N-6",
+          "label": "Territoires marginalisés"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-4",
+          "label": "production et échanges",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-4",
+          "label": "régulation",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-4",
+          "label": "règles",
+          "id": "E-3"
+        },
+        {
+          "from": "N-4",
+          "to": "N-5",
+          "label": "intégration",
+          "id": "E-4"
+        },
+        {
+          "from": "N-4",
+          "to": "N-6",
+          "label": "exclusion relative",
+          "id": "E-5"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Classer un flux »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Un navire transporte des conteneurs entre deux ports. Quel type de flux ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Il s’agit de marchandises."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le transport est maritime."
+        },
+        {
+          "id": "MS-4",
+          "label": "C’est un flux de biens."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Un flux de biens, matériel et maritime."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir la mondialisation",
+      "prompt": "La mondialisation est…",
+      "kind": "qcm",
+      "choices": [
+        "l’intensification des échanges à l’échelle mondiale",
+        "la disparition des frontières",
+        "la fin des villes",
+        "un traité militaire"
+      ],
+      "answer": "l’intensification des échanges à l’échelle mondiale",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle concerne biens, capitaux, informations et personnes.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "C’est un processus d’interdépendance mondiale.",
+        "steps": [
+          "Il s’appuie sur des réseaux et des acteurs multiples."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_mondialisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Type de flux",
+      "prompt": "Un transfert d’argent entre deux pays est un flux…",
+      "kind": "qcm",
+      "choices": [
+        "de capitaux",
+        "de marchandises",
+        "d’informations",
+        "d’énergie"
+      ],
+      "answer": "de capitaux",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il s’agit de monnaie et d’investissements.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "C’est un flux financier.",
+        "steps": [
+          "Les capitaux circulent via les banques et les marchés."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_mondialisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Acteur transnational",
+      "prompt": "Quel acteur organise souvent une chaîne de valeur mondiale ?",
+      "kind": "qcm",
+      "choices": [
+        "Une firme transnationale",
+        "Une commune rurale",
+        "Un lycée",
+        "Un club sportif"
+      ],
+      "answer": "Une firme transnationale",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle implante différentes étapes dans plusieurs pays.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Les firmes transnationales organisent la production mondiale.",
+        "steps": [
+          "Elles recherchent coûts, marchés et compétences."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_mondialisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Territoires inégaux",
+      "prompt": "La mondialisation intègre-t-elle tous les territoires de façon identique ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "non",
+      "alternatives": [
+        "Non"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Certains territoires sont mieux connectés que d’autres.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Non : l’intégration est très inégale.",
+        "steps": [
+          "Les métropoles et les littoraux sont souvent favorisés.",
+          "Des territoires restent marginalisés ou dépendants."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_mondialisation",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Un flux de capitaux concerne…",
+      "choices": [
+        "l’argent et les investissements",
+        "les conteneurs",
+        "les touristes",
+        "les câbles électriques uniquement"
+      ],
+      "answerIndex": 0,
+      "correction": "Les capitaux circulent via les marchés et les banques.",
+      "competencyId": "C1",
+      "conceptId": "c_mondialisation"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Une firme transnationale…",
+      "choices": [
+        "est implantée dans plusieurs pays",
+        "n’a qu’un seul site",
+        "ne commerce pas",
+        "est une ONG"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle organise ses activités à l’échelle mondiale.",
+      "competencyId": "C1",
+      "conceptId": "c_mondialisation"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La littoralisation est…",
+      "choices": [
+        "la concentration sur les littoraux",
+        "la désertification",
+        "la fin des ports",
+        "une politique agricole"
+      ],
+      "answerIndex": 0,
+      "correction": "Les littoraux concentrent populations et activités.",
+      "competencyId": "C1",
+      "conceptId": "c_mondialisation"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La mondialisation produit…",
+      "choices": [
+        "des intégrations inégales",
+        "une égalité parfaite",
+        "la fin des États",
+        "une uniformisation totale"
+      ],
+      "answerIndex": 0,
+      "correction": "Les territoires sont connectés de façon inégale.",
+      "competencyId": "C1",
+      "conceptId": "c_mondialisation"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Définir un processus",
+        "successCriteria": [
+          "Mobiliser « Définir un processus » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Classer des flux",
+        "successCriteria": [
+          "Mobiliser « Classer des flux » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser une inégalité",
+        "successCriteria": [
+          "Mobiliser « Analyser une inégalité » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-HG-10"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_mondialisation"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_mondialisation",
+          "label": "Mondialisation et territoires",
+          "prerequisiteIds": [
+            "c_echanges_transports",
+            "c_acteurs_economiques"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · H.-Géo",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Mondialisation",
+          "back": "interdépendances à l’échelle mondiale"
+        },
+        {
+          "id": "FC-2",
+          "front": "Flux",
+          "back": "biens, capitaux, informations, personnes"
+        },
+        {
+          "id": "FC-3",
+          "front": "Firme transnationale",
+          "back": "production multi-site"
+        },
+        {
+          "id": "FC-4",
+          "front": "Littoralisation",
+          "back": "concentration sur les côtes"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}
