@@ -75,7 +75,7 @@ export function CardRenderer({ card, side, hideCloze, className }: Props) {
   return (
     <span className={`srs-card-face ${className ?? ''}`}>
       {showSvg && side === 'front' ? (
-        <span className="srs-card-visual" dangerouslySetInnerHTML={{ __html: card.svg as string }} />
+        <span className="srs-card-visual"><img src={'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(card.svg)} alt="" /></span>
       ) : null}
       {isHanzi ? (
         <span className="srs-card-hanzi" lang="zh">

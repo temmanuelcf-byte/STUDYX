@@ -34,6 +34,13 @@ export function initializeArena():Promise<void>{
    workspace.studentOS={...previous,version:2,installedAt:previous?.installedAt||Date.now(),tables};
    if(await store.flush()===false){if(previous)workspace.studentOS=previous;else delete workspace.studentOS;throw new Error('Installation impossible : stockage local indisponible.');}
   }
+  if (!Array.isArray(workspace.studentOS.tables.cardReviews)) {
+   workspace.studentOS.tables.cardReviews=[];
+   if(await store.flush()===false) {
+    delete workspace.studentOS.tables.cardReviews;
+    throw new Error('Impossible de préparer l’historique de révision.');
+   }
+  }
   await reconcileLearning();
   await usePrefs.getState().load();
   if(!listeners){installDemoEventListeners();listeners=true;}

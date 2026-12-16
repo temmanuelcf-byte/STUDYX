@@ -26,6 +26,8 @@ export const navigationGroups: NavigationGroup[] = [
   ] },
   { id: 'learning', label: 'Apprentissage', links: [
     ['/cours', 'Cours', BookOpen],
+    ['/sessions', 'Séances de révision', BookOpen],
+    ['/memoire', 'Mémoire · Répétition espacée', Layers],
     ['/qcm', 'Révisions', Layers],
     ['/parcours', 'Mon parcours', Target],
     ['/flashcards', 'Flashcards', Layers],
@@ -42,6 +44,7 @@ export const navigationGroups: NavigationGroup[] = [
     ['/math', 'Math · laboratoire', Wrench],
     ['/scanner', 'Scanner', ScanLine],
     ['/cahiers', 'Cahiers', NotebookPen],
+    ['/studio-visuel', 'Studio visuel', PenTool],
     ['/studio', 'Studio', PenTool],
     ['/canvas', 'Canvas', PenTool],
     ['/arcade', 'Arcade', Gamepad2],
