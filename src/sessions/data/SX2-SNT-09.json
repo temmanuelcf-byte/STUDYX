@@ -1,0 +1,718 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SNT-09",
+  "slug": "intelligence-artificielle-donnees-biais",
+  "title": "Intelligence artificielle : données, apprentissage et biais",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "snt",
+    "label": "Sciences numériques et technologie",
+    "short": "SNT",
+    "color": "#126B7A"
+  },
+  "chapter": {
+    "id": "sx2-snt-ia",
+    "title": "Intelligence artificielle",
+    "domain": "Algorithmes et société",
+    "order": 9
+  },
+  "order": 9,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer programme classique et apprentissage.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Comprendre le rôle des données d’entraînement.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Identifier un biais.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Évaluer les limites d’un système d’IA.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Algorithmes",
+      "conceptId": "c_snt_instruction",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Algorithmes » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Données structurées",
+      "conceptId": "c_snt_donnees",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Données structurées » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Comprendre l’apprentissage",
+      "short": "Comprendre l’apprentissage",
+      "domain": "Sciences numériques et technologie"
+    },
+    {
+      "id": "C2",
+      "label": "Analyser les données",
+      "short": "Analyser les données",
+      "domain": "Sciences numériques et technologie"
+    },
+    {
+      "id": "C3",
+      "label": "Identifier les limites",
+      "short": "Identifier les limites",
+      "domain": "Sciences numériques et technologie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Apprendre à partir d’exemples",
+      "text": "Un système d’apprentissage automatique est entraîné sur des exemples. Il ajuste des paramètres pour produire une réponse, puis est évalué sur de nouveaux cas. Il ne comprend pas le sens comme un humain : il calcule des régularités."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Qualité et limites",
+      "items": [
+        "La qualité des données d’entraînement conditionne les résultats.",
+        "Un biais peut venir de données déséquilibrées ou de choix de conception.",
+        "Un système peut être performant sur les cas proches de son entraînement et se tromper sur des cas nouveaux.",
+        "La transparence et la vérification humaine sont nécessaires dans les usages sensibles."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Une prédiction n’est pas une vérité",
+      "text": "Un modèle produit une probabilité ou une estimation, pas une certitude. Il faut connaître ses données, son domaine de validité et ses taux d’erreur avant de l’utiliser.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Apprentissage automatique",
+      "text": "Méthode où un programme ajuste ses paramètres à partir d’exemples."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Donnée d’entraînement",
+      "text": "Exemple utilisé pour ajuster un modèle."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Biais",
+      "text": "Distorsion systématique des résultats ou des données."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Modèle",
+      "text": "Programme entraîné qui produit des prédictions."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Jeu de test",
+      "text": "Données nouvelles utilisées pour évaluer un modèle."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Entraînement",
+      "expression": "données → modèle → prédiction",
+      "latex": "ajustement"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Évaluation",
+      "expression": "modèle + données de test",
+      "latex": "mesure d’erreur"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Biais",
+      "expression": "données déséquilibrées → résultats orientés",
+      "latex": "risque"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Reconnaître un apprentissage",
+      "statement": "Un programme reconnaît des chats sur des photos après avoir vu des milliers d’exemples étiquetés. S’agit-il d’un programme classique ou d’un apprentissage ?",
+      "steps": [
+        {
+          "text": "Le programme ajuste ses paramètres à partir d’exemples."
+        },
+        {
+          "text": "Il ne suit pas seulement des règles écrites à la main."
+        },
+        {
+          "text": "Il s’agit d’un apprentissage automatique."
+        }
+      ],
+      "answer": "Un apprentissage automatique supervisé."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Identifier un biais",
+      "statement": "Un modèle entraîné surtout sur des visages d’un seul groupe réussit moins bien sur d’autres groupes. Pourquoi ?",
+      "steps": [
+        {
+          "text": "Les données d’entraînement ne représentent pas la diversité des cas."
+        },
+        {
+          "text": "Le modèle apprend des régularités propres à ce groupe."
+        },
+        {
+          "text": "Ses performances se dégradent hors de ce groupe."
+        }
+      ],
+      "answer": "Un biais lié à un jeu de données non représentatif."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "Le cycle d’un modèle",
+      "caption": "Les données, l’entraînement, l’évaluation et l’usage forment une boucle.",
+      "alt": "Cycle : collecter, entraîner, évaluer, utiliser.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Collecter des données"
+        },
+        {
+          "id": "S-2",
+          "label": "Entraîner le modèle"
+        },
+        {
+          "id": "S-3",
+          "label": "Évaluer sur des cas nouveaux"
+        },
+        {
+          "id": "S-4",
+          "label": "Utiliser et surveiller"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Reconnaître un apprentissage »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Un programme reconnaît des chats sur des photos après avoir vu des milliers d’exemples étiquetés. S’agit-il d’un programme classique ou d’un apprentissage ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Le programme ajuste ses paramètres à partir d’exemples."
+        },
+        {
+          "id": "MS-3",
+          "label": "Il ne suit pas seulement des règles écrites à la main."
+        },
+        {
+          "id": "MS-4",
+          "label": "Il s’agit d’un apprentissage automatique."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Un apprentissage automatique supervisé."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Rôle des données",
+      "prompt": "Les données d’entraînement servent à…",
+      "kind": "qcm",
+      "choices": [
+        "ajuster le modèle",
+        "chiffrer le modèle",
+        "afficher le modèle",
+        "supprimer le modèle"
+      ],
+      "answer": "ajuster le modèle",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le modèle apprend à partir d’exemples.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Elles servent à l’entraînement.",
+        "steps": [
+          "Leur qualité influence les résultats."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_snt_ia",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Biais",
+      "prompt": "Un biais peut venir…",
+      "kind": "qcm",
+      "choices": [
+        "de données non représentatives",
+        "d’un écran trop grand",
+        "d’un câble trop court",
+        "d’un mot de passe fort"
+      ],
+      "answer": "de données non représentatives",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le modèle reproduit les régularités de ses données.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "De données déséquilibrées.",
+        "steps": [
+          "Cela peut produire des résultats injustes."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C3",
+      "conceptId": "c_snt_ia",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Prédiction",
+      "prompt": "Une prédiction d’IA est…",
+      "kind": "qcm",
+      "choices": [
+        "une estimation, pas une certitude",
+        "toujours vraie",
+        "une preuve scientifique",
+        "un protocole réseau"
+      ],
+      "answer": "une estimation, pas une certitude",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle dépend du modèle et des données.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Une estimation.",
+        "steps": [
+          "Il faut connaître le taux d’erreur et le domaine de validité."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_snt_ia",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Évaluation",
+      "prompt": "À quoi sert un jeu de test ?",
+      "kind": "qcm",
+      "choices": [
+        "évaluer le modèle sur des cas nouveaux",
+        "entraîner le modèle",
+        "chiffrer les données",
+        "créer des capteurs"
+      ],
+      "answer": "évaluer le modèle sur des cas nouveaux",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il ne doit pas servir à l’entraînement.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "À mesurer la performance sur des cas non vus.",
+        "steps": [
+          "Cela permet de détecter le sur-apprentissage."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_snt_ia",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Un modèle d’IA apprend à partir…",
+      "choices": [
+        "d’exemples",
+        "d’une seule règle",
+        "d’un mot de passe",
+        "d’un câble"
+      ],
+      "answerIndex": 0,
+      "correction": "Les données d’entraînement ajustent les paramètres.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_ia"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Un biais est…",
+      "choices": [
+        "une distorsion systématique",
+        "une qualité garantie",
+        "un type de capteur",
+        "un protocole"
+      ],
+      "answerIndex": 0,
+      "correction": "Il peut venir des données ou de la conception.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_ia"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Une prédiction est…",
+      "choices": [
+        "une estimation",
+        "une certitude",
+        "une preuve",
+        "une loi"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle dépend du modèle et des données.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_ia"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Le jeu de test sert à…",
+      "choices": [
+        "évaluer sur des cas nouveaux",
+        "entraîner",
+        "collecter",
+        "chiffrer"
+      ],
+      "answerIndex": 0,
+      "correction": "Il mesure la généralisation.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_ia"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Comprendre l’apprentissage",
+        "successCriteria": [
+          "Mobiliser « Comprendre l’apprentissage » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Analyser les données",
+        "successCriteria": [
+          "Mobiliser « Analyser les données » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Identifier les limites",
+        "successCriteria": [
+          "Mobiliser « Identifier les limites » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SNT-10"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_snt_ia"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_snt_ia",
+          "label": "Intelligence artificielle",
+          "prerequisiteIds": [
+            "c_snt_instruction",
+            "c_snt_donnees"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SNT",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Entraînement",
+          "back": "données → modèle"
+        },
+        {
+          "id": "FC-2",
+          "front": "Biais",
+          "back": "distorsion systématique"
+        },
+        {
+          "id": "FC-3",
+          "front": "Prédiction",
+          "back": "estimation"
+        },
+        {
+          "id": "FC-4",
+          "front": "Jeu de test",
+          "back": "cas nouveaux"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

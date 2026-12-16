@@ -22,6 +22,8 @@ export interface RecordAttemptInput {
   hintsUsed?: number;
   durationMs: number;
   sessionId?: string;
+  /** Vérité déjà évaluée par un moteur spécialisé (STUDYX Sessions). */
+  correctOverride?: boolean;
   /** Désactive la création automatique d'une erreur (contrôle noté rapide…). */
   skipMistake?: boolean;
 }
@@ -35,7 +37,7 @@ export interface RecordAttemptResult {
 
 export async function recordAttempt(input: RecordAttemptInput): Promise<RecordAttemptResult> {
   const db = getDB();
-  const correct = answersMatch(input.given, input.exercise.answer, input.exercise.alternatives ?? []);
+  const correct = input.correctOverride ?? answersMatch(input.given, input.exercise.answer, input.exercise.alternatives ?? []);
   const attempt: Attempt = {
     id: uid('att'),
     exerciseId: input.exercise.id,
@@ -95,7 +97,9 @@ export async function recordAttempt(input: RecordAttemptInput): Promise<RecordAt
             ? 'languages'
             : input.source === 'atlas'
               ? 'atlas'
-              : 'brain',
+              : input.source === 'sessions'
+                ? 'sessions'
+                : 'brain',
     kind: 'exercice',
     title: input.exercise.title,
     detail: correct ? 'Réussi' : 'Échec — erreur enregistrée dans Mistakes',

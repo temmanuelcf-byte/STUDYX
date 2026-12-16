@@ -1,0 +1,738 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-HG-06",
+  "slug": "entre-deux-guerres-totalitarismes",
+  "title": "L’entre-deux-guerres : crises et régimes totalitaires",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "hg",
+    "label": "Histoire-Géographie",
+    "short": "H.-Géo",
+    "color": "#B07A32"
+  },
+  "chapter": {
+    "id": "sx2-hg-entre-deux-guerres",
+    "title": "L’entre-deux-guerres",
+    "domain": "Histoire",
+    "order": 6
+  },
+  "order": 6,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Situer la crise de 1929 et ses effets.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Identifier les caractéristiques d’un régime totalitaire.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Comparer plusieurs régimes sans les confondre.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Analyser les fragilités démocratiques.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Première Guerre mondiale et traités",
+      "conceptId": "c_premiere_guerre",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Première Guerre mondiale et traités » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Régimes politiques",
+      "conceptId": "c_regimes_politiques",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Régimes politiques » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Situer une crise",
+      "short": "Situer une crise",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C2",
+      "label": "Caractériser un totalitarisme",
+      "short": "Caractériser un totalitar…",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C3",
+      "label": "Comparer des régimes",
+      "short": "Comparer des régimes",
+      "domain": "Histoire-Géographie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une Europe fragilisée",
+      "text": "Après 1918, les démocraties doivent gérer les conséquences de la guerre, les dettes et les tensions sociales. La crise économique mondiale de 1929 aggrave le chômage et fragilise les gouvernements."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Des régimes totalitaires",
+      "items": [
+        "Un régime totalitaire cherche à contrôler la société, l’économie, la culture et les individus.",
+        "Le parti unique, la propagande, la police politique et la terreur en sont des traits fréquents.",
+        "L’URSS de Staline, l’Italie fasciste de Mussolini et l’Allemagne nazie d’Hitler présentent des traits communs mais aussi des différences.",
+        "Tous ne sont pas identiques : l’idéologie, le racisme et les modalités de violence varient."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Comparer sans confondre",
+      "text": "Les régimes totalitaires partagent des techniques de contrôle, mais leurs idéologies divergent. Le nazisme est structuré par un racisme biologique et un projet d’expansion ; le stalinisme repose sur un projet économique et politique spécifique. Comparer suppose de nommer les différences.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Totalitarisme",
+      "text": "Régime qui prétend encadrer toute la vie sociale et politique par un parti unique et une idéologie."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Propagande",
+      "text": "Ensemble des moyens de communication visant à orienter les opinions et les émotions."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Politique de la terreur",
+      "text": "Usage de la violence et de la peur pour contrôler la population."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Crise de 1929",
+      "text": "Crise économique mondiale déclenchée par le krach boursier de Wall Street."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Démocratie libérale",
+      "text": "Régime reposant sur des élections, des droits et des contre-pouvoirs."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Traits totalitaires",
+      "expression": "parti unique + propagande + police + terreur",
+      "latex": "contrôle de la société"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Crise de 1929",
+      "expression": "krach → faillites → chômage",
+      "latex": "effets mondiaux"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Comparaison",
+      "expression": "points communs / différences",
+      "latex": "ne pas amalgamer"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Identifier un trait totalitaire",
+      "statement": "Un régime interdit les partis d’opposition et contrôle la presse. Quels traits reconnaît-on ?",
+      "steps": [
+        {
+          "text": "Le parti unique supprime le pluralisme."
+        },
+        {
+          "text": "Le contrôle de la presse relève de la propagande et de la censure."
+        },
+        {
+          "text": "Ces traits sont caractéristiques d’un régime autoritaire ou totalitaire."
+        }
+      ],
+      "answer": "Parti unique et contrôle de l’information."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Analyser la crise de 1929",
+      "statement": "Le krach boursier de 1929 provoque des faillites et du chômage. Pourquoi cela fragilise-t-il les démocraties ?",
+      "steps": [
+        {
+          "text": "Le chômage et la misère augmentent."
+        },
+        {
+          "text": "Les gouvernements sont jugés incapables."
+        },
+        {
+          "text": "Les mouvements autoritaires gagnent des soutiens."
+        }
+      ],
+      "answer": "La crise économique nourrit la défiance envers les institutions démocratiques."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "Les leviers du totalitarisme",
+      "caption": "Plusieurs instruments se renforcent pour encadrer la société.",
+      "alt": "Carte reliant parti unique, propagande, police politique, terreur et contrôle de la société.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Parti unique"
+        },
+        {
+          "id": "N-2",
+          "label": "Propagande"
+        },
+        {
+          "id": "N-3",
+          "label": "Police politique"
+        },
+        {
+          "id": "N-4",
+          "label": "Terreur"
+        },
+        {
+          "id": "N-5",
+          "label": "Contrôle de la société"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-5",
+          "label": "monopole politique",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-5",
+          "label": "opinions",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-4",
+          "label": "surveillance",
+          "id": "E-3"
+        },
+        {
+          "from": "N-4",
+          "to": "N-5",
+          "label": "peur",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Identifier un trait totalitaire »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Un régime interdit les partis d’opposition et contrôle la presse. Quels traits reconnaît-on ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Le parti unique supprime le pluralisme."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le contrôle de la presse relève de la propagande et de la censure."
+        },
+        {
+          "id": "MS-4",
+          "label": "Ces traits sont caractéristiques d’un régime autoritaire ou totalitaire."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Parti unique et contrôle de l’information."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Crise de 1929",
+      "prompt": "En quelle année commence la grande crise économique mondiale ?",
+      "kind": "calcul",
+      "answer": "1929",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le krach boursier de Wall Street a lieu en octobre.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "1929.",
+        "steps": [
+          "Le krach de Wall Street déclenche une crise mondiale."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_entre_deux_guerres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Trait totalitaire",
+      "prompt": "Quel trait est caractéristique d’un régime totalitaire ?",
+      "kind": "qcm",
+      "choices": [
+        "Le parti unique",
+        "La pluralité des partis",
+        "L’indépendance de la presse",
+        "L’élection libre"
+      ],
+      "answer": "Le parti unique",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le pluralisme politique est supprimé.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le parti unique est un trait totalitaire.",
+        "steps": [
+          "Il s’accompagne de propagande et de répression."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_entre_deux_guerres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Comparer",
+      "prompt": "Les régimes totalitaires sont-ils tous identiques ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "non",
+      "alternatives": [
+        "Non"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Compare les idéologies et les projets.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Non : des traits communs coexistent avec des différences idéologiques.",
+        "steps": [
+          "Le nazisme, le stalinisme et le fascisme italien ne se confondent pas."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_entre_deux_guerres",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Démocratie fragile",
+      "prompt": "La crise de 1929 fragilise les démocraties parce qu’elle…",
+      "kind": "qcm",
+      "choices": [
+        "aggrave le chômage et la défiance politique",
+        "supprime les élections",
+        "crée l’ONU",
+        "met fin aux idéologies"
+      ],
+      "answer": "aggrave le chômage et la défiance politique",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les gouvernements sont rendus responsables de la crise.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La crise nourrit le chômage et la défiance.",
+        "steps": [
+          "Les mouvements autoritaires profitent du mécontentement."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_entre_deux_guerres",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La crise de 1929 commence par…",
+      "choices": [
+        "un krach boursier",
+        "une guerre mondiale",
+        "une élection",
+        "un traité"
+      ],
+      "answerIndex": 0,
+      "correction": "Le krach de Wall Street se propage à l’économie mondiale.",
+      "competencyId": "C1",
+      "conceptId": "c_entre_deux_guerres"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Un régime totalitaire repose sur…",
+      "choices": [
+        "le parti unique et la propagande",
+        "le pluralisme",
+        "la liberté de la presse",
+        "l’indépendance des juges"
+      ],
+      "answerIndex": 0,
+      "correction": "Il cherche à contrôler toute la société.",
+      "competencyId": "C1",
+      "conceptId": "c_entre_deux_guerres"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le nazisme se distingue notamment par…",
+      "choices": [
+        "un racisme biologique et un projet d’expansion",
+        "l’absence de propagande",
+        "le pluralisme politique",
+        "une idéologie égalitaire"
+      ],
+      "answerIndex": 0,
+      "correction": "Cette idéologie raciste conduit à des politiques d’exclusion et de génocide.",
+      "competencyId": "C1",
+      "conceptId": "c_entre_deux_guerres"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Comparer des régimes totalitaires consiste à…",
+      "choices": [
+        "repérer points communs et différences",
+        "les considérer comme identiques",
+        "ignorer les idéologies",
+        "étudier seulement les dates"
+      ],
+      "answerIndex": 0,
+      "correction": "La comparaison exige de nommer les différences.",
+      "competencyId": "C1",
+      "conceptId": "c_entre_deux_guerres"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Situer une crise",
+        "successCriteria": [
+          "Mobiliser « Situer une crise » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Caractériser un totalitarisme",
+        "successCriteria": [
+          "Mobiliser « Caractériser un totalitarisme » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Comparer des régimes",
+        "successCriteria": [
+          "Mobiliser « Comparer des régimes » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-HG-07"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_entre_deux_guerres"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_entre_deux_guerres",
+          "label": "Entre-deux-guerres et totalitarismes",
+          "prerequisiteIds": [
+            "c_premiere_guerre",
+            "c_regimes_politiques"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · H.-Géo",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "1929",
+          "back": "crise économique mondiale"
+        },
+        {
+          "id": "FC-2",
+          "front": "Totalitarisme",
+          "back": "parti unique, propagande, terreur"
+        },
+        {
+          "id": "FC-3",
+          "front": "URSS",
+          "back": "stalinisme"
+        },
+        {
+          "id": "FC-4",
+          "front": "Allemagne",
+          "back": "nazisme"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-MATH-05",
+  "slug": "probabilites-univers-evenements",
+  "title": "Probabilités : univers, événements et calculs de base",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "math",
+    "label": "Mathématiques",
+    "short": "Maths",
+    "color": "#43129A"
+  },
+  "chapter": {
+    "id": "sx2-math-probabilites",
+    "title": "Probabilités",
+    "domain": "Probabilités",
+    "order": 5
+  },
+  "order": 5,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Décrire un univers et un événement.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Calculer une probabilité en situation d’équiprobabilité.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Utiliser l’événement contraire.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Appliquer la formule de l’union.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Fractions et pourcentages",
+      "conceptId": "c_fractions",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Fractions et pourcentages » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Ensembles et dénombrement simple",
+      "conceptId": "c_denombrement",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Ensembles et dénombrement simple » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Modéliser une expérience aléatoire",
+      "short": "Modéliser une expérience…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C2",
+      "label": "Calculer une probabilité",
+      "short": "Calculer une probabilité",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C3",
+      "label": "Utiliser les opérations sur les événements",
+      "short": "Utiliser les opérations s…",
+      "domain": "Mathématiques"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Univers et événements",
+      "text": "L’univers Ω est l’ensemble de tous les résultats possibles. Un événement est une partie de Ω. L’événement contraire de A, noté Ā, contient tous les résultats de Ω qui ne sont pas dans A."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Équiprobabilité et formules",
+      "items": [
+        "En situation d’équiprobabilité, P(A) = nombre de cas favorables / nombre de cas possibles.",
+        "P(Ā) = 1 − P(A).",
+        "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Le mot « ou » est inclusif",
+      "text": "Dans A ∪ B, un résultat qui appartient aux deux événements est compté une seule fois. C’est pourquoi on retire P(A ∩ B) dans la formule de l’union.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Univers",
+      "text": "Ensemble Ω de tous les résultats possibles d’une expérience aléatoire."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Événement",
+      "text": "Partie de l’univers ; il est réalisé lorsque le résultat obtenu lui appartient."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Équiprobabilité",
+      "text": "Situation où tous les résultats élémentaires ont la même probabilité."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Événement contraire",
+      "text": "Événement Ā formé des résultats de Ω qui ne sont pas dans A."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Probabilité en équiprobabilité",
+      "expression": "P(A) = cas favorables / cas possibles",
+      "latex": "P(A)=\\frac{\\text{cas favorables}}{\\text{cas possibles}}"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Événement contraire",
+      "expression": "P(Ā) = 1 − P(A)",
+      "latex": "P(\\bar A)=1-P(A)"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Union",
+      "expression": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+      "latex": "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Dé équilibré",
+      "statement": "On lance un dé équilibré à six faces. Quelle est la probabilité d’obtenir un nombre pair ?",
+      "steps": [
+        {
+          "text": "Ω = {1 ; 2 ; 3 ; 4 ; 5 ; 6}, donc 6 issues équiprobables."
+        },
+        {
+          "text": "Les issues favorables sont 2, 4 et 6 : 3 issues."
+        },
+        {
+          "text": "P = 3/6 = 1/2 = 0,5."
+        }
+      ],
+      "answer": "0,5."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Union de deux événements",
+      "statement": "P(A) = 0,5 ; P(B) = 0,4 ; P(A ∩ B) = 0,2. Calculer P(A ∪ B).",
+      "steps": [
+        {
+          "text": "P(A ∪ B) = 0,5 + 0,4 − 0,2."
+        },
+        {
+          "text": "= 0,7."
+        }
+      ],
+      "answer": "0,7.",
+      "pitfall": "Sans retirer l’intersection, on compterait deux fois les résultats communs."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "Opérations sur les événements",
+      "caption": "Le complémentaire, l’intersection et l’union structurent les calculs.",
+      "alt": "Carte reliant univers, événement, contraire, intersection et union.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Univers Ω"
+        },
+        {
+          "id": "N-2",
+          "label": "Événement A"
+        },
+        {
+          "id": "N-3",
+          "label": "Contraire Ā"
+        },
+        {
+          "id": "N-4",
+          "label": "Intersection A∩B"
+        },
+        {
+          "id": "N-5",
+          "label": "Union A∪B"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-2",
+          "label": "partie de Ω",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-3",
+          "label": "1 − P(A)",
+          "id": "E-2"
+        },
+        {
+          "from": "N-2",
+          "to": "N-4",
+          "label": "réalisés ensemble",
+          "id": "E-3"
+        },
+        {
+          "from": "N-2",
+          "to": "N-5",
+          "label": "l’un ou l’autre",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Dé équilibré »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : On lance un dé équilibré à six faces. Quelle est la probabilité d’obtenir un nombre pair ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Ω = {1 ; 2 ; 3 ; 4 ; 5 ; 6}, donc 6 issues équiprobables."
+        },
+        {
+          "id": "MS-3",
+          "label": "Les issues favorables sont 2, 4 et 6 : 3 issues."
+        },
+        {
+          "id": "MS-4",
+          "label": "P = 3/6 = 1/2 = 0,5."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 0,5."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Dé équilibré",
+      "prompt": "On lance un dé équilibré. Quelle est la probabilité d’obtenir un nombre pair ? Donne un nombre décimal.",
+      "kind": "calcul",
+      "answer": "0.5",
+      "alternatives": [
+        "1/2"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Combien y a-t-il de résultats possibles ?",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Les nombres pairs sont 2, 4 et 6.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "P = 0,5.",
+        "steps": [
+          "6 issues équiprobables.",
+          "3 issues favorables.",
+          "3/6 = 1/2 = 0,5."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C2",
+      "conceptId": "c_probabilites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Carte tirée au hasard",
+      "prompt": "On tire une carte au hasard dans un jeu de 52 cartes. Quelle est la probabilité d’obtenir un cœur ? Donne un décimal.",
+      "kind": "calcul",
+      "answer": "0.25",
+      "alternatives": [
+        "1/4",
+        "13/52"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il y a 13 cœurs dans un jeu de 52 cartes.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Divise 13 par 52.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "P = 0,25.",
+        "steps": [
+          "Cas favorables : 13 cœurs.",
+          "Cas possibles : 52 cartes.",
+          "13/52 = 1/4 = 0,25."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_probabilites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Événement contraire",
+      "prompt": "P(A) = 0,35. Quelle est la probabilité de l’événement contraire Ā ?",
+      "kind": "calcul",
+      "answer": "0.65",
+      "alternatives": [
+        "65/100"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La somme des probabilités de A et Ā vaut 1.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "P(Ā) = 0,65.",
+        "steps": [
+          "P(Ā) = 1 − P(A).",
+          "= 1 − 0,35 = 0,65."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C3",
+      "conceptId": "c_probabilites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Formule de l’union",
+      "prompt": "P(A) = 0,5 ; P(B) = 0,4 ; P(A ∩ B) = 0,2. Calcule P(A ∪ B).",
+      "kind": "calcul",
+      "answer": "0.7",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Utilise P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "P(A ∪ B) = 0,7.",
+        "steps": [
+          "0,5 + 0,4 − 0,2.",
+          "= 0,9 − 0,2 = 0,7."
+        ],
+        "pitfall": "Ne pas oublier de soustraire l’intersection."
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_probabilites",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "L’univers d’un lancer de dé à six faces contient…",
+      "choices": [
+        "6 issues",
+        "2 issues",
+        "12 issues",
+        "1 issue"
+      ],
+      "answerIndex": 0,
+      "correction": "Ω = {1 ; 2 ; 3 ; 4 ; 5 ; 6}.",
+      "competencyId": "C1",
+      "conceptId": "c_probabilites"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Si P(A) = 0,2 alors P(Ā) vaut…",
+      "choices": [
+        "0,8",
+        "0,2",
+        "1,2",
+        "−0,2"
+      ],
+      "answerIndex": 0,
+      "correction": "P(Ā) = 1 − 0,2 = 0,8.",
+      "competencyId": "C1",
+      "conceptId": "c_probabilites"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "En équiprobabilité, P(A) est…",
+      "choices": [
+        "cas favorables / cas possibles",
+        "cas possibles / cas favorables",
+        "toujours 0,5",
+        "toujours un entier"
+      ],
+      "answerIndex": 0,
+      "correction": "C’est la définition de la probabilité en situation d’équiprobabilité.",
+      "competencyId": "C1",
+      "conceptId": "c_probabilites"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) sert à…",
+      "choices": [
+        "éviter de compter deux fois l’intersection",
+        "calculer le contraire",
+        "multiplier les probabilités",
+        "trouver l’univers"
+      ],
+      "answerIndex": 0,
+      "correction": "Les issues communes à A et B sont comptées dans P(A) et dans P(B) : on les retire une fois.",
+      "competencyId": "C1",
+      "conceptId": "c_probabilites"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Modéliser une expérience aléatoire",
+        "successCriteria": [
+          "Mobiliser « Modéliser une expérience aléatoire » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Calculer une probabilité",
+        "successCriteria": [
+          "Mobiliser « Calculer une probabilité » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Utiliser les opérations sur les événements",
+        "successCriteria": [
+          "Mobiliser « Utiliser les opérations sur les événements » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-MATH-06"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_probabilites"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_probabilites",
+          "label": "Probabilités et événements",
+          "prerequisiteIds": [
+            "c_fractions",
+            "c_denombrement"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Maths",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Probabilité en équiprobabilité",
+          "back": "P(A) = favorables / possibles"
+        },
+        {
+          "id": "FC-2",
+          "front": "Événement contraire",
+          "back": "P(Ā) = 1 − P(A)"
+        },
+        {
+          "id": "FC-3",
+          "front": "Union",
+          "back": "P(A∪B) = P(A) + P(B) − P(A∩B)"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-PC-02",
+  "slug": "tableau-periodique-familles-chimiques",
+  "title": "Tableau périodique : périodes, colonnes et familles",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "pc",
+    "label": "Physique-Chimie",
+    "short": "Phys.-Chimie",
+    "color": "#08B0D1"
+  },
+  "chapter": {
+    "id": "sx2-pc-tableau-periodique",
+    "title": "Classification périodique",
+    "domain": "Chimie",
+    "order": 2
+  },
+  "order": 2,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Situer un élément dans le tableau périodique.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Relier colonne et famille chimique.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Prévoir la charge d’un ion usuel.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Expliquer une propriété commune à une famille.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Notation atomique",
+      "conceptId": "c_atome",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notation atomique » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Électrons de valence",
+      "conceptId": "c_electrons_valence",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Électrons de valence » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Lire une position",
+      "short": "Lire une position",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C2",
+      "label": "Prévoir un ion",
+      "short": "Prévoir un ion",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C3",
+      "label": "Relier structure et propriétés",
+      "short": "Relier structure et propr…",
+      "domain": "Physique-Chimie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une organisation par numéro atomique",
+      "text": "Les éléments sont rangés par Z croissant. Les lignes sont les périodes ; les colonnes regroupent des éléments ayant le même nombre d’électrons de valence, donc des propriétés chimiques proches."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Familles à connaître",
+      "items": [
+        "Colonne 1 : métaux alcalins, qui perdent un électron et forment des ions M⁺.",
+        "Colonne 17 : halogènes, qui gagnent un électron et forment des ions X⁻.",
+        "Colonne 18 : gaz nobles, très peu réactifs car leur couche de valence est saturée.",
+        "Les éléments d’une même colonne ont des valences voisines."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Numéro de colonne et charge",
+      "text": "Un atome de la colonne 1 tend à perdre un électron : il donne un ion de charge +1. Un atome de la colonne 17 tend à gagner un électron : il donne un ion de charge −1. Cette tendance explique la formule de nombreux composés ioniques.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Période",
+      "text": "Ligne du tableau périodique ; elle correspond au nombre de couches électroniques occupées."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Colonne",
+      "text": "Ensemble d’éléments ayant le même nombre d’électrons de valence."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Famille chimique",
+      "text": "Groupe d’éléments d’une même colonne aux propriétés chimiques proches."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Électrons de valence",
+      "text": "Électrons de la couche externe, responsables des propriétés chimiques."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Charge d’un ion alcalin",
+      "expression": "M → M⁺ + e⁻",
+      "latex": "colonne 1"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Charge d’un ion halogène",
+      "expression": "X + e⁻ → X⁻",
+      "latex": "colonne 17"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Position",
+      "expression": "période = couche externe, colonne = électrons de valence",
+      "latex": "lecture du tableau"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Lire une position",
+      "statement": "Le sodium Na (Z = 11) est dans la colonne 1, période 3. Que peut-on prévoir ?",
+      "steps": [
+        {
+          "text": "Colonne 1 : il possède un électron de valence."
+        },
+        {
+          "text": "Il tend à perdre cet électron pour former Na⁺."
+        },
+        {
+          "text": "Période 3 : la couche externe est la troisième."
+        }
+      ],
+      "answer": "Na forme l’ion Na⁺ et appartient à la famille des alcalins."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Relier deux éléments",
+      "statement": "Pourquoi le lithium et le sodium ont-ils des propriétés chimiques proches ?",
+      "steps": [
+        {
+          "text": "Ils sont tous deux dans la colonne 1."
+        },
+        {
+          "text": "Ils possèdent un seul électron de valence."
+        },
+        {
+          "text": "Ils forment des ions M⁺."
+        }
+      ],
+      "answer": "Leur structure électronique externe est semblable : un électron de valence."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Familles usuelles",
+      "caption": "Les colonnes 1, 17 et 18 regroupent des comportements chimiques caractéristiques.",
+      "alt": "Tableau des familles alcalins, halogènes et gaz nobles avec leurs ions.",
+      "headers": [
+        "Colonne",
+        "Famille",
+        "Ion usuel"
+      ],
+      "rows": [
+        [
+          "1",
+          "Alcalins",
+          "M⁺"
+        ],
+        [
+          "17",
+          "Halogènes",
+          "X⁻"
+        ],
+        [
+          "18",
+          "Gaz nobles",
+          "peu réactifs"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Lire une position »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Le sodium Na (Z = 11) est dans la colonne 1, période 3. Que peut-on prévoir ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Colonne 1 : il possède un électron de valence."
+        },
+        {
+          "id": "MS-3",
+          "label": "Il tend à perdre cet électron pour former Na⁺."
+        },
+        {
+          "id": "MS-4",
+          "label": "Période 3 : la couche externe est la troisième."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Na forme l’ion Na⁺ et appartient à la famille des alcalins."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Famille de la colonne 1",
+      "prompt": "Comment appelle-t-on la famille des éléments de la colonne 1 ?",
+      "kind": "saisie",
+      "answer": "alcalins",
+      "alternatives": [
+        "métaux alcalins"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Ils réagissent vivement avec l’eau.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Les alcalins.",
+        "steps": [
+          "Ils perdent un électron et forment des ions M⁺."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_tableau_periodique",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Ion du chlore",
+      "prompt": "Le chlore Cl (Z = 17) est dans la colonne 17. Quelle est la charge de son ion usuel ?",
+      "kind": "qcm",
+      "choices": [
+        "−1",
+        "+1",
+        "+2",
+        "−2"
+      ],
+      "answer": "−1",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les halogènes gagnent un électron.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Cl⁻ a une charge −1.",
+        "steps": [
+          "Un électron gagné apporte une charge négative."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_tableau_periodique",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Gaz nobles",
+      "prompt": "Pourquoi les gaz nobles sont-ils peu réactifs ?",
+      "kind": "qcm",
+      "choices": [
+        "Leur couche de valence est saturée.",
+        "Ils n’ont pas d’électrons.",
+        "Ils sont tous radioactifs.",
+        "Ils sont liquides."
+      ],
+      "answer": "Leur couche de valence est saturée.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Une couche saturée est stable.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Leur configuration électronique externe est stable.",
+        "steps": [
+          "Ils n’ont pas tendance à perdre ou gagner d’électrons."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_tableau_periodique",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Position et structure",
+      "prompt": "Un élément de la période 3 a sa couche externe…",
+      "kind": "qcm",
+      "choices": [
+        "la troisième couche",
+        "la première couche",
+        "la deuxième couche",
+        "la quatrième couche"
+      ],
+      "answer": "la troisième couche",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La période indique le numéro de la couche externe.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La période 3 correspond à la couche M.",
+        "steps": [
+          "Les couches sont K, L, M : la troisième est M."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C1",
+      "conceptId": "c_tableau_periodique",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Les éléments d’une même colonne ont…",
+      "choices": [
+        "le même nombre d’électrons de valence",
+        "le même nombre de neutrons",
+        "la même masse",
+        "toujours la même charge"
+      ],
+      "answerIndex": 0,
+      "correction": "C’est ce qui explique leurs propriétés chimiques proches.",
+      "competencyId": "C1",
+      "conceptId": "c_tableau_periodique"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Les halogènes sont dans la colonne…",
+      "choices": [
+        "17",
+        "1",
+        "18",
+        "2"
+      ],
+      "answerIndex": 0,
+      "correction": "Ils forment des ions X⁻.",
+      "competencyId": "C1",
+      "conceptId": "c_tableau_periodique"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Un alcalin forme généralement…",
+      "choices": [
+        "un ion M⁺",
+        "un ion M⁻",
+        "un gaz noble",
+        "une molécule diatomique neutre"
+      ],
+      "answerIndex": 0,
+      "correction": "Il perd son unique électron de valence.",
+      "competencyId": "C1",
+      "conceptId": "c_tableau_periodique"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Une période correspond à…",
+      "choices": [
+        "une ligne",
+        "une colonne",
+        "une famille",
+        "un isotope"
+      ],
+      "answerIndex": 0,
+      "correction": "Les périodes sont les lignes du tableau.",
+      "competencyId": "C1",
+      "conceptId": "c_tableau_periodique"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Lire une position",
+        "successCriteria": [
+          "Mobiliser « Lire une position » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Prévoir un ion",
+        "successCriteria": [
+          "Mobiliser « Prévoir un ion » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Relier structure et propriétés",
+        "successCriteria": [
+          "Mobiliser « Relier structure et propriétés » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-PC-03"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_tableau_periodique"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_tableau_periodique",
+          "label": "Tableau périodique et familles",
+          "prerequisiteIds": [
+            "c_atome",
+            "c_electrons_valence"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Phys.-Chimie",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Colonne 1",
+          "back": "alcalins, ions M⁺"
+        },
+        {
+          "id": "FC-2",
+          "front": "Colonne 17",
+          "back": "halogènes, ions X⁻"
+        },
+        {
+          "id": "FC-3",
+          "front": "Colonne 18",
+          "back": "gaz nobles, peu réactifs"
+        },
+        {
+          "id": "FC-4",
+          "front": "Période",
+          "back": "ligne = couche externe"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

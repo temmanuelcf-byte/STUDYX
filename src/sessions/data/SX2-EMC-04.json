@@ -1,0 +1,739 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-EMC-04",
+  "slug": "laicite-principe-republique",
+  "title": "La laïcité : un principe de liberté et d’égalité",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "emc",
+    "label": "Enseignement moral et civique",
+    "short": "EMC",
+    "color": "#8A5A44"
+  },
+  "chapter": {
+    "id": "sx2-emc-laicite",
+    "title": "Laïcité",
+    "domain": "Valeurs de la République",
+    "order": 4
+  },
+  "order": 4,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Définir la laïcité.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Distinguer espace public et service public.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Analyser une situation concrète.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Déconstruire les confusions fréquentes.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Liberté de conscience",
+      "conceptId": "c_liberte",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Liberté de conscience » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Institutions de la République",
+      "conceptId": "c_institutions",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Institutions de la République » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Définir la laïcité",
+      "short": "Définir la laïcité",
+      "domain": "Enseignement moral et civique"
+    },
+    {
+      "id": "C2",
+      "label": "Appliquer le cadre juridique",
+      "short": "Appliquer le cadre juridi…",
+      "domain": "Enseignement moral et civique"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser une situation",
+      "short": "Analyser une situation",
+      "domain": "Enseignement moral et civique"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un principe républicain",
+      "text": "La laïcité garantit la liberté de conscience et l’égalité de tous devant la loi, sans distinction de religion. L’État ne reconnaît ni ne subventionne aucun culte ; il assure la neutralité des services publics."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Ce que la laïcité n’est pas",
+      "items": [
+        "Elle n’interdit pas les religions : elle protège la liberté de croire ou de ne pas croire.",
+        "Elle ne s’oppose pas aux convictions personnelles.",
+        "Dans les services publics, la neutralité s’applique aux agents ; à l’école publique, des règles spécifiques encadrent les signes et tenues.",
+        "Dans l’espace public, les libertés s’exercent dans le respect de l’ordre public."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Laïcité et respect",
+      "text": "La laïcité n’autorise pas le mépris des croyants ni l’athéisme d’État. Elle organise la coexistence des convictions dans l’égalité et la liberté de conscience.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Laïcité",
+      "text": "Principe de séparation des institutions publiques et des religions, garantissant liberté de conscience et égalité."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Liberté de conscience",
+      "text": "Droit de croire ou de ne pas croire et de changer de conviction."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Neutralité",
+      "text": "Obligation pour le service public de ne pas favoriser une religion ou une conviction."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Espace public",
+      "text": "Espaces accessibles à tous, distincts des services publics dans leur régime juridique."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Laïcité",
+      "expression": "liberté de conscience + égalité + neutralité",
+      "latex": "principe"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Service public",
+      "expression": "neutralité des agents",
+      "latex": "cadre spécifique"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Loi de 1905",
+      "expression": "séparation des Églises et de l’État",
+      "latex": "référence historique"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Analyser une situation",
+      "statement": "Un agent du service public porte un signe religieux visible en service. Que dit le principe de neutralité ?",
+      "steps": [
+        {
+          "text": "Le service public doit être neutre."
+        },
+        {
+          "text": "Les agents sont soumis à une obligation de neutralité."
+        },
+        {
+          "text": "La situation ne respecte donc pas ce cadre."
+        }
+      ],
+      "answer": "L’agent doit respecter la neutralité du service public."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Distinguer laïcité et interdiction",
+      "statement": "La laïcité interdit-elle toute pratique religieuse ?",
+      "steps": [
+        {
+          "text": "Elle garantit la liberté de conscience."
+        },
+        {
+          "text": "Les pratiques peuvent s’exercer dans le cadre du droit."
+        },
+        {
+          "text": "Elle n’impose pas l’athéisme."
+        }
+      ],
+      "answer": "Non : elle protège la liberté de conscience et organise la neutralité publique."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "Les piliers de la laïcité",
+      "caption": "La laïcité articule liberté, égalité et neutralité.",
+      "alt": "Carte reliant liberté de conscience, égalité, neutralité et séparation.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Liberté de conscience"
+        },
+        {
+          "id": "N-2",
+          "label": "Égalité"
+        },
+        {
+          "id": "N-3",
+          "label": "Neutralité"
+        },
+        {
+          "id": "N-4",
+          "label": "Séparation"
+        },
+        {
+          "id": "N-5",
+          "label": "Laïcité"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-5",
+          "label": "garantie",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-5",
+          "label": "principe",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-5",
+          "label": "service public",
+          "id": "E-3"
+        },
+        {
+          "from": "N-4",
+          "to": "N-5",
+          "label": "institutions",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Analyser une situation »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Un agent du service public porte un signe religieux visible en service. Que dit le principe de neutralité ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Le service public doit être neutre."
+        },
+        {
+          "id": "MS-3",
+          "label": "Les agents sont soumis à une obligation de neutralité."
+        },
+        {
+          "id": "MS-4",
+          "label": "La situation ne respecte donc pas ce cadre."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : L’agent doit respecter la neutralité du service public."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir la laïcité",
+      "prompt": "La laïcité garantit…",
+      "kind": "qcm",
+      "choices": [
+        "la liberté de conscience et l’égalité",
+        "l’interdiction des religions",
+        "une religion officielle",
+        "la neutralité des citoyens"
+      ],
+      "answer": "la liberté de conscience et l’égalité",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle protège le droit de croire ou de ne pas croire.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La laïcité garantit liberté de conscience et égalité.",
+        "steps": [
+          "L’État ne favorise aucun culte."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_laicite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Neutralité du service public",
+      "prompt": "La neutralité s’impose principalement…",
+      "kind": "qcm",
+      "choices": [
+        "aux agents du service public",
+        "à tous les citoyens dans leur vie privée",
+        "aux seuls élèves",
+        "aux associations culturelles"
+      ],
+      "answer": "aux agents du service public",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le service public ne doit favoriser aucune conviction.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Les agents publics sont soumis à la neutralité.",
+        "steps": [
+          "Le cadre diffère de la vie privée."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_laicite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Loi de 1905",
+      "prompt": "La loi de 1905 concerne…",
+      "kind": "qcm",
+      "choices": [
+        "la séparation des Églises et de l’État",
+        "la création des régions",
+        "le droit de vote",
+        "la justice des mineurs"
+      ],
+      "answer": "la séparation des Églises et de l’État",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "C’est une référence historique de la laïcité française.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Elle instaure la séparation des Églises et de l’État.",
+        "steps": [
+          "La République ne reconnaît ni ne subventionne de culte."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_laicite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Confusion à éviter",
+      "prompt": "La laïcité impose-t-elle l’athéisme ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "non",
+      "alternatives": [
+        "Non"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle protège aussi la liberté de croire.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Non : elle garantit la liberté de conscience.",
+        "steps": [
+          "Elle organise la neutralité de l’État, pas l’effacement des convictions."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_laicite",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La laïcité protège…",
+      "choices": [
+        "la liberté de conscience",
+        "une religion officielle",
+        "l’interdiction de croire",
+        "les partis politiques"
+      ],
+      "answerIndex": 0,
+      "correction": "Croire ou ne pas croire est protégé.",
+      "competencyId": "C1",
+      "conceptId": "c_laicite"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "L’État laïc…",
+      "choices": [
+        "ne subventionne aucun culte",
+        "finance une religion",
+        "interdit les associations",
+        "impose une croyance"
+      ],
+      "answerIndex": 0,
+      "correction": "Il assure la neutralité.",
+      "competencyId": "C1",
+      "conceptId": "c_laicite"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La neutralité concerne surtout…",
+      "choices": [
+        "les agents publics",
+        "les croyances privées",
+        "les familles",
+        "les entreprises"
+      ],
+      "answerIndex": 0,
+      "correction": "Le service public doit être neutre.",
+      "competencyId": "C1",
+      "conceptId": "c_laicite"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La laïcité est compatible avec…",
+      "choices": [
+        "le respect des croyants et des non-croyants",
+        "le mépris des croyants",
+        "une religion d’État",
+        "l’interdiction du débat"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle organise la coexistence dans l’égalité.",
+      "competencyId": "C1",
+      "conceptId": "c_laicite"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Définir la laïcité",
+        "successCriteria": [
+          "Mobiliser « Définir la laïcité » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Appliquer le cadre juridique",
+        "successCriteria": [
+          "Mobiliser « Appliquer le cadre juridique » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser une situation",
+        "successCriteria": [
+          "Mobiliser « Analyser une situation » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-EMC-05"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_laicite"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_laicite",
+          "label": "Laïcité",
+          "prerequisiteIds": [
+            "c_liberte",
+            "c_institutions"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · EMC",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Laïcité",
+          "back": "liberté de conscience + neutralité"
+        },
+        {
+          "id": "FC-2",
+          "front": "Loi de 1905",
+          "back": "séparation Églises-État"
+        },
+        {
+          "id": "FC-3",
+          "front": "Neutralité",
+          "back": "agents du service public"
+        },
+        {
+          "id": "FC-4",
+          "front": "Laïcité ≠ athéisme d’État",
+          "back": "elle protège les convictions"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

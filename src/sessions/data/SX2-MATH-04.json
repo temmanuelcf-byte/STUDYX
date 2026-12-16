@@ -1,0 +1,726 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-MATH-04",
+  "slug": "statistiques-descriptives-seconde",
+  "title": "Statistiques descriptives : moyenne, médiane, quartiles et dispersion",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "math",
+    "label": "Mathématiques",
+    "short": "Maths",
+    "color": "#43129A"
+  },
+  "chapter": {
+    "id": "sx2-math-statistiques",
+    "title": "Statistiques descriptives",
+    "domain": "Statistiques",
+    "order": 4
+  },
+  "order": 4,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Calculer et interpréter une moyenne.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Déterminer une médiane et des quartiles.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Mesurer la dispersion d’une série.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Comparer deux séries.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Pourcentages et effectifs",
+      "conceptId": "c_pourcentages",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Pourcentages et effectifs » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Représentations graphiques",
+      "conceptId": "c_graphiques_college",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Représentations graphiques » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Calculer des indicateurs de position",
+      "short": "Calculer des indicateurs…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C2",
+      "label": "Déterminer des indicateurs de dispersion",
+      "short": "Déterminer des indicateur…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C3",
+      "label": "Interpréter et comparer",
+      "short": "Interpréter et comparer",
+      "domain": "Mathématiques"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Position et dispersion",
+      "text": "La moyenne et la médiane résument la position d’une série. L’étendue, l’écart interquartile et l’écart-type décrivent sa dispersion. Deux séries peuvent avoir la même moyenne et des dispersions très différentes."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Médiane et quartiles",
+      "items": [
+        "On ordonne la série.",
+        "La médiane sépare la série en deux moitiés d’effectifs égaux.",
+        "Le premier quartile Q1 est la plus petite valeur telle qu’au moins 25 % des données soient inférieures ou égales à Q1.",
+        "Le troisième quartile Q3 suit la même logique avec 75 %."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Interpréter, pas seulement calculer",
+      "text": "Une moyenne de 12 ne signifie pas que tous les élèves ont 12. Un écart-type élevé indique des résultats plus dispersés autour de la moyenne ; il s’exprime dans la même unité que les données.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Moyenne",
+      "text": "Somme des valeurs divisée par l’effectif total."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Médiane",
+      "text": "Valeur qui partage la série ordonnée en deux groupes d’effectifs égaux."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Écart interquartile",
+      "text": "Différence Q3 − Q1 ; elle contient environ 50 % des données centrales."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Écart-type",
+      "text": "Racine carrée de la variance ; il mesure la dispersion moyenne autour de la moyenne."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Moyenne",
+      "expression": "x̄ = (somme des valeurs)/effectif",
+      "latex": "\\bar{x}=\\frac{1}{N}\\sum_{i=1}^{N}x_i"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Écart interquartile",
+      "expression": "Q3 − Q1",
+      "latex": "Q_3-Q_1"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Variance",
+      "expression": "moyenne des carrés des écarts à la moyenne",
+      "latex": "V=\\frac{1}{N}\\sum (x_i-\\bar{x})^2"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Moyenne d’une série",
+      "statement": "Calculer la moyenne de 4 ; 7 ; 9 ; 10.",
+      "steps": [
+        {
+          "text": "Somme = 4 + 7 + 9 + 10 = 30."
+        },
+        {
+          "text": "Effectif = 4."
+        },
+        {
+          "text": "Moyenne = 30/4 = 7,5."
+        }
+      ],
+      "answer": "7,5."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Médiane et quartiles",
+      "statement": "Série ordonnée : 2 ; 4 ; 5 ; 7 ; 8 ; 10. Déterminer la médiane, Q1 et Q3.",
+      "steps": [
+        {
+          "text": "Effectif pair : médiane = (5 + 7)/2 = 6."
+        },
+        {
+          "text": "Partie inférieure : 2 ; 4 ; 5, donc Q1 = 4."
+        },
+        {
+          "text": "Partie supérieure : 7 ; 8 ; 10, donc Q3 = 8."
+        }
+      ],
+      "answer": "Médiane = 6 ; Q1 = 4 ; Q3 = 8."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Série statistique",
+      "caption": "Les valeurs sont déjà ordonnées pour faciliter le repérage de la médiane.",
+      "alt": "Tableau de six valeurs ordonnées : 2, 4, 5, 7, 8, 10.",
+      "headers": [
+        "Rang",
+        "Valeur"
+      ],
+      "rows": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "4"
+        ],
+        [
+          "3",
+          "5"
+        ],
+        [
+          "4",
+          "7"
+        ],
+        [
+          "5",
+          "8"
+        ],
+        [
+          "6",
+          "10"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Moyenne d’une série »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Calculer la moyenne de 4 ; 7 ; 9 ; 10."
+        },
+        {
+          "id": "MS-2",
+          "label": "Somme = 4 + 7 + 9 + 10 = 30."
+        },
+        {
+          "id": "MS-3",
+          "label": "Effectif = 4."
+        },
+        {
+          "id": "MS-4",
+          "label": "Moyenne = 30/4 = 7,5."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 7,5."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Calculer une moyenne",
+      "prompt": "Calcule la moyenne de la série 4 ; 7 ; 9 ; 10.",
+      "kind": "calcul",
+      "answer": "7.5",
+      "alternatives": [
+        "7,5",
+        "15/2"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Additionne les quatre valeurs.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Divise la somme par 4.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "La moyenne est 7,5.",
+        "steps": [
+          "4 + 7 + 9 + 10 = 30.",
+          "30/4 = 7,5."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_statistiques",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Déterminer une médiane",
+      "prompt": "Quelle est la médiane de 3 ; 5 ; 8 ; 10 ; 12 ?",
+      "kind": "calcul",
+      "answer": "8",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La série est déjà ordonnée.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Avec cinq valeurs, la médiane est la troisième.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Médiane = 8.",
+        "steps": [
+          "Effectif impair : la médiane est la valeur de rang 3.",
+          "La troisième valeur est 8."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_statistiques",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Étendue et quartiles",
+      "prompt": "Pour la série ordonnée 2 ; 4 ; 5 ; 7 ; 8 ; 10, calcule l’écart interquartile Q3 − Q1.",
+      "kind": "calcul",
+      "answer": "4",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Q1 = médiane des trois premières valeurs.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Q3 = médiane des trois dernières valeurs.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Q1 = 4, Q3 = 8, donc Q3 − Q1 = 4.",
+        "steps": [
+          "Partie inférieure : 2 ; 4 ; 5 → Q1 = 4.",
+          "Partie supérieure : 7 ; 8 ; 10 → Q3 = 8.",
+          "Écart interquartile = 8 − 4 = 4."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_statistiques",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Calculer une variance",
+      "prompt": "Calcule la variance de la série 2 ; 4 ; 6 ; 8.",
+      "kind": "calcul",
+      "answer": "5",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La moyenne vaut 5.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Calcule les carrés des écarts à 5, puis leur moyenne.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Variance = 5.",
+        "steps": [
+          "Moyenne = (2 + 4 + 6 + 8)/4 = 5.",
+          "Écarts : −3 ; −1 ; 1 ; 3.",
+          "Carrés : 9 ; 1 ; 1 ; 9. Somme = 20.",
+          "Variance = 20/4 = 5."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_statistiques",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La médiane d’une série est…",
+      "choices": [
+        "une valeur qui partage la série ordonnée en deux moitiés",
+        "toujours égale à la moyenne",
+        "la plus grande valeur",
+        "la somme des valeurs"
+      ],
+      "answerIndex": 0,
+      "correction": "La médiane est un indicateur de position robuste aux valeurs extrêmes.",
+      "competencyId": "C1",
+      "conceptId": "c_statistiques"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "L’écart interquartile vaut…",
+      "choices": [
+        "Q3 − Q1",
+        "Q1 + Q3",
+        "max − min",
+        "moyenne − médiane"
+      ],
+      "answerIndex": 0,
+      "correction": "Il mesure la largeur de l’intervalle contenant environ 50 % des données centrales.",
+      "competencyId": "C1",
+      "conceptId": "c_statistiques"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Deux séries ont la même moyenne. Que peut-on dire ?",
+      "choices": [
+        "Leurs dispersions peuvent être différentes",
+        "Elles sont identiques",
+        "Leurs médianes sont égales",
+        "Leurs écart-types sont nuls"
+      ],
+      "answerIndex": 0,
+      "correction": "La moyenne ne renseigne pas sur la dispersion : il faut aussi regarder l’étendue ou l’écart-type.",
+      "competencyId": "C1",
+      "conceptId": "c_statistiques"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La variance de 2 ; 4 ; 6 ; 8 vaut…",
+      "choices": [
+        "5",
+        "4",
+        "2,5",
+        "20"
+      ],
+      "answerIndex": 0,
+      "correction": "La moyenne est 5 ; la moyenne des carrés des écarts vaut (9 + 1 + 1 + 9)/4 = 5.",
+      "competencyId": "C1",
+      "conceptId": "c_statistiques"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Calculer des indicateurs de position",
+        "successCriteria": [
+          "Mobiliser « Calculer des indicateurs de position » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Déterminer des indicateurs de dispersion",
+        "successCriteria": [
+          "Mobiliser « Déterminer des indicateurs de dispersion » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Interpréter et comparer",
+        "successCriteria": [
+          "Mobiliser « Interpréter et comparer » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-MATH-05"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_statistiques"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_statistiques",
+          "label": "Statistiques descriptives",
+          "prerequisiteIds": [
+            "c_pourcentages",
+            "c_graphiques_college"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Maths",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Moyenne",
+          "back": "somme des valeurs / effectif"
+        },
+        {
+          "id": "FC-2",
+          "front": "Écart interquartile",
+          "back": "Q3 − Q1"
+        },
+        {
+          "id": "FC-3",
+          "front": "Médiane",
+          "back": "valeur centrale de la série ordonnée"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

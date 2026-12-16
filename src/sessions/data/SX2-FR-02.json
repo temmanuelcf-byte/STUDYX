@@ -1,0 +1,698 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-FR-02",
+  "slug": "lecture-lineaire-mouvements-procedes",
+  "title": "La lecture linéaire : mouvements, procédés et citations",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "fr",
+    "label": "Français",
+    "short": "Français",
+    "color": "#792EF0"
+  },
+  "chapter": {
+    "id": "sx2-fr-lecture-lineaire",
+    "title": "Lecture linéaire",
+    "domain": "Lecture",
+    "order": 2
+  },
+  "order": 2,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Découper un texte en mouvements.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Repérer les procédés dans l’ordre du texte.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Relier un procédé à un effet.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Présenter une lecture linéaire oralement.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Lecture analytique",
+      "conceptId": "c_lecture_narrative",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Lecture analytique » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Figures de style",
+      "conceptId": "c_figures_style",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Figures de style » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Découper un texte",
+      "short": "Découper un texte",
+      "domain": "Français"
+    },
+    {
+      "id": "C2",
+      "label": "Analyser dans l’ordre",
+      "short": "Analyser dans l’ordre",
+      "domain": "Français"
+    },
+    {
+      "id": "C3",
+      "label": "Présenter une lecture",
+      "short": "Présenter une lecture",
+      "domain": "Français"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Suivre le texte, pas une liste",
+      "text": "La lecture linéaire suit le fil du texte. On distingue des mouvements, c’est-à-dire des étapes du sens, puis on analyse les procédés dans l’ordre où ils apparaissent."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Trois réflexes",
+      "items": [
+        "Découper en mouvements avec des bornes précises.",
+        "Pour chaque mouvement, formuler une idée et choisir deux ou trois citations.",
+        "Relier chaque procédé à un effet et à l’impression d’ensemble."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Mouvement n’est pas paragraphe",
+      "text": "Un mouvement est une étape du sens, pas nécessairement un paragraphe typographique. Deux paragraphes peuvent former un seul mouvement, ou un long paragraphe peut en contenir deux.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Lecture linéaire",
+      "text": "Explication d’un texte qui suit son déroulement et analyse les procédés dans l’ordre."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Mouvement",
+      "text": "Étape significative d’un texte, délimitée par un changement de contenu ou de rythme."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Effet",
+      "text": "Impression ou signification produite par un procédé sur le lecteur."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Annoncer un mouvement",
+      "expression": "Du début à « … », le texte…",
+      "latex": "Bornes précises"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Analyser",
+      "expression": "Citation + procédé + effet",
+      "latex": "Ordre du texte"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Transition",
+      "expression": "Ce premier mouvement… prépare…",
+      "latex": "Lien logique"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Délimiter un mouvement",
+      "statement": "Dans le micro-texte « La ville s’éveillait… histoire invisible. », où commence le second mouvement ?",
+      "steps": [
+        {
+          "text": "Le premier mouvement décrit le réveil matériel : volets, pain, trottoir."
+        },
+        {
+          "text": "Le second déplace le regard vers les passants et leur vie intérieure."
+        },
+        {
+          "text": "La bascule se situe à « chaque passant semblait porter une histoire invisible »."
+        }
+      ],
+      "answer": "Le second mouvement commence avec « Dans la lumière blanche du matin… »."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Relier procédé et effet",
+      "statement": "Quel effet produit l’accumulation des sensations dans le premier mouvement ?",
+      "steps": [
+        {
+          "text": "On relève les sensations sonores, olfactives et visuelles."
+        },
+        {
+          "text": "L’accumulation crée une impression de vie dense."
+        },
+        {
+          "text": "Elle installe un réveil collectif et joyeux."
+        }
+      ],
+      "answer": "L’accumulation sensorielle donne au réveil une intensité collective."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "timeline",
+      "title": "Mouvements du micro-texte",
+      "caption": "La lecture linéaire suit deux étapes successives, du réveil matériel aux histoires intérieures.",
+      "alt": "Frise de deux mouvements : réveil sensoriel puis passants et histoires invisibles.",
+      "events": [
+        {
+          "id": "T-1",
+          "date": "Début",
+          "label": "Réveil sensoriel",
+          "detail": "Bruits, odeur, lumière"
+        },
+        {
+          "id": "T-2",
+          "date": "« chaque passant »",
+          "label": "Vies intérieures",
+          "detail": "Chaque passant porte une histoire"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Délimiter un mouvement »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Dans le micro-texte « La ville s’éveillait… histoire invisible. », où commence le second mouvement ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Le premier mouvement décrit le réveil matériel : volets, pain, trottoir."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le second déplace le regard vers les passants et leur vie intérieure."
+        },
+        {
+          "id": "MS-4",
+          "label": "La bascule se situe à « chaque passant semblait porter une histoire invisible »."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Le second mouvement commence avec « Dans la lumière blanche du matin… »."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir un mouvement",
+      "prompt": "Un mouvement dans une lecture linéaire est…",
+      "kind": "qcm",
+      "choices": [
+        "une étape du sens",
+        "un paragraphe obligatoire",
+        "une figure de style",
+        "la conclusion du texte"
+      ],
+      "answer": "une étape du sens",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le découpage suit le sens, pas la mise en page.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Un mouvement est une étape significative du texte.",
+        "steps": [
+          "Il peut coïncider ou non avec un paragraphe."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_lecture_lineaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Repérer une accumulation",
+      "prompt": "Quel procédé domine dans « Les volets claquaient […], et le pain chaud répandait son odeur » ?",
+      "kind": "qcm",
+      "choices": [
+        "Une accumulation de sensations",
+        "Une antithèse",
+        "Une question rhétorique",
+        "Un dialogue"
+      ],
+      "answer": "Une accumulation de sensations",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Bruit, odeur, lumière : plusieurs sens sont sollicités.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’accumulation de sensations crée un réveil dense.",
+        "steps": [
+          "Le texte enchaîne des perceptions de nature différente."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_lecture_lineaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Choisir une transition",
+      "prompt": "Quelle transition relie correctement le réveil matériel aux histoires des passants ?",
+      "kind": "qcm",
+      "choices": [
+        "Après avoir décrit le réveil sensible, le texte déplace son regard vers l’intériorité des passants.",
+        "Ensuite il y a des passants.",
+        "Le texte parle toujours de la même chose.",
+        "Je vais maintenant conclure."
+      ],
+      "answer": "Après avoir décrit le réveil sensible, le texte déplace son regard vers l’intériorité des passants.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Une transition rappelle le mouvement achevé et annonce le suivant.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La transition récapitule puis annonce le déplacement du regard.",
+        "steps": [
+          "Elle relie deux mouvements par une idée."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_lecture_lineaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Éviter la paraphrase",
+      "prompt": "Quelle phrase est une analyse plutôt qu’une paraphrase ?",
+      "kind": "qcm",
+      "choices": [
+        "La lumière « blanche » banalise le décor tout en ouvrant une promesse d’histoire.",
+        "Le texte dit que la lumière est blanche.",
+        "Il y a des passants dans la rue.",
+        "Le matin, les gens marchent."
+      ],
+      "answer": "La lumière « blanche » banalise le décor tout en ouvrant une promesse d’histoire.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’analyse interprète un choix de mot.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’analyse commente l’effet du mot « blanche ».",
+        "steps": [
+          "Les autres réponses reformulent le contenu sans interpréter."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_lecture_lineaire",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La lecture linéaire suit…",
+      "choices": [
+        "l’ordre du texte",
+        "l’ordre alphabétique",
+        "un plan thématique libre",
+        "la biographie de l’auteur"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle progresse dans le fil du texte.",
+      "competencyId": "C1",
+      "conceptId": "c_lecture_lineaire"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Un mouvement se définit par…",
+      "choices": [
+        "une étape du sens",
+        "sa longueur en lignes",
+        "le nombre de phrases",
+        "la présence d’un dialogue"
+      ],
+      "answerIndex": 0,
+      "correction": "Le découpage repose sur l’évolution du sens.",
+      "competencyId": "C1",
+      "conceptId": "c_lecture_lineaire"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Une paraphrase…",
+      "choices": [
+        "reformule sans analyser",
+        "interprète toujours",
+        "cite le texte",
+        "nomme les procédés"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle redit le contenu au lieu d’expliquer les choix d’écriture.",
+      "competencyId": "C1",
+      "conceptId": "c_lecture_lineaire"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Une bonne transition…",
+      "choices": [
+        "rappelle et annonce",
+        "résume tout le texte",
+        "introduit une citation sans lien",
+        "répète le titre"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle relie les mouvements et assure la progression.",
+      "competencyId": "C1",
+      "conceptId": "c_lecture_lineaire"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Découper un texte",
+        "successCriteria": [
+          "Mobiliser « Découper un texte » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Analyser dans l’ordre",
+        "successCriteria": [
+          "Mobiliser « Analyser dans l’ordre » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Présenter une lecture",
+        "successCriteria": [
+          "Mobiliser « Présenter une lecture » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-FR-03"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_lecture_lineaire"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_lecture_lineaire",
+          "label": "Lecture linéaire et mouvements",
+          "prerequisiteIds": [
+            "c_lecture_narrative",
+            "c_figures_style"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Français",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Lecture linéaire",
+          "back": "suivre l’ordre du texte"
+        },
+        {
+          "id": "FC-2",
+          "front": "Mouvement",
+          "back": "étape du sens"
+        },
+        {
+          "id": "FC-3",
+          "front": "Analyse",
+          "back": "citation + procédé + effet"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

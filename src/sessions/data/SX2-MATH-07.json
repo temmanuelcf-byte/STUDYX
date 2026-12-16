@@ -1,0 +1,740 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-MATH-07",
+  "slug": "fonctions-variations-tableau-de-signes",
+  "title": "Fonctions : ensemble de définition, variations et extremums",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "math",
+    "label": "Mathématiques",
+    "short": "Maths",
+    "color": "#43129A"
+  },
+  "chapter": {
+    "id": "sx2-math-fonctions",
+    "title": "Généralités sur les fonctions",
+    "domain": "Fonctions",
+    "order": 7
+  },
+  "order": 7,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Déterminer un ensemble de définition.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Lire un sens de variation sur un intervalle.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Identifier un extremum.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Résoudre graphiquement une équation.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Notion de fonction",
+      "conceptId": "c_notion_fonction",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de fonction » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Intervalles",
+      "conceptId": "c_intervalles",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Intervalles » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Déterminer un ensemble de définition",
+      "short": "Déterminer un ensemble de…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C2",
+      "label": "Lire et justifier des variations",
+      "short": "Lire et justifier des var…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C3",
+      "label": "Interpréter un extremum",
+      "short": "Interpréter un extremum",
+      "domain": "Mathématiques"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Définition et domaine",
+      "text": "Une fonction f associe à un réel x un unique réel f(x). L’ensemble de définition est l’ensemble des x pour lesquels f(x) existe. Un dénominateur ne doit pas être nul ; sous une racine carrée, l’expression doit être positive ou nulle."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Variations et extremums",
+      "items": [
+        "f est croissante sur I si pour tous a < b dans I, f(a) ≤ f(b).",
+        "f est décroissante sur I si pour tous a < b dans I, f(a) ≥ f(b).",
+        "Un maximum local est une valeur atteinte qui est supérieure ou égale aux valeurs voisines ; un minimum local suit la définition opposée."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Toujours préciser l’intervalle",
+      "text": "Une fonction n’est pas « croissante » dans l’absolu : elle est croissante sur un intervalle. La fonction x ↦ x² est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Ensemble de définition",
+      "text": "Ensemble des valeurs de x pour lesquelles f(x) est défini."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Sens de variation",
+      "text": "Croissance ou décroissance d’une fonction sur un intervalle."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Extremum",
+      "text": "Maximum ou minimum d’une fonction sur un intervalle."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Croissance",
+      "expression": "a < b ⇒ f(a) ≤ f(b)",
+      "latex": "a<b\\Rightarrow f(a)\\le f(b)"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Décroissance",
+      "expression": "a < b ⇒ f(a) ≥ f(b)",
+      "latex": "a<b\\Rightarrow f(a)\\ge f(b)"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Sommet d’une parabole",
+      "expression": "x = −b/(2a)",
+      "latex": "x=-\\frac{b}{2a}"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Ensemble de définition",
+      "statement": "Déterminer l’ensemble de définition de f(x) = 1/(x − 3).",
+      "steps": [
+        {
+          "text": "Le dénominateur ne doit pas être nul."
+        },
+        {
+          "text": "x − 3 ≠ 0 donc x ≠ 3."
+        },
+        {
+          "text": "D = ℝ {3}."
+        }
+      ],
+      "answer": "D = ]−∞ ; 3[ ∪ ]3 ; +∞[."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Minimum d’une parabole",
+      "statement": "Étudier le minimum de f(x) = x² − 4x.",
+      "steps": [
+        {
+          "text": "α = −b/(2a) = 4/2 = 2."
+        },
+        {
+          "text": "f(2) = 4 − 8 = −4."
+        },
+        {
+          "text": "Comme a = 1 > 0, la parabole est tournée vers le haut : le minimum vaut −4 en x = 2."
+        }
+      ],
+      "answer": "Minimum −4 atteint en x = 2."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "axes",
+      "title": "Variations de x² − 4x",
+      "caption": "La fonction décroît jusqu’en x = 2 puis croît : le sommet est un minimum.",
+      "alt": "Parabole x² − 4x avec un minimum au point (2 ; −4).",
+      "xLabel": "x",
+      "yLabel": "y",
+      "xRange": [
+        -6,
+        6
+      ],
+      "yRange": [
+        -6,
+        6
+      ],
+      "points": [
+        {
+          "id": "P-1",
+          "x": 0,
+          "y": 0,
+          "label": "0"
+        },
+        {
+          "id": "P-2",
+          "x": 2,
+          "y": -4,
+          "label": "S"
+        },
+        {
+          "id": "P-3",
+          "x": 4,
+          "y": 0,
+          "label": "4"
+        }
+      ],
+      "segments": [
+        {
+          "id": "S-1",
+          "from": "P-1",
+          "to": "P-2",
+          "label": "décroissante",
+          "dashed": true
+        },
+        {
+          "id": "S-2",
+          "from": "P-2",
+          "to": "P-3",
+          "label": "croissante"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Ensemble de définition »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Déterminer l’ensemble de définition de f(x) = 1/(x − 3)."
+        },
+        {
+          "id": "MS-2",
+          "label": "Le dénominateur ne doit pas être nul."
+        },
+        {
+          "id": "MS-3",
+          "label": "x − 3 ≠ 0 donc x ≠ 3."
+        },
+        {
+          "id": "MS-4",
+          "label": "D = ℝ {3}."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : D = ]−∞ ; 3[ ∪ ]3 ; +∞[."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Ensemble de définition",
+      "prompt": "Quel est l’ensemble de définition de f(x) = 1/(x − 3) ? Réponds par « R privé de 3 ».",
+      "kind": "saisie",
+      "answer": "R privé de 3",
+      "alternatives": [
+        "R\\{3}",
+        "]-inf;3[ U ]3;+inf[",
+        "x ≠ 3"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Cherche la valeur interdite.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Le dénominateur ne doit pas être nul.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "D = ℝ {3}.",
+        "steps": [
+          "x − 3 ≠ 0.",
+          "x ≠ 3.",
+          "On retire 3 de l’ensemble des réels."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_fonctions",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Minimum d’une parabole",
+      "prompt": "f(x) = x² − 4x. Quelle est la valeur du minimum ?",
+      "kind": "calcul",
+      "answer": "-4",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le minimum est atteint en x = −b/(2a).",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Calcule f(2).",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Le minimum vaut −4.",
+        "steps": [
+          "x = −(−4)/(2 × 1) = 2.",
+          "f(2) = 2² − 4 × 2 = −4.",
+          "a > 0 donc c’est un minimum."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C3",
+      "conceptId": "c_fonctions",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Résoudre graphiquement",
+      "prompt": "Pour f(x) = x² − 4x, quelles sont les solutions de f(x) = 0 ? Donne la plus petite.",
+      "kind": "calcul",
+      "answer": "0",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Factorise par x.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "x(x − 4) = 0.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Les solutions sont 0 et 4 ; la plus petite est 0.",
+        "steps": [
+          "x² − 4x = x(x − 4).",
+          "Un produit est nul si l’un de ses facteurs est nul.",
+          "x = 0 ou x = 4."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_fonctions",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Lire une variation",
+      "prompt": "Sur quel intervalle la fonction x ↦ x² est-elle décroissante ? Réponds « ]-inf;0] ».",
+      "kind": "saisie",
+      "answer": "]-inf;0]",
+      "alternatives": [
+        "]-∞;0]",
+        "moins infini 0"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Regarde la parabole de part et d’autre de 0.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Pour x négatif, plus x grandit, plus x² diminue.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "x ↦ x² est décroissante sur ]−∞ ; 0].",
+        "steps": [
+          "Pour a < b ≤ 0, on a a² > b².",
+          "Donc f(a) > f(b) : la fonction est décroissante.",
+          "Sur [0 ; +∞[, elle est croissante."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_fonctions",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "L’ensemble de définition de f(x) = √x est…",
+      "choices": [
+        "[0 ; +∞[",
+        "]0 ; +∞[",
+        "ℝ",
+        "]−∞ ; 0]"
+      ],
+      "answerIndex": 0,
+      "correction": "Une racine carrée est définie pour x ≥ 0.",
+      "competencyId": "C1",
+      "conceptId": "c_fonctions"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Une fonction est croissante sur I si…",
+      "choices": [
+        "a < b ⇒ f(a) ≤ f(b)",
+        "a < b ⇒ f(a) ≥ f(b)",
+        "f(a) = f(b) pour tout a,b",
+        "elle est positive"
+      ],
+      "answerIndex": 0,
+      "correction": "L’ordre des images est conservé.",
+      "competencyId": "C1",
+      "conceptId": "c_fonctions"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le sommet de y = x² − 4x a pour abscisse…",
+      "choices": [
+        "2",
+        "−2",
+        "4",
+        "0"
+      ],
+      "answerIndex": 0,
+      "correction": "x = −b/(2a) = 4/2 = 2.",
+      "competencyId": "C1",
+      "conceptId": "c_fonctions"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Un minimum de f sur I est…",
+      "choices": [
+        "la plus petite valeur atteinte par f sur I",
+        "la plus grande valeur atteinte",
+        "toujours 0",
+        "l’abscisse où f s’annule"
+      ],
+      "answerIndex": 0,
+      "correction": "Un minimum est une valeur de f, pas une abscisse.",
+      "competencyId": "C1",
+      "conceptId": "c_fonctions"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Déterminer un ensemble de définition",
+        "successCriteria": [
+          "Mobiliser « Déterminer un ensemble de définition » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Lire et justifier des variations",
+        "successCriteria": [
+          "Mobiliser « Lire et justifier des variations » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Interpréter un extremum",
+        "successCriteria": [
+          "Mobiliser « Interpréter un extremum » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-MATH-08"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_fonctions"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_fonctions",
+          "label": "Généralités sur les fonctions",
+          "prerequisiteIds": [
+            "c_notion_fonction",
+            "c_intervalles"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Maths",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Ensemble de définition",
+          "back": "valeurs de x pour lesquelles f(x) existe"
+        },
+        {
+          "id": "FC-2",
+          "front": "Croissance",
+          "back": "a < b ⇒ f(a) ≤ f(b)"
+        },
+        {
+          "id": "FC-3",
+          "front": "Sommet parabole",
+          "back": "x = −b/(2a)"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

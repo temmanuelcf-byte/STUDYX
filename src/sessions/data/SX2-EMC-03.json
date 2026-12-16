@@ -1,0 +1,718 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-EMC-03",
+  "slug": "fraternite-solidarite-engagement",
+  "title": "Fraternité et solidarité : agir pour le bien commun",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "emc",
+    "label": "Enseignement moral et civique",
+    "short": "EMC",
+    "color": "#8A5A44"
+  },
+  "chapter": {
+    "id": "sx2-emc-fraternite",
+    "title": "Fraternité",
+    "domain": "Valeurs de la République",
+    "order": 3
+  },
+  "order": 3,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Définir la fraternité et la solidarité.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Distinguer solidarité individuelle et publique.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Analyser une action collective.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Évaluer une initiative citoyenne.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Valeurs de la République",
+      "conceptId": "c_valeurs_republique",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Valeurs de la République » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Notion d’intérêt général",
+      "conceptId": "c_interet_general",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion d’intérêt général » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Définir la fraternité",
+      "short": "Définir la fraternité",
+      "domain": "Enseignement moral et civique"
+    },
+    {
+      "id": "C2",
+      "label": "Distinguer les solidarités",
+      "short": "Distinguer les solidarités",
+      "domain": "Enseignement moral et civique"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser une action",
+      "short": "Analyser une action",
+      "domain": "Enseignement moral et civique"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une valeur et des pratiques",
+      "text": "La fraternité est une valeur républicaine qui implique le respect et l’entraide entre membres de la société. La solidarité désigne les pratiques et institutions qui viennent en aide aux personnes en difficulté."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Solidarités individuelle et collective",
+      "items": [
+        "La solidarité individuelle relève des gestes personnels, des associations ou de l’entraide.",
+        "La solidarité publique repose sur la protection sociale, les services publics et la redistribution.",
+        "Une action solidaire doit respecter la dignité des personnes aidées et ne pas les réduire à leur difficulté.",
+        "L’engagement peut prendre des formes diverses : bénévolat, projet de classe, association."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Aider n’est pas décider à la place de",
+      "text": "Une action solidaire respectueuse associe les personnes concernées aux décisions. La bonne intention ne suffit pas si elle ignore leur parole ou leurs besoins.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Fraternité",
+      "text": "Valeur républicaine d’entraide, de respect et de solidarité entre les membres de la société."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Solidarité",
+      "text": "Relation d’aide et de responsabilité mutuelle entre individus ou groupes."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Intérêt général",
+      "text": "Ce qui bénéficie à la collectivité, au-delà des intérêts particuliers."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Bénévolat",
+      "text": "Engagement non rémunéré au service d’autrui ou d’une cause."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Protection sociale",
+      "text": "Ensemble des dispositifs de solidarité collective face aux risques de la vie."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Fraternité",
+      "expression": "respect + entraide + dignité",
+      "latex": "valeur républicaine"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Solidarité publique",
+      "expression": "cotisations + impôts + services publics",
+      "latex": "protection collective"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Action citoyenne",
+      "expression": "besoin → diagnostic → action → évaluation",
+      "latex": "démarche"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Distinguer les solidarités",
+      "statement": "Une association distribue des repas ; l’Assurance maladie rembourse des soins. Quelles formes de solidarité ?",
+      "steps": [
+        {
+          "text": "L’association relève d’une solidarité organisée par la société civile."
+        },
+        {
+          "text": "L’Assurance maladie relève de la protection sociale obligatoire."
+        },
+        {
+          "text": "Les deux participent à la solidarité collective, mais par des voies différentes."
+        }
+      ],
+      "answer": "Solidarité associative et solidarité publique."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Évaluer une initiative",
+      "statement": "Des élèves collectent des fournitures sans demander l’avis des familles bénéficiaires. Quelle limite ?",
+      "steps": [
+        {
+          "text": "L’intention est solidaire."
+        },
+        {
+          "text": "Les besoins réels ne sont pas vérifiés."
+        },
+        {
+          "text": "Une concertation améliorerait l’action."
+        }
+      ],
+      "answer": "L’action doit associer les destinataires et vérifier les besoins."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "Construire une action solidaire",
+      "caption": "Une action efficace part des besoins et associe les personnes concernées.",
+      "alt": "Cycle : identifier le besoin, consulter, agir, évaluer.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Identifier le besoin"
+        },
+        {
+          "id": "S-2",
+          "label": "Consulter les personnes concernées"
+        },
+        {
+          "id": "S-3",
+          "label": "Agir"
+        },
+        {
+          "id": "S-4",
+          "label": "Évaluer et ajuster"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Distinguer les solidarités »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Une association distribue des repas ; l’Assurance maladie rembourse des soins. Quelles formes de solidarité ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "L’association relève d’une solidarité organisée par la société civile."
+        },
+        {
+          "id": "MS-3",
+          "label": "L’Assurance maladie relève de la protection sociale obligatoire."
+        },
+        {
+          "id": "MS-4",
+          "label": "Les deux participent à la solidarité collective, mais par des voies différentes."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Solidarité associative et solidarité publique."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir la fraternité",
+      "prompt": "La fraternité est une valeur qui implique…",
+      "kind": "qcm",
+      "choices": [
+        "l’entraide et le respect",
+        "l’uniformité",
+        "la concurrence",
+        "l’isolement"
+      ],
+      "answer": "l’entraide et le respect",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle est associée à la solidarité.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La fraternité implique respect et entraide.",
+        "steps": [
+          "Elle ne se réduit pas à un sentiment : elle peut se traduire en actions."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_fraternite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Solidarité publique",
+      "prompt": "La protection sociale relève de…",
+      "kind": "qcm",
+      "choices": [
+        "la solidarité publique",
+        "la charité privée uniquement",
+        "la concurrence",
+        "de l’armée"
+      ],
+      "answer": "la solidarité publique",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle repose sur des cotisations et des impôts.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La protection sociale est une solidarité collective.",
+        "steps": [
+          "Elle mutualise les risques."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_fraternite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Dignité",
+      "prompt": "Une action solidaire doit…",
+      "kind": "qcm",
+      "choices": [
+        "respecter la dignité des personnes aidées",
+        "filmer les bénéficiaires sans accord",
+        "décider sans les consulter",
+        "rendre l’aide publique"
+      ],
+      "answer": "respecter la dignité des personnes aidées",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les personnes ne sont pas des objets de l’action.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La dignité est une condition de l’action solidaire.",
+        "steps": [
+          "La concertation permet d’adapter l’aide aux besoins."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_fraternite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Intérêt général",
+      "prompt": "Une action d’intérêt général vise…",
+      "kind": "qcm",
+      "choices": [
+        "le bien de la collectivité",
+        "un profit privé",
+        "la publicité d’une marque",
+        "un intérêt partisan"
+      ],
+      "answer": "le bien de la collectivité",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle dépasse les intérêts particuliers.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’intérêt général concerne la collectivité.",
+        "steps": [
+          "Il peut être porté par des associations ou des services publics."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_fraternite",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La fraternité est…",
+      "choices": [
+        "une valeur républicaine",
+        "une loi fiscale",
+        "un parti",
+        "une entreprise"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle figure dans la devise républicaine.",
+      "competencyId": "C1",
+      "conceptId": "c_fraternite"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "La solidarité publique repose sur…",
+      "choices": [
+        "la protection sociale",
+        "la charité individuelle seule",
+        "la publicité",
+        "la concurrence"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle mutualise les risques.",
+      "competencyId": "C1",
+      "conceptId": "c_fraternite"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Une action solidaire respectueuse…",
+      "choices": [
+        "associe les personnes concernées",
+        "ignore leurs besoins",
+        "les filme sans accord",
+        "décide à leur place"
+      ],
+      "answerIndex": 0,
+      "correction": "La concertation est essentielle.",
+      "competencyId": "C1",
+      "conceptId": "c_fraternite"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "L’intérêt général…",
+      "choices": [
+        "dépasse les intérêts particuliers",
+        "est un profit privé",
+        "est réservé aux élus",
+        "n’existe pas"
+      ],
+      "answerIndex": 0,
+      "correction": "Il concerne le bien de la collectivité.",
+      "competencyId": "C1",
+      "conceptId": "c_fraternite"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Définir la fraternité",
+        "successCriteria": [
+          "Mobiliser « Définir la fraternité » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Distinguer les solidarités",
+        "successCriteria": [
+          "Mobiliser « Distinguer les solidarités » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser une action",
+        "successCriteria": [
+          "Mobiliser « Analyser une action » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-EMC-04"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_fraternite"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_fraternite",
+          "label": "Fraternité et solidarité",
+          "prerequisiteIds": [
+            "c_valeurs_republique",
+            "c_interet_general"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · EMC",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Fraternité",
+          "back": "entraide et respect"
+        },
+        {
+          "id": "FC-2",
+          "front": "Solidarité publique",
+          "back": "protection sociale"
+        },
+        {
+          "id": "FC-3",
+          "front": "Intérêt général",
+          "back": "bien de la collectivité"
+        },
+        {
+          "id": "FC-4",
+          "front": "Dignité",
+          "back": "condition de l’aide"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

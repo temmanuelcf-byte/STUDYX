@@ -18,7 +18,7 @@ export interface StudyxEventMap {
     hintsUsed: number;
     durationMs: number;
     difficulty: number;
-    source: 'math' | 'languages' | 'code' | 'brain' | 'mistakes' | 'atlas';
+    source: 'math' | 'languages' | 'code' | 'brain' | 'mistakes' | 'atlas' | 'sessions';
     chapterId?: ID | null;
   };
   'mistake:created': { mistakeId: ID; conceptId: ID | null; subjectId: ID };

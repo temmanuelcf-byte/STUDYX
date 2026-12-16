@@ -1,0 +1,755 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-HG-03",
+  "slug": "industrialisation-societes-xixe",
+  "title": "Industrialisation et transformations des sociétés au XIXe siècle",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "hg",
+    "label": "Histoire-Géographie",
+    "short": "H.-Géo",
+    "color": "#B07A32"
+  },
+  "chapter": {
+    "id": "sx2-hg-industrialisation",
+    "title": "Le XIXe siècle industriel",
+    "domain": "Histoire",
+    "order": 3
+  },
+  "order": 3,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Identifier les innovations de l’industrialisation.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Décrire les transformations du travail.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Analyser les nouvelles classes sociales.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Relier industrialisation et urbanisation.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Révolution industrielle et machines",
+      "conceptId": "c_machines",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Révolution industrielle et machines » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Villes et populations",
+      "conceptId": "c_villes_populations",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Villes et populations » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Identifier une innovation",
+      "short": "Identifier une innovation",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C2",
+      "label": "Décrire une transformation sociale",
+      "short": "Décrire une transformatio…",
+      "domain": "Histoire-Géographie"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser une source",
+      "short": "Analyser une source",
+      "domain": "Histoire-Géographie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "L’usine et la machine",
+      "text": "L’industrialisation repose sur la mécanisation, l’usage du charbon et de la machine à vapeur, puis sur le chemin de fer et l’acier. La production se concentre dans des usines où le travail est organisé et rythmé par les machines."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Nouvelles classes et questions sociales",
+      "items": [
+        "La bourgeoisie d’affaires et les professions libérales gagnent en influence.",
+        "Le prolétariat ouvrier se développe dans les villes industrielles.",
+        "Les conditions de travail sont souvent difficiles : longues journées, accidents, travail des enfants.",
+        "Des syndicats et des lois sociales apparaissent progressivement, dans un contexte de conflits."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Industrialisation et progrès : une lecture à nuancer",
+      "text": "L’industrialisation transforme les transports et la production, mais elle s’accompagne d’inégalités, de pollutions et de conflits sociaux. Parler de « progrès » sans préciser pour qui et à quel coût est historiquement insuffisant.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Industrialisation",
+      "text": "Développement de la production mécanisée en usine et des secteurs industriels."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Prolétariat",
+      "text": "Classe des travailleurs salariés ne possédant que leur force de travail."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Bourgeoisie",
+      "text": "Groupe social disposant de capitaux, de propriétés ou de professions influentes."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Urbanisation",
+      "text": "Croissance de la population urbaine et extension des villes."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Syndicat",
+      "text": "Organisation de travailleurs défendant leurs intérêts professionnels."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Énergie motrice",
+      "expression": "charbon + machine à vapeur",
+      "latex": "première industrialisation"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Croissance urbaine",
+      "expression": "exode rural + emplois industriels",
+      "latex": "urbanisation"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Question sociale",
+      "expression": "salaires + conditions de travail + conflits",
+      "latex": "débat public"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Expliquer une concentration ouvrière",
+      "statement": "Pourquoi les villes industrielles attirent-elles des populations ?",
+      "steps": [
+        {
+          "text": "Les usines offrent des emplois."
+        },
+        {
+          "text": "Les campagnes connaissent des difficultés et un exode rural."
+        },
+        {
+          "text": "Les populations s’installent près du travail."
+        }
+      ],
+      "answer": "L’emploi industriel et l’exode rural alimentent l’urbanisation."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Analyser une condition de travail",
+      "statement": "Un texte décrit des journées de douze heures et des enfants employés à la mine. Que révèle-t-il ?",
+      "steps": [
+        {
+          "text": "La durée du travail est longue."
+        },
+        {
+          "text": "Le travail des enfants est courant."
+        },
+        {
+          "text": "Ces conditions nourrissent les critiques sociales et les premières lois."
+        }
+      ],
+      "answer": "Il révèle des conditions de travail dures et la lenteur des régulations."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "La chaîne de l’industrialisation",
+      "caption": "Innovations, usines et villes transforment les sociétés et créent de nouvelles tensions.",
+      "alt": "Carte reliant charbon, machine, usine, urbanisation, prolétariat et syndicats.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Charbon"
+        },
+        {
+          "id": "N-2",
+          "label": "Machine à vapeur"
+        },
+        {
+          "id": "N-3",
+          "label": "Usine"
+        },
+        {
+          "id": "N-4",
+          "label": "Urbanisation"
+        },
+        {
+          "id": "N-5",
+          "label": "Prolétariat"
+        },
+        {
+          "id": "N-6",
+          "label": "Syndicats"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-2",
+          "label": "énergie",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-3",
+          "label": "production",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-4",
+          "label": "emplois",
+          "id": "E-3"
+        },
+        {
+          "from": "N-3",
+          "to": "N-5",
+          "label": "salariat",
+          "id": "E-4"
+        },
+        {
+          "from": "N-5",
+          "to": "N-6",
+          "label": "organisation",
+          "id": "E-5"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Expliquer une concentration ouvrière »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Pourquoi les villes industrielles attirent-elles des populations ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Les usines offrent des emplois."
+        },
+        {
+          "id": "MS-3",
+          "label": "Les campagnes connaissent des difficultés et un exode rural."
+        },
+        {
+          "id": "MS-4",
+          "label": "Les populations s’installent près du travail."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : L’emploi industriel et l’exode rural alimentent l’urbanisation."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Énergie de la première industrialisation",
+      "prompt": "Quelle énergie motrice domine la première industrialisation ?",
+      "kind": "qcm",
+      "choices": [
+        "Le charbon",
+        "Le pétrole",
+        "L’uranium",
+        "Le solaire"
+      ],
+      "answer": "Le charbon",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il alimente la machine à vapeur.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le charbon.",
+        "steps": [
+          "Il fournit l’énergie de la machine à vapeur."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_industrialisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Définir le prolétariat",
+      "prompt": "Le prolétariat désigne…",
+      "kind": "qcm",
+      "choices": [
+        "les travailleurs salariés",
+        "les propriétaires d’usines",
+        "les nobles",
+        "les paysans propriétaires"
+      ],
+      "answer": "les travailleurs salariés",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Ils ne possèdent que leur force de travail.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le prolétariat regroupe les salariés.",
+        "steps": [
+          "Il se développe avec l’industrie."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_industrialisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Lien usine-ville",
+      "prompt": "L’industrialisation favorise l’urbanisation parce que…",
+      "kind": "qcm",
+      "choices": [
+        "les usines créent des emplois et attirent les populations",
+        "les villes interdisent l’agriculture",
+        "les paysans sont obligés de partir",
+        "les machines remplacent les villes"
+      ],
+      "answer": "les usines créent des emplois et attirent les populations",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les travailleurs s’installent près de leur lieu de travail.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’emploi industriel attire les populations.",
+        "steps": [
+          "L’exode rural alimente la croissance urbaine."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_industrialisation",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Nuancer le progrès",
+      "prompt": "L’industrialisation a-t-elle amélioré les conditions de travail de tous les ouvriers dès son début ? Réponds oui ou non.",
+      "kind": "saisie",
+      "answer": "non",
+      "alternatives": [
+        "Non"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Pense aux longues journées et au travail des enfants.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Non : les conditions restent dures et les régulations sont lentes.",
+        "steps": [
+          "Les lois sociales se mettent en place progressivement.",
+          "Les conflits sociaux accompagnent l’industrialisation."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_industrialisation",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La machine à vapeur utilise surtout…",
+      "choices": [
+        "du charbon",
+        "de l’uranium",
+        "du vent",
+        "de l’eau salée"
+      ],
+      "answerIndex": 0,
+      "correction": "Le charbon fournit l’énergie.",
+      "competencyId": "C1",
+      "conceptId": "c_industrialisation"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le prolétariat est composé de…",
+      "choices": [
+        "salariés",
+        "propriétaires",
+        "nobles",
+        "fonctionnaires uniquement"
+      ],
+      "answerIndex": 0,
+      "correction": "Ce sont des travailleurs salariés.",
+      "competencyId": "C1",
+      "conceptId": "c_industrialisation"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "L’urbanisation désigne…",
+      "choices": [
+        "la croissance des villes",
+        "la baisse des naissances",
+        "la fin du travail",
+        "le retour à la campagne"
+      ],
+      "answerIndex": 0,
+      "correction": "Les villes attirent et concentrent les populations.",
+      "competencyId": "C1",
+      "conceptId": "c_industrialisation"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Les syndicats défendent…",
+      "choices": [
+        "les intérêts des travailleurs",
+        "les privilèges nobles",
+        "les machines",
+        "les colonies"
+      ],
+      "answerIndex": 0,
+      "correction": "Ils organisent la défense professionnelle.",
+      "competencyId": "C1",
+      "conceptId": "c_industrialisation"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Identifier une innovation",
+        "successCriteria": [
+          "Mobiliser « Identifier une innovation » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Décrire une transformation sociale",
+        "successCriteria": [
+          "Mobiliser « Décrire une transformation sociale » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser une source",
+        "successCriteria": [
+          "Mobiliser « Analyser une source » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-HG-04"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_industrialisation"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_industrialisation",
+          "label": "Industrialisation et sociétés",
+          "prerequisiteIds": [
+            "c_machines",
+            "c_villes_populations"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · H.-Géo",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Industrialisation",
+          "back": "usine + machine + charbon"
+        },
+        {
+          "id": "FC-2",
+          "front": "Prolétariat",
+          "back": "salariés"
+        },
+        {
+          "id": "FC-3",
+          "front": "Bourgeoisie",
+          "back": "capitaux et influence"
+        },
+        {
+          "id": "FC-4",
+          "front": "Urbanisation",
+          "back": "croissance urbaine"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

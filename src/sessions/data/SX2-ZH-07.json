@@ -1,0 +1,749 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-ZH-07",
+  "slug": "verbes-shi-you-negation",
+  "title": "Les verbes 是 et 有, et la négation",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "zh",
+    "label": "Chinois LV2",
+    "short": "Chinois",
+    "color": "#B23A48"
+  },
+  "chapter": {
+    "id": "sx2-zh-verbes",
+    "title": "Verbes et négation",
+    "domain": "Grammaire",
+    "order": 7
+  },
+  "order": 7,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Employer 是 et 有.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Distinguer 不 et 没.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Former une phrase négative.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Éviter les erreurs de traduction.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Salutations",
+      "conceptId": "c_salutations",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Salutations » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Nombres",
+      "conceptId": "c_nombres",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Nombres » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Employer 是",
+      "short": "Employer 是",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C2",
+      "label": "Employer 有",
+      "short": "Employer 有",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C3",
+      "label": "Choisir la négation",
+      "short": "Choisir la négation",
+      "domain": "Chinois LV2"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Être et avoir",
+      "text": "是 (shì) signifie être ; 有 (yǒu) signifie avoir. On dit 我是学生 (je suis étudiant) et 我有一本书 (j’ai un livre). Le verbe n’est pas conjugué : la même forme s’emploie à toutes les personnes."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Deux négations différentes",
+      "items": [
+        "不 (bù) nie la plupart des verbes et adjectifs : 我不是学生 (je ne suis pas étudiant).",
+        "没有 (méiyǒu) nie l’existence ou la possession : 我没有书 (je n’ai pas de livre).",
+        "On ne dit pas 不有 pour « ne pas avoir ».",
+        "Pour une action passée, 没 peut aussi nier l’accomplissement : 我没去 (je n’y suis pas allé)."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "是 n’est pas toujours « être »",
+      "text": "En chinois, on n’emploie pas 是 devant un adjectif de description : 我很累 (je suis fatigué), et non 我是累. 是 sert notamment à identifier ou à classer.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "是",
+      "text": "Être, identifier."
+    },
+    {
+      "id": "DEF-2",
+      "term": "有",
+      "text": "avoir, posséder, exister."
+    },
+    {
+      "id": "DEF-3",
+      "term": "不",
+      "text": "Négation générale."
+    },
+    {
+      "id": "DEF-4",
+      "term": "没有",
+      "text": "Négation de la possession ou de l’existence."
+    },
+    {
+      "id": "DEF-5",
+      "term": "学生",
+      "text": "Élève, étudiant."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Être",
+      "expression": "sujet + 是 + nom",
+      "latex": "我是学生"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Avoir",
+      "expression": "sujet + 有 + nom",
+      "latex": "我有一本书"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Négation être",
+      "expression": "sujet + 不是 + nom",
+      "latex": "我不是学生"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Négation avoir",
+      "expression": "sujet + 没有 + nom",
+      "latex": "我没有书"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Nier avec 不",
+      "statement": "Comment dit-on « Je ne suis pas étudiant » ?",
+      "steps": [
+        {
+          "text": "我 = je."
+        },
+        {
+          "text": "是 = être."
+        },
+        {
+          "text": "Négation = 不是."
+        },
+        {
+          "text": "我不是学生."
+        }
+      ],
+      "answer": "我不是学生 (wǒ bú shì xuésheng)."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Nier avec 没有",
+      "statement": "Comment dit-on « Je n’ai pas de livre » ?",
+      "steps": [
+        {
+          "text": "我 = je."
+        },
+        {
+          "text": "Avoir = 有."
+        },
+        {
+          "text": "Négation de possession = 没有."
+        },
+        {
+          "text": "我没有书."
+        }
+      ],
+      "answer": "我没有书 (wǒ méiyǒu shū)."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Affirmer et nier",
+      "caption": "La négation dépend du verbe.",
+      "alt": "Tableau comparant 是/不是 et 有/没有.",
+      "headers": [
+        "Affirmatif",
+        "Négatif",
+        "Emploi"
+      ],
+      "rows": [
+        [
+          "我是学生",
+          "我不是学生",
+          "être"
+        ],
+        [
+          "我有书",
+          "我没有书",
+          "avoir"
+        ],
+        [
+          "我去",
+          "我不去",
+          "action présente"
+        ],
+        [
+          "我去了",
+          "我没去",
+          "action passée"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Nier avec 不 »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Comment dit-on « Je ne suis pas étudiant » ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "我 = je."
+        },
+        {
+          "id": "MS-3",
+          "label": "是 = être."
+        },
+        {
+          "id": "MS-4",
+          "label": "Négation = 不是."
+        },
+        {
+          "id": "MS-5",
+          "label": "我不是学生."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : 我不是学生 (wǒ bú shì xuésheng)."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Verbe être",
+      "prompt": "Comment dit-on « Je suis étudiant » ?",
+      "kind": "qcm",
+      "choices": [
+        "我是学生",
+        "我有学生",
+        "我不学生",
+        "学生是我有"
+      ],
+      "answer": "我是学生",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "是 = être.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "我是学生.",
+        "steps": [
+          "Sujet + 是 + nom."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_verbes_zh",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Verbe avoir",
+      "prompt": "Comment dit-on « J’ai un livre » ?",
+      "kind": "qcm",
+      "choices": [
+        "我有一本书",
+        "我是一本书",
+        "我不一本书",
+        "书有我"
+      ],
+      "answer": "我有一本书",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "有 = avoir.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "一本书 = un livre.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "我有一本书.",
+        "steps": [
+          "Sujet + 有 + objet."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_verbes_zh",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Négation de possession",
+      "prompt": "Comment dit-on « Je n’ai pas de livre » ?",
+      "kind": "qcm",
+      "choices": [
+        "我没有书",
+        "我不有书",
+        "我不是书",
+        "我没是书"
+      ],
+      "answer": "我没有书",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La possession se nie avec 没有.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "我没有书.",
+        "steps": [
+          "On ne dit pas 不有."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_verbes_zh",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Négation de être",
+      "prompt": "Comment dit-on « Je ne suis pas étudiant » ?",
+      "kind": "qcm",
+      "choices": [
+        "我不是学生",
+        "我没有学生",
+        "我不学生",
+        "我没学生"
+      ],
+      "answer": "我不是学生",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le verbe être se nie avec 不是.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "我不是学生.",
+        "steps": [
+          "不 + 是."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_verbes_zh",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "「是」 signifie…",
+      "choices": [
+        "être",
+        "avoir",
+        "aller",
+        "manger"
+      ],
+      "answerIndex": 0,
+      "correction": "是 (shì) signifie être.",
+      "competencyId": "C1",
+      "conceptId": "c_verbes_zh"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "« avoir » se dit…",
+      "choices": [
+        "有",
+        "是",
+        "不",
+        "没"
+      ],
+      "answerIndex": 0,
+      "correction": "有 (yǒu) signifie avoir.",
+      "competencyId": "C1",
+      "conceptId": "c_verbes_zh"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La négation de 有 est…",
+      "choices": [
+        "没有",
+        "不有",
+        "不是",
+        "没是"
+      ],
+      "answerIndex": 0,
+      "correction": "On ne dit pas 不有.",
+      "competencyId": "C1",
+      "conceptId": "c_verbes_zh"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "「我很累」 signifie…",
+      "choices": [
+        "je suis fatigué",
+        "je ne suis pas fatigué",
+        "j’ai un livre",
+        "je vais bien"
+      ],
+      "answerIndex": 0,
+      "correction": "L’adjectif n’appelle pas 是.",
+      "competencyId": "C1",
+      "conceptId": "c_verbes_zh"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Employer 是",
+        "successCriteria": [
+          "Mobiliser « Employer 是 » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Employer 有",
+        "successCriteria": [
+          "Mobiliser « Employer 有 » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Choisir la négation",
+        "successCriteria": [
+          "Mobiliser « Choisir la négation » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-ZH-08"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_verbes_zh"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_verbes_zh",
+          "label": "Verbes 是 et 有",
+          "prerequisiteIds": [
+            "c_salutations",
+            "c_nombres"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Chinois",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "是 (être)",
+          "back": "être"
+        },
+        {
+          "id": "FC-2",
+          "front": "有 (avoir)",
+          "back": "avoir"
+        },
+        {
+          "id": "FC-3",
+          "front": "不是",
+          "back": "ne pas être"
+        },
+        {
+          "id": "FC-4",
+          "front": "没有",
+          "back": "ne pas avoir"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

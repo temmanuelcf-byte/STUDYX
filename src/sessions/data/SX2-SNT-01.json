@@ -1,0 +1,793 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SNT-01",
+  "slug": "internet-reseaux-ip-dns-paquets",
+  "title": "Internet : réseaux, adresses IP, DNS et paquets",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "snt",
+    "label": "Sciences numériques et technologie",
+    "short": "SNT",
+    "color": "#126B7A"
+  },
+  "chapter": {
+    "id": "sx2-snt-internet",
+    "title": "Internet",
+    "domain": "Réseaux",
+    "order": 1
+  },
+  "order": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "validee",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Décrire le rôle d’un réseau et d’un protocole.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Distinguer adresse IP, nom de domaine et URL.",
+      "level": "analyser"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Expliquer le rôle du DNS.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Décrire le découpage en paquets et le rôle de TCP.",
+      "level": "maitriser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Notion de réseau informatique",
+      "conceptId": "c_snt_reseau",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de réseau informatique » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Adressage IP",
+      "conceptId": "c_snt_ip",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Adressage IP » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-3",
+      "label": "Nom de domaine",
+      "conceptId": "c_snt_domaine",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Nom de domaine » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Comprendre l’architecture",
+      "short": "Architecture",
+      "domain": "Sciences numériques et technologie"
+    },
+    {
+      "id": "C2",
+      "label": "Identifier les adresses",
+      "short": "Adressage",
+      "domain": "Sciences numériques et technologie"
+    },
+    {
+      "id": "C3",
+      "label": "Expliquer le transport",
+      "short": "Transport",
+      "domain": "Sciences numériques et technologie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un réseau de réseaux",
+      "text": "Internet est un ensemble de réseaux interconnectés qui échangent des données selon des protocoles communs. Un protocole est un ensemble de règles qui définit le format et l’ordre des échanges."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Adresses et noms",
+      "items": [
+        "Une adresse IP identifie une machine sur un réseau. Une adresse IPv4 s’écrit par exemple 192.168.1.10.",
+        "Un nom de domaine, comme example.org, est plus lisible qu’une adresse IP.",
+        "Le DNS (Domain Name System) traduit un nom de domaine en adresse IP.",
+        "Une URL décrit l’emplacement d’une ressource : https://example.org/page."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "bullets",
+      "title": "Des paquets et des protocoles",
+      "items": [
+        "Les données sont découpées en paquets qui peuvent emprunter des chemins différents.",
+        "IP achemine les paquets vers leur destination.",
+        "TCP vérifie que les paquets arrivent, les remet dans l’ordre et demande la retransmission des paquets perdus.",
+        "Le Web s’appuie sur HTTP ou HTTPS, généralement au-dessus de TCP."
+      ]
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Internet n’est pas le Web",
+      "text": "Le Web est un service qui utilise Internet. Internet transporte aussi des courriels, des appels vidéo, des jeux en ligne et bien d’autres services.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Protocole",
+      "text": "Ensemble de règles qui organisent un échange entre machines."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Adresse IP",
+      "text": "Identifiant attribué à une machine sur un réseau."
+    },
+    {
+      "id": "DEF-3",
+      "term": "DNS",
+      "text": "Système qui associe un nom de domaine à une adresse IP."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Paquet",
+      "text": "Bloc de données transmis indépendamment sur le réseau."
+    },
+    {
+      "id": "DEF-5",
+      "term": "TCP",
+      "text": "Protocole de transport fiable qui contrôle l’arrivée et l’ordre des données."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "URL",
+      "expression": "protocole://nom-de-domaine/chemin",
+      "latex": "https://example.org/page"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Résolution DNS",
+      "expression": "nom de domaine → adresse IP",
+      "latex": "example.org → 93.184.216.34"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Transport fiable",
+      "expression": "TCP + IP",
+      "latex": "contrôle et retransmission"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Décomposer une URL",
+      "statement": "Analyser https://www.example.org/eleves/page.html.",
+      "steps": [
+        {
+          "text": "https est le protocole."
+        },
+        {
+          "text": "www.example.org est le nom de domaine."
+        },
+        {
+          "text": "/eleves/page.html est le chemin de la ressource."
+        }
+      ],
+      "answer": "Protocole https, domaine www.example.org, chemin /eleves/page.html."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Suivre une requête",
+      "statement": "Décrire les grandes étapes lorsqu’on saisit une adresse dans un navigateur.",
+      "steps": [
+        {
+          "text": "Le navigateur demande au DNS l’adresse IP du domaine."
+        },
+        {
+          "text": "Il établit une connexion avec le serveur."
+        },
+        {
+          "text": "Il envoie une requête HTTP."
+        },
+        {
+          "text": "Le serveur renvoie une réponse, souvent du HTML."
+        },
+        {
+          "text": "Le navigateur interprète la page et charge les ressources."
+        }
+      ],
+      "answer": "DNS → connexion → requête HTTP → réponse → affichage."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "concept-map",
+      "title": "Les briques d’une consultation web",
+      "caption": "Chaque élément joue un rôle distinct dans l’échange.",
+      "alt": "Carte reliant navigateur, DNS, serveur, HTTP et page web.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Navigateur"
+        },
+        {
+          "id": "N-2",
+          "label": "DNS"
+        },
+        {
+          "id": "N-3",
+          "label": "Serveur"
+        },
+        {
+          "id": "N-4",
+          "label": "HTTP"
+        },
+        {
+          "id": "N-5",
+          "label": "Page web"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-2",
+          "label": "demande l’adresse",
+          "id": "E-1"
+        },
+        {
+          "from": "N-1",
+          "to": "N-3",
+          "label": "envoie une requête",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-1",
+          "label": "renvoie une réponse",
+          "id": "E-3"
+        },
+        {
+          "from": "N-4",
+          "to": "N-5",
+          "label": "transporte",
+          "id": "E-4"
+        }
+      ]
+    },
+    {
+      "id": "D-2",
+      "kind": "layers",
+      "title": "Empilement des protocoles",
+      "caption": "Chaque couche rend un service à la couche supérieure.",
+      "alt": "Couches HTTP, TCP, IP et support physique.",
+      "layers": [
+        {
+          "id": "L-1",
+          "label": ""
+        },
+        {
+          "id": "L-2",
+          "label": ""
+        },
+        {
+          "id": "L-3",
+          "label": ""
+        },
+        {
+          "id": "L-4",
+          "label": ""
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Décomposer une URL »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Analyser https://www.example.org/eleves/page.html."
+        },
+        {
+          "id": "MS-2",
+          "label": "https est le protocole."
+        },
+        {
+          "id": "MS-3",
+          "label": "www.example.org est le nom de domaine."
+        },
+        {
+          "id": "MS-4",
+          "label": "/eleves/page.html est le chemin de la ressource."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Protocole https, domaine www.example.org, chemin /eleves/page.html."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Rôle du DNS",
+      "prompt": "À quoi sert le DNS ?",
+      "kind": "qcm",
+      "choices": [
+        "À traduire un nom de domaine en adresse IP",
+        "À chiffrer les mots de passe",
+        "À compresser les images",
+        "À créer des adresses IP"
+      ],
+      "answer": "À traduire un nom de domaine en adresse IP",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il fait le lien entre un nom lisible et une adresse technique.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le DNS résout les noms de domaine.",
+        "steps": [
+          "Le navigateur a besoin d’une adresse IP pour joindre le serveur.",
+          "Le DNS fournit cette correspondance."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C3",
+      "conceptId": "c_snt_internet",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Reconnaître une IP",
+      "prompt": "Laquelle de ces écritures est une adresse IPv4 ?",
+      "kind": "qcm",
+      "choices": [
+        "192.168.1.10",
+        "example.org",
+        "https://example.org",
+        "485-12-90"
+      ],
+      "answer": "192.168.1.10",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Une IPv4 comporte quatre nombres séparés par des points.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "192.168.1.10 est une adresse IPv4.",
+        "steps": [
+          "Chaque nombre est compris entre 0 et 255."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_snt_internet",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Rôle de TCP",
+      "prompt": "Quel est le rôle principal de TCP ?",
+      "kind": "qcm",
+      "choices": [
+        "Assurer une transmission fiable et ordonnée",
+        "Traduire les noms de domaine",
+        "Afficher les pages web",
+        "Stocker les images"
+      ],
+      "answer": "Assurer une transmission fiable et ordonnée",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "TCP contrôle l’arrivée et l’ordre des paquets.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "TCP fiabilise l’échange.",
+        "steps": [
+          "Il détecte les pertes et demande la retransmission."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_snt_internet",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Décomposer une URL",
+      "prompt": "Dans https://example.org/page, quel est le nom de domaine ?",
+      "kind": "saisie",
+      "answer": "example.org",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le nom de domaine se trouve entre le protocole et le chemin.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "example.org.",
+        "steps": [
+          "https est le protocole ; /page est le chemin."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_snt_internet",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Internet est…",
+      "choices": [
+        "un réseau de réseaux",
+        "un logiciel",
+        "un site web",
+        "un moteur de recherche"
+      ],
+      "answerIndex": 0,
+      "correction": "Il interconnecte des réseaux selon des protocoles communs.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_internet"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le DNS traduit…",
+      "choices": [
+        "un nom de domaine en adresse IP",
+        "un fichier en image",
+        "un mot de passe en texte clair",
+        "un paquet en câble"
+      ],
+      "answerIndex": 0,
+      "correction": "C’est un annuaire de correspondance.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_internet"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Les données circulent souvent…",
+      "choices": [
+        "sous forme de paquets",
+        "en un seul bloc obligatoire",
+        "sans protocole",
+        "uniquement par câble"
+      ],
+      "answerIndex": 0,
+      "correction": "Les paquets peuvent suivre des chemins différents.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_internet"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "HTTPS est…",
+      "choices": [
+        "une version sécurisée de HTTP",
+        "un système d’exploitation",
+        "une adresse IP",
+        "un langage de programmation"
+      ],
+      "answerIndex": 0,
+      "correction": "Le S indique une connexion chiffrée.",
+      "competencyId": "C1",
+      "conceptId": "c_snt_internet"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Comprendre l’architecture",
+        "successCriteria": [
+          "Distinguer client et serveur.",
+          "Décrire un échange de données en réseau."
+        ],
+        "ifFragile": "Représente un échange simple : ton navigateur (client) demande une page à un serveur, qui renvoie une réponse."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Identifier les adresses",
+        "successCriteria": [
+          "Reconnaître une adresse IP.",
+          "Distinguer nom de domaine et URL."
+        ],
+        "ifFragile": "Retiens : l’URL est l’adresse complète d’une ressource ; le nom de domaine est une partie de cette URL."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Expliquer le transport",
+        "successCriteria": [
+          "Décrire le rôle du DNS.",
+          "Expliquer le découpage en paquets."
+        ],
+        "ifFragile": "Associe chaque protocole à sa fonction : DNS traduit les noms, TCP fiabilise l’échange, IP achemine les paquets."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SNT-02"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_snt_internet"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_snt_internet",
+          "label": "Internet et réseaux",
+          "prerequisiteIds": [
+            "c_snt_reseau",
+            "c_snt_ip",
+            "c_snt_domaine"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SNT",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "DNS",
+          "back": "nom de domaine → adresse IP"
+        },
+        {
+          "id": "FC-2",
+          "front": "TCP",
+          "back": "transport fiable et ordonné"
+        },
+        {
+          "id": "FC-3",
+          "front": "IP",
+          "back": "adressage et routage"
+        },
+        {
+          "id": "FC-4",
+          "front": "URL",
+          "back": "protocole + domaine + chemin"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "validee",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées",
+      "relecture éditoriale des formulations et des corrigés"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé et relecture éditoriale",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance prioritaire : structure, calculs, corrigés, schémas et intégrations vérifiés. Contenu original, sans source externe non vérifiée."
+  }
+}

@@ -1,0 +1,704 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SES-06",
+  "slug": "revenus-redistribution-prestations",
+  "title": "Revenus et redistribution",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "ses",
+    "label": "Sciences économiques et sociales",
+    "short": "SES",
+    "color": "#7A5A00"
+  },
+  "chapter": {
+    "id": "sx2-ses-revenus",
+    "title": "Revenus et redistribution",
+    "domain": "Économie",
+    "order": 6
+  },
+  "order": 6,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer revenus primaires et revenu disponible.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Comprendre le rôle des prélèvements.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Distinguer redistribution verticale et horizontale.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Analyser un effet redistributif.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Ménages et consommation",
+      "conceptId": "c_ses_menages",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Ménages et consommation » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "État et budget",
+      "conceptId": "c_ses_etat",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « État et budget » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Distinguer les revenus",
+      "short": "Distinguer les revenus",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C2",
+      "label": "Comprendre la redistribution",
+      "short": "Comprendre la redistribut…",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser les effets",
+      "short": "Analyser les effets",
+      "domain": "Sciences économiques et sociales"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "D’où viennent les revenus ?",
+      "text": "Les revenus primaires rémunèrent le travail (salaires), le capital (intérêts, dividendes, loyers) et parfois la propriété. Ils sont inégalement répartis."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "La redistribution",
+      "items": [
+        "Les prélèvements obligatoires financent des prestations et des services collectifs.",
+        "La redistribution verticale prélève davantage aux hauts revenus pour soutenir les plus modestes.",
+        "La redistribution horizontale couvre des risques sociaux : maladie, vieillesse, chômage, famille.",
+        "Le revenu disponible est le résultat de ces opérations."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Redistribution ne signifie pas seulement « aider »",
+      "text": "La redistribution comprend aussi l’assurance sociale : les cotisations financent des prestations auxquelles les actifs peuvent avoir droit en cas de maladie, de chômage ou à la retraite.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Revenu primaire",
+      "text": "Revenu perçu avant prélèvements et prestations."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Prélèvement obligatoire",
+      "text": "Impôt ou cotisation sociale obligatoire."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Prestation sociale",
+      "text": "Versement qui couvre un risque ou soutient un revenu."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Redistribution verticale",
+      "text": "Transfert des hauts revenus vers les bas revenus."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Redistribution horizontale",
+      "text": "Couverture de risques sociaux par mutualisation."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Revenu disponible",
+      "expression": "primaires − prélèvements + prestations",
+      "latex": "RD"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Taux de prélèvement",
+      "expression": "prélèvements ÷ revenu primaire × 100",
+      "latex": "%"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Effet redistributif",
+      "expression": "variation de la part du revenu",
+      "latex": "comparaison"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Calculer un revenu disponible",
+      "statement": "Revenus primaires 3 000 €, prélèvements 600 €, prestations 200 €. Quel est le revenu disponible ?",
+      "steps": [
+        {
+          "text": "3 000 − 600 = 2 400."
+        },
+        {
+          "text": "2 400 + 200 = 2 600."
+        }
+      ],
+      "answer": "2 600 €."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Distinguer les formes",
+      "statement": "Une allocation chômage relève-t-elle de la redistribution verticale ou horizontale ?",
+      "steps": [
+        {
+          "text": "Elle couvre un risque social : la perte d’emploi."
+        },
+        {
+          "text": "Elle est financée par mutualisation."
+        },
+        {
+          "text": "Il s’agit principalement d’une redistribution horizontale."
+        }
+      ],
+      "answer": "Plutôt horizontale, car elle couvre un risque social."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "layers",
+      "title": "Du revenu primaire au revenu disponible",
+      "caption": "Prélèvements et prestations transforment le revenu.",
+      "alt": "Couches : revenus primaires, prélèvements, prestations, revenu disponible.",
+      "layers": [
+        {
+          "id": "L-1",
+          "label": ""
+        },
+        {
+          "id": "L-2",
+          "label": ""
+        },
+        {
+          "id": "L-3",
+          "label": ""
+        },
+        {
+          "id": "L-4",
+          "label": ""
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Calculer un revenu disponible »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Revenus primaires 3 000 €, prélèvements 600 €, prestations 200 €. Quel est le revenu disponible ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "3 000 − 600 = 2 400."
+        },
+        {
+          "id": "MS-3",
+          "label": "2 400 + 200 = 2 600."
+        },
+        {
+          "id": "MS-4",
+          "label": "Conclure : 2 600 €."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Revenu primaire",
+      "prompt": "Un salaire est un revenu…",
+      "kind": "qcm",
+      "choices": [
+        "primaire",
+        "disponible",
+        "de transfert",
+        "public"
+      ],
+      "answer": "primaire",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il rémunère le travail.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Un revenu primaire.",
+        "steps": [
+          "Les prestations sont des revenus de transfert."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_ses_revenus",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Calcul",
+      "prompt": "Primaires 2 000 €, prélèvements 300 €, prestations 100 €. Revenu disponible ?",
+      "kind": "calcul",
+      "answer": "1800",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "2 000 − 300 + 100.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "1 800 €.",
+        "steps": [
+          "On applique la formule."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_ses_revenus",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Redistribution verticale",
+      "prompt": "La redistribution verticale consiste à…",
+      "kind": "qcm",
+      "choices": [
+        "prélever davantage aux hauts revenus",
+        "aider uniquement les entreprises",
+        "supprimer les impôts",
+        "financer l’armée seulement"
+      ],
+      "answer": "prélever davantage aux hauts revenus",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle vise à réduire les écarts.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Transfert des hauts vers les bas revenus.",
+        "steps": [
+          "Elle s’oppose à l’idée d’un prélèvement uniforme."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_ses_revenus",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Prestation",
+      "prompt": "Une prestation sociale est…",
+      "kind": "qcm",
+      "choices": [
+        "un versement lié à un risque ou à un soutien",
+        "un impôt",
+        "un salaire versé par une entreprise privée",
+        "une taxe sur les prix"
+      ],
+      "answer": "un versement lié à un risque ou à un soutien",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Maladie, chômage, famille…",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Un revenu de transfert.",
+        "steps": [
+          "Elle est financée par les prélèvements."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_ses_revenus",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Un revenu primaire rémunère…",
+      "choices": [
+        "le travail ou le capital",
+        "uniquement l’État",
+        "une prestation",
+        "un impôt"
+      ],
+      "answerIndex": 0,
+      "correction": "Il précède la redistribution.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_revenus"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le revenu disponible est…",
+      "choices": [
+        "après prélèvements et prestations",
+        "avant tout prélèvement",
+        "le total des impôts",
+        "une aide sociale"
+      ],
+      "answerIndex": 0,
+      "correction": "Il sert à consommer et épargner.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_revenus"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La redistribution horizontale…",
+      "choices": [
+        "couvre des risques sociaux",
+        "prend aux riches seulement",
+        "supprime les salaires",
+        "finance les entreprises"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle mutualise les risques.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_revenus"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Les cotisations sociales…",
+      "choices": [
+        "financent la protection sociale",
+        "sont des prix",
+        "sont des profits",
+        "sont des épargnes"
+      ],
+      "answerIndex": 0,
+      "correction": "Elles participent à l’assurance sociale.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_revenus"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Distinguer les revenus",
+        "successCriteria": [
+          "Mobiliser « Distinguer les revenus » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Comprendre la redistribution",
+        "successCriteria": [
+          "Mobiliser « Comprendre la redistribution » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser les effets",
+        "successCriteria": [
+          "Mobiliser « Analyser les effets » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SES-07"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_ses_revenus"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_ses_revenus",
+          "label": "Revenus et redistribution",
+          "prerequisiteIds": [
+            "c_ses_menages",
+            "c_ses_etat"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SES",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Revenu primaire",
+          "back": "travail + capital"
+        },
+        {
+          "id": "FC-2",
+          "front": "Revenu disponible",
+          "back": "primaires − prélèvements + prestations"
+        },
+        {
+          "id": "FC-3",
+          "front": "Verticale",
+          "back": "des hauts vers les bas revenus"
+        },
+        {
+          "id": "FC-4",
+          "front": "Horizontale",
+          "back": "mutualisation des risques"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

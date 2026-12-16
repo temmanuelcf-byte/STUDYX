@@ -1,0 +1,773 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SES-03",
+  "slug": "marches-prix-offre-demande",
+  "title": "Les marchés : offre, demande et prix",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "ses",
+    "label": "Sciences économiques et sociales",
+    "short": "SES",
+    "color": "#7A5A00"
+  },
+  "chapter": {
+    "id": "sx2-ses-marches",
+    "title": "Marchés et prix",
+    "domain": "Économie",
+    "order": 3
+  },
+  "order": 3,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Définir un marché.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Décrire l’effet du prix sur l’offre et la demande.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Comprendre un équilibre simple.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Distinguer concurrence et pouvoir de marché.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Entreprises et production",
+      "conceptId": "c_ses_entreprises",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Entreprises et production » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Notion de prix",
+      "conceptId": "c_ses_prix",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de prix » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Comprendre l’offre et la demande",
+      "short": "Comprendre l’offre et la…",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C2",
+      "label": "Lire un équilibre",
+      "short": "Lire un équilibre",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser la concurrence",
+      "short": "Analyser la concurrence",
+      "domain": "Sciences économiques et sociales"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un lieu de rencontre",
+      "text": "Un marché met en relation des offreurs et des demandeurs pour un bien ou un service. Le prix résulte de leur rencontre, mais il dépend aussi des règles, de l’information et du nombre d’acteurs."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Offre, demande et équilibre",
+      "items": [
+        "En général, quand le prix augmente, la quantité demandée diminue.",
+        "Quand le prix augmente, la quantité offerte tend à augmenter.",
+        "À l’équilibre, la quantité offerte égale la quantité demandée.",
+        "Un prix trop élevé peut créer une offre excédentaire ; un prix trop bas peut créer une pénurie."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "paragraph",
+      "title": "Concurrence et pouvoir de marché",
+      "text": "La concurrence est la situation où plusieurs offreurs se disputent les clients. Un monopole existe quand un seul offreur domine le marché. Le pouvoir de marché désigne la capacité d’un acteur à influencer le prix."
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Le prix n’est pas toujours « libre »",
+      "text": "Certains prix sont encadrés ou réglementés. Le marché est une construction sociale : les règles, les taxes et les asymétries d’information modifient les comportements.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Marché",
+      "text": "Rencontre entre offreurs et demandeurs d’un bien ou service."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Demande",
+      "text": "Quantité que les acheteurs souhaitent acquérir à un prix donné."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Offre",
+      "text": "Quantité que les vendeurs souhaitent proposer à un prix donné."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Équilibre",
+      "text": "Prix pour lequel offre et demande se rencontrent."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Monopole",
+      "text": "Marché dominé par un seul offreur."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Équilibre",
+      "expression": "quantité offerte = quantité demandée",
+      "latex": "prix d’équilibre"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Recette",
+      "expression": "prix × quantité vendue",
+      "latex": "CA"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Excédent",
+      "expression": "offre > demande",
+      "latex": "prix trop élevé"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Pénurie",
+      "expression": "demande > offre",
+      "latex": "prix trop bas"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Effet d’une hausse de prix",
+      "statement": "Le prix d’un bien augmente. Que tend à faire la demande, toutes choses égales par ailleurs ?",
+      "steps": [
+        {
+          "text": "La demande dépend négativement du prix."
+        },
+        {
+          "text": "Une hausse du prix renchérit le bien."
+        },
+        {
+          "text": "La quantité demandée tend à diminuer."
+        }
+      ],
+      "answer": "La quantité demandée diminue."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Identifier une pénurie",
+      "statement": "À un prix donné, la demande est de 100 unités et l’offre de 60. Que se passe-t-il ?",
+      "steps": [
+        {
+          "text": "La demande dépasse l’offre."
+        },
+        {
+          "text": "Il y a une pénurie de 40 unités."
+        },
+        {
+          "text": "Le prix peut être poussé à la hausse."
+        }
+      ],
+      "answer": "Une pénurie de 40 unités."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "axes",
+      "title": "Offre et demande",
+      "caption": "La demande décroît généralement avec le prix ; l’offre croît.",
+      "alt": "Graphique prix en ordonnée, quantité en abscisse, courbes d’offre et de demande.",
+      "xLabel": "Quantité",
+      "yLabel": "Prix",
+      "xRange": [
+        -6,
+        6
+      ],
+      "yRange": [
+        -6,
+        6
+      ],
+      "points": [
+        {
+          "id": "P-1",
+          "x": 20,
+          "y": 80,
+          "label": "A"
+        },
+        {
+          "id": "P-2",
+          "x": 40,
+          "y": 60,
+          "label": "B"
+        },
+        {
+          "id": "P-3",
+          "x": 60,
+          "y": 40,
+          "label": "C"
+        },
+        {
+          "id": "P-4",
+          "x": 80,
+          "y": 20,
+          "label": "D"
+        },
+        {
+          "id": "P-5",
+          "x": 20,
+          "y": 20,
+          "label": "E"
+        },
+        {
+          "id": "P-6",
+          "x": 40,
+          "y": 40,
+          "label": "F"
+        },
+        {
+          "id": "P-7",
+          "x": 60,
+          "y": 60,
+          "label": "G"
+        },
+        {
+          "id": "P-8",
+          "x": 80,
+          "y": 80,
+          "label": "H"
+        }
+      ],
+      "segments": []
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Effet d’une hausse de prix »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Le prix d’un bien augmente. Que tend à faire la demande, toutes choses égales par ailleurs ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "La demande dépend négativement du prix."
+        },
+        {
+          "id": "MS-3",
+          "label": "Une hausse du prix renchérit le bien."
+        },
+        {
+          "id": "MS-4",
+          "label": "La quantité demandée tend à diminuer."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : La quantité demandée diminue."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir le marché",
+      "prompt": "Un marché désigne…",
+      "kind": "qcm",
+      "choices": [
+        "la rencontre entre offre et demande",
+        "un impôt",
+        "une banque",
+        "un budget"
+      ],
+      "answer": "la rencontre entre offre et demande",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il peut être physique ou non.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La rencontre entre offreurs et demandeurs.",
+        "steps": [
+          "Le prix y est discuté ou fixé."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_ses_marches",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Effet du prix",
+      "prompt": "Quand le prix augmente, la quantité demandée tend à…",
+      "kind": "qcm",
+      "choices": [
+        "diminuer",
+        "augmenter",
+        "rester identique",
+        "devenir nulle"
+      ],
+      "answer": "diminuer",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La demande dépend négativement du prix.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Diminuer, toutes choses égales.",
+        "steps": [
+          "Le bien devient plus cher."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_ses_marches",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Pénurie",
+      "prompt": "Si la demande est supérieure à l’offre, on parle de…",
+      "kind": "qcm",
+      "choices": [
+        "pénurie",
+        "excédent",
+        "équilibre",
+        "monopole"
+      ],
+      "answer": "pénurie",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il manque des unités.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Pénurie.",
+        "steps": [
+          "L’excédent est l’inverse."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_ses_marches",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Monopole",
+      "prompt": "Un monopole est…",
+      "kind": "qcm",
+      "choices": [
+        "un marché avec un seul offreur",
+        "un marché avec deux offreurs",
+        "une aide sociale",
+        "un type d’impôt"
+      ],
+      "answer": "un marché avec un seul offreur",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Mono signifie un seul.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Un seul offreur.",
+        "steps": [
+          "Le pouvoir de marché y est important."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_ses_marches",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "L’offre vient…",
+      "choices": [
+        "des vendeurs",
+        "des acheteurs",
+        "de l’État seulement",
+        "des banques"
+      ],
+      "answerIndex": 0,
+      "correction": "Les offreurs proposent.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_marches"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "À l’équilibre…",
+      "choices": [
+        "offre = demande",
+        "offre > demande",
+        "demande > offre",
+        "le prix est nul"
+      ],
+      "answerIndex": 0,
+      "correction": "Les quantités se rencontrent.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_marches"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Une hausse du prix tend à…",
+      "choices": [
+        "réduire la demande",
+        "augmenter la demande",
+        "supprimer l’offre",
+        "créer un monopole"
+      ],
+      "answerIndex": 0,
+      "correction": "Relation généralement négative.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_marches"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Le pouvoir de marché est…",
+      "choices": [
+        "la capacité à influencer le prix",
+        "le nombre de clients",
+        "une taxe",
+        "un stock"
+      ],
+      "answerIndex": 0,
+      "correction": "Il dépend du nombre de concurrents.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_marches"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Comprendre l’offre et la demande",
+        "successCriteria": [
+          "Mobiliser « Comprendre l’offre et la demande » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Lire un équilibre",
+        "successCriteria": [
+          "Mobiliser « Lire un équilibre » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser la concurrence",
+        "successCriteria": [
+          "Mobiliser « Analyser la concurrence » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SES-04"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_ses_marches"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_ses_marches",
+          "label": "Marchés et prix",
+          "prerequisiteIds": [
+            "c_ses_entreprises",
+            "c_ses_prix"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SES",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Marché",
+          "back": "offre + demande"
+        },
+        {
+          "id": "FC-2",
+          "front": "Équilibre",
+          "back": "offre = demande"
+        },
+        {
+          "id": "FC-3",
+          "front": "Pénurie",
+          "back": "demande > offre"
+        },
+        {
+          "id": "FC-4",
+          "front": "Monopole",
+          "back": "un seul offreur"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

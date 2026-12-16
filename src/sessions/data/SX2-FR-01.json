@@ -1,0 +1,929 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-FR-01",
+  "slug": "commentaire-de-texte-methode",
+  "title": "Le commentaire de texte : analyser, organiser, rédiger",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "fr",
+    "label": "Français",
+    "short": "Français",
+    "color": "#792EF0"
+  },
+  "chapter": {
+    "id": "sx2-fr-commentaire",
+    "title": "Méthode du commentaire",
+    "domain": "Lecture et écriture",
+    "order": 1
+  },
+  "order": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "validee",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer observation, analyse et interprétation d’un texte.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Repérer des procédés de style et formuler leur effet.",
+      "level": "analyser"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Construire deux ou trois axes de lecture reliés à une problématique.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Rédiger une introduction et un paragraphe d’analyse cité.",
+      "level": "maitriser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Lire un texte narratif et repérer les personnages",
+      "conceptId": "c_lecture_narrative",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Lire un texte narratif et repérer les personnages » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Reconnaître les figures de style usuelles",
+      "conceptId": "c_figures_style",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Reconnaître les figures de style usuelles » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-3",
+      "label": "Rédiger un paragraphe argumenté",
+      "conceptId": "c_paragraphe_argumente",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Rédiger un paragraphe argumenté » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Repérer et nommer des procédés",
+      "short": "Repérage",
+      "domain": "Français"
+    },
+    {
+      "id": "C2",
+      "label": "Interpréter un effet de style",
+      "short": "Interprétation",
+      "domain": "Français"
+    },
+    {
+      "id": "C3",
+      "label": "Organiser un commentaire",
+      "short": "Organisation",
+      "domain": "Français"
+    },
+    {
+      "id": "C4",
+      "label": "Rédiger une analyse citée",
+      "short": "Rédaction",
+      "domain": "Français"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Ce que l’on attend vraiment",
+      "text": "Un commentaire ne raconte pas le texte et ne se contente pas d’une liste de procédés. Il montre comment des choix d’écriture produisent du sens. Chaque remarque doit relier une observation précise à une interprétation."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "La démarche en cinq temps",
+      "items": [
+        "Lire le texte deux fois : une fois pour comprendre, une fois pour repérer.",
+        "Noter les procédés avec leur citation exacte et leur ligne.",
+        "Formuler une problématique qui interroge l’ensemble du texte.",
+        "Regrouper les remarques en deux ou trois axes.",
+        "Rédiger introduction, développement et conclusion."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "paragraph",
+      "title": "La chaîne d’analyse",
+      "text": "Une remarque solide suit toujours la même chaîne : je nomme le procédé, je cite précisément, je décris son sens littéral, puis j’explique l’effet produit et l’idée que cela sert. Par exemple : la comparaison « comme des applaudissements » transforme un bruit quotidien en scène de spectacle ; elle donne à la rue une énergie joyeuse."
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Micro-texte original pour l’entraînement",
+      "text": "La ville s’éveillait lentement. Les volets claquaient comme des applaudissements pressés, et le pain chaud répandait son odeur jusqu’au trottoir. Dans la lumière blanche du matin, chaque passant semblait porter une histoire invisible.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Commentaire de texte",
+      "text": "Exercice argumenté qui analyse les choix d’écriture d’un texte pour construire une interprétation."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Axe de lecture",
+      "text": "Partie du commentaire qui regroupe des remarques autour d’une idée commune."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Procédé",
+      "text": "Choix d’écriture repérable : figure de style, rythme, ponctuation, point de vue, champ lexical."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Citation",
+      "text": "Passage exact du texte, placé entre guillemets et accompagné d’une référence de ligne."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Problématique",
+      "text": "Question qui oriente l’analyse et à laquelle le commentaire répond."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Citer",
+      "expression": "« citation courte » (l. 3)",
+      "latex": "Guillemets + ligne"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Analyser",
+      "expression": "Procédé + citation + effet + interprétation",
+      "latex": "La chaîne d’analyse"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Annoncer un plan",
+      "expression": "Dans un premier temps… puis… enfin…",
+      "latex": "Connecteurs de progression"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Paragraphe",
+      "expression": "Idée → citation → analyse → lien avec la problématique",
+      "latex": "Structure du paragraphe"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Analyser une comparaison",
+      "statement": "Dans le micro-texte, analyse « Les volets claquaient comme des applaudissements pressés ».",
+      "steps": [
+        {
+          "text": "On identifie une comparaison construite avec l’outil « comme »."
+        },
+        {
+          "text": "On cite exactement et on précise la ligne."
+        },
+        {
+          "text": "On interprète : le bruit quotidien devient une scène joyeuse ; la ville semble accueillir le jour."
+        }
+      ],
+      "answer": "La comparaison « comme des applaudissements pressés » prête au bruit des volets une dimension de spectacle et communique l’énergie du réveil urbain.",
+      "pitfall": "Dire seulement « c’est une comparaison » ne constitue pas une analyse : il faut expliquer l’effet."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Transformer une observation en axe",
+      "statement": "Plusieurs remarques portent sur les sensations : odeur du pain, lumière blanche, bruits. Comment les regrouper ?",
+      "steps": [
+        {
+          "text": "On repère le point commun : les cinq sens sont sollicités."
+        },
+        {
+          "text": "On formule une idée : le texte fait du réveil une expérience sensorielle collective."
+        },
+        {
+          "text": "On en fait un axe : « Une ville qui s’éveille par les sens »."
+        }
+      ],
+      "answer": "Axe possible : « Un réveil saisi par les sensations »."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "La méthode du commentaire",
+      "caption": "Chaque étape prépare la suivante ; la problématique reste le fil conducteur.",
+      "alt": "Cycle en cinq étapes : lire, repérer, problématiser, organiser, rédiger.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Lire et comprendre"
+        },
+        {
+          "id": "S-2",
+          "label": "Repérer les procédés"
+        },
+        {
+          "id": "S-3",
+          "label": "Formuler une problématique"
+        },
+        {
+          "id": "S-4",
+          "label": "Organiser les axes"
+        },
+        {
+          "id": "S-5",
+          "label": "Rédiger et relire"
+        }
+      ]
+    },
+    {
+      "id": "D-2",
+      "kind": "concept-map",
+      "title": "Les constituants d’un paragraphe",
+      "caption": "Un paragraphe de commentaire relie une idée, une preuve textuelle et une interprétation.",
+      "alt": "Carte conceptuelle reliant idée, citation, procédé, effet et interprétation.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Idée directrice"
+        },
+        {
+          "id": "N-2",
+          "label": "Citation exacte"
+        },
+        {
+          "id": "N-3",
+          "label": "Procédé nommé"
+        },
+        {
+          "id": "N-4",
+          "label": "Effet produit"
+        },
+        {
+          "id": "N-5",
+          "label": "Interprétation"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-2",
+          "label": "preuve",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-3",
+          "label": "observation",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-4",
+          "label": "analyse",
+          "id": "E-3"
+        },
+        {
+          "from": "N-4",
+          "to": "N-5",
+          "label": "sens",
+          "id": "E-4"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Analyser une comparaison »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Dans le micro-texte, analyse « Les volets claquaient comme des applaudissements pressés »."
+        },
+        {
+          "id": "MS-2",
+          "label": "On identifie une comparaison construite avec l’outil « comme »."
+        },
+        {
+          "id": "MS-3",
+          "label": "On cite exactement et on précise la ligne."
+        },
+        {
+          "id": "MS-4",
+          "label": "On interprète : le bruit quotidien devient une scène joyeuse ; la ville semble accueillir le jour."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : La comparaison « comme des applaudissements pressés » prête au bruit des volets une dimension de spectacle et communique l’énergie du réveil urbain."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Nommer un procédé",
+      "prompt": "Dans « Les volets claquaient comme des applaudissements pressés », quel procédé est utilisé ?",
+      "kind": "qcm",
+      "choices": [
+        "Une comparaison",
+        "Une métaphore",
+        "Une anaphore",
+        "Une hyperbole"
+      ],
+      "answer": "Une comparaison",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Cherche un outil de comparaison.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Le mot « comme » est présent.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Il s’agit d’une comparaison.",
+        "steps": [
+          "Le rapprochement est explicite grâce à l’outil « comme ».",
+          "Une métaphore serait directe, sans outil de comparaison."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_commentaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Distinguer observation et interprétation",
+      "prompt": "Laquelle de ces phrases est une interprétation et non une simple observation ?",
+      "kind": "qcm",
+      "choices": [
+        "Le texte compare les volets à des applaudissements.",
+        "La ville semble accueillir le jour comme un spectacle.",
+        "Le mot « comme » est présent.",
+        "Le texte comporte trois phrases."
+      ],
+      "answer": "La ville semble accueillir le jour comme un spectacle.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Une observation décrit ce qui est visible.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Une interprétation propose un sens.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "L’interprétation propose un sens ; les autres phrases décrivent le texte.",
+        "steps": [
+          "Les trois autres réponses constatent un fait repérable.",
+          "La deuxième réponse relie le procédé à une signification."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_commentaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Ordonner la méthode",
+      "prompt": "Quelle étape vient immédiatement après le repérage des procédés ?",
+      "kind": "qcm",
+      "choices": [
+        "Formuler une problématique",
+        "Rédiger la conclusion",
+        "Apprendre le texte par cœur",
+        "Recopier le texte"
+      ],
+      "answer": "Formuler une problématique",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La problématique oriente les axes.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "On ne peut pas organiser sans question directrice.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Après le repérage, on formule une problématique.",
+        "steps": [
+          "Les remarques sont ensuite regroupées en axes qui répondent à cette question.",
+          "La rédaction vient après l’organisation."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C3",
+      "conceptId": "c_commentaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Choisir une citation correcte",
+      "prompt": "Quelle citation est correctement présentée ?",
+      "kind": "qcm",
+      "choices": [
+        "« comme des applaudissements pressés » (l. 1)",
+        "comme des applaudissements (l. 1)",
+        "« Les volets claquaient » sans référence",
+        "ligne 1 : applaudissements"
+      ],
+      "answer": "« comme des applaudissements pressés » (l. 1)",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il faut des guillemets et une référence.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "La citation doit être exacte et courte.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "La citation correcte est exacte, entre guillemets et référencée.",
+        "steps": [
+          "On cite un groupe de mots significatif.",
+          "On ajoute la ligne entre parenthèses."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C4",
+      "conceptId": "c_commentaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-5",
+      "title": "Formuler un axe",
+      "prompt": "Quel titre d’axe est le plus pertinent pour le micro-texte ?",
+      "kind": "qcm",
+      "choices": [
+        "Un réveil urbain saisi par les sens",
+        "Le pain",
+        "Il y a des volets",
+        "Analyse du texte"
+      ],
+      "answer": "Un réveil urbain saisi par les sens",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Un axe doit formuler une idée, pas un simple thème.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Le texte multiplie les sensations.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "L’axe thématique doit être une idée interprétative.",
+        "steps": [
+          "« Le pain » est un thème trop étroit.",
+          "L’axe proposé relie plusieurs remarques et annonce une interprétation."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_commentaire",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-6",
+      "title": "Rédiger une interprétation",
+      "prompt": "Quelle phrase analyse correctement la citation « le pain chaud répandait son odeur jusqu’au trottoir » ?",
+      "kind": "qcm",
+      "choices": [
+        "Le pain chaud est une nourriture.",
+        "L’odeur qui gagne le trottoir fait du réveil une expérience collective et accueillante.",
+        "Il y a le mot odeur.",
+        "Le texte parle de boulangerie."
+      ],
+      "answer": "L’odeur qui gagne le trottoir fait du réveil une expérience collective et accueillante.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Cherche la phrase qui explique un effet.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Le verbe « répandait » suggère une diffusion.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "L’analyse relie le verbe de diffusion à une atmosphère collective.",
+        "steps": [
+          "« Répandait » indique une expansion.",
+          "L’odeur dépasse l’espace privé et gagne la rue.",
+          "Le réveil devient une expérience partagée."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 4,
+      "competencyId": "C4",
+      "conceptId": "c_commentaire",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Un commentaire de texte doit d’abord…",
+      "choices": [
+        "analyser les choix d’écriture",
+        "raconter l’histoire",
+        "recopier le texte",
+        "donner la biographie complète de l’auteur"
+      ],
+      "answerIndex": 0,
+      "correction": "Le commentaire analyse la manière dont le texte produit du sens.",
+      "competencyId": "C1",
+      "conceptId": "c_commentaire"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Une citation doit être…",
+      "choices": [
+        "exacte et référencée",
+        "paraphrasée",
+        "le plus longue possible",
+        "sans guillemets"
+      ],
+      "answerIndex": 0,
+      "correction": "Exactitude et référence permettent de vérifier l’analyse.",
+      "competencyId": "C1",
+      "conceptId": "c_commentaire"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Une problématique est…",
+      "choices": [
+        "une question qui oriente l’analyse",
+        "un résumé du texte",
+        "le titre de l’œuvre",
+        "une figure de style"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle donne une direction au commentaire.",
+      "competencyId": "C1",
+      "conceptId": "c_commentaire"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Dans « comme des applaudissements », le mot « comme » introduit…",
+      "choices": [
+        "une comparaison",
+        "une métaphore",
+        "une personnification",
+        "une antithèse"
+      ],
+      "answerIndex": 0,
+      "correction": "C’est un outil de comparaison explicite.",
+      "competencyId": "C1",
+      "conceptId": "c_commentaire"
+    },
+    {
+      "id": "Q-5",
+      "prompt": "Un paragraphe de commentaire progresse par…",
+      "choices": [
+        "idée, citation, analyse",
+        "citation, citation, citation",
+        "résumé, morale, conclusion",
+        "liste de figures"
+      ],
+      "answerIndex": 0,
+      "correction": "L’idée est prouvée par une citation puis interprétée.",
+      "competencyId": "C1",
+      "conceptId": "c_commentaire"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Repérer et nommer des procédés",
+        "successCriteria": [
+          "Nommer un procédé avec le terme exact.",
+          "Citer le texte entre guillemets avec la ligne."
+        ],
+        "ifFragile": "Revois la fiche « figures de style » puis entraîne-toi à nommer le procédé avant d’expliquer son effet."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Interpréter un effet de style",
+        "successCriteria": [
+          "Relier un procédé à un effet précis.",
+          "Éviter le commentaire vague du type « cela fait beau »."
+        ],
+        "ifFragile": "Utilise la chaîne : procédé → sens littéral → effet produit sur le lecteur → idée défendue."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Organiser un commentaire",
+        "successCriteria": [
+          "Formuler une problématique.",
+          "Regrouper les remarques en axes cohérents."
+        ],
+        "ifFragile": "Classe tes remarques en deux colonnes : ce que le texte montre, puis ce que cela signifie. Regroupe ensuite les idées proches."
+      },
+      {
+        "competencyId": "C4",
+        "label": "Rédiger une analyse citée",
+        "successCriteria": [
+          "Insérer une citation courte et exacte.",
+          "Commenter la citation au lieu de la paraphraser."
+        ],
+        "ifFragile": "Écris un paragraphe en trois temps : idée, citation, analyse de la citation."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-FR-02"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_commentaire"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_commentaire",
+          "label": "Méthode du commentaire de texte",
+          "prerequisiteIds": [
+            "c_lecture_narrative",
+            "c_figures_style",
+            "c_paragraphe_argumente"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Français",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Chaîne d’analyse",
+          "back": "Procédé → citation → effet → interprétation"
+        },
+        {
+          "id": "FC-2",
+          "front": "Citation correcte",
+          "back": "« extrait exact » (l. X)"
+        },
+        {
+          "id": "FC-3",
+          "front": "Rôle de la problématique",
+          "back": "orienter les axes du commentaire"
+        },
+        {
+          "id": "FC-4",
+          "front": "Paragraphe",
+          "back": "idée → citation → analyse → lien"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "validee",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées",
+      "relecture éditoriale des formulations et des corrigés"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé et relecture éditoriale",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance prioritaire : structure, calculs, corrigés, schémas et intégrations vérifiés. Contenu original, sans source externe non vérifiée."
+  }
+}

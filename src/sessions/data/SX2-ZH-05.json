@@ -1,0 +1,737 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-ZH-05",
+  "slug": "heure-emploi-du-temps",
+  "title": "L’heure et l’emploi du temps",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "zh",
+    "label": "Chinois LV2",
+    "short": "Chinois",
+    "color": "#B23A48"
+  },
+  "chapter": {
+    "id": "sx2-zh-heure",
+    "title": "Temps et quotidien",
+    "domain": "Communication",
+    "order": 5
+  },
+  "order": 5,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Demander et dire l’heure.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Utiliser les moments de la journée.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Nommer les jours de la semaine.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Décrire un emploi du temps simple.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Nombres",
+      "conceptId": "c_nombres",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Nombres » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Verbes simples",
+      "conceptId": "c_zh_verbes",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Verbes simples » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Dire l’heure",
+      "short": "Dire l’heure",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C2",
+      "label": "Situer dans la journée",
+      "short": "Situer dans la journée",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C3",
+      "label": "Décrire une activité",
+      "short": "Décrire une activité",
+      "domain": "Chinois LV2"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Demander l’heure",
+      "text": "现在几点？(xiànzài jǐ diǎn?) signifie « Quelle heure est-il maintenant ? ». On répond avec le nombre + 点 (diǎn) : 三点 = 3 heures. 半 (bàn) signifie « et demie » : 三点半 = 3 h 30."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "La journée et la semaine",
+      "items": [
+        "早上 zǎoshang = le matin ; 上午 shàngwǔ = la matinée ; 下午 xiàwǔ = l’après-midi ; 晚上 wǎnshang = le soir.",
+        "星期一 xīngqīyī = lundi ; 星期二 = mardi, etc.",
+        "Les jours se forment avec 星期 + numéro.",
+        "Pour dire « je fais… à … », on place le complément de temps avant le verbe : 我下午三点学习 (j’étudie à 15 h)."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "L’ordre du temps",
+      "text": "En chinois, le complément de temps se place souvent avant le verbe, du plus général au plus précis : 我明天下午三点上课 (j’ai cours demain à 15 h).",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "几点",
+      "text": "Quelle heure ? : question posée avec 几点."
+    },
+    {
+      "id": "DEF-2",
+      "term": "点",
+      "text": "Heure : unité de temps, 点 (diǎn)."
+    },
+    {
+      "id": "DEF-3",
+      "term": "半",
+      "text": "Demi, et demie."
+    },
+    {
+      "id": "DEF-4",
+      "term": "星期",
+      "text": "Semaine, utilisé pour les jours."
+    },
+    {
+      "id": "DEF-5",
+      "term": "下午",
+      "text": "L’après-midi : 下午 (xiàwǔ)."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Heure",
+      "expression": "nombre + 点 + (半)",
+      "latex": "三点半 = 3 h 30"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Jour",
+      "expression": "星期 + chiffre",
+      "latex": "星期一 = lundi"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Ordre",
+      "expression": "temps + sujet + verbe",
+      "latex": "我下午三点学习"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Dire l’heure",
+      "statement": "Comment dit-on « 3 h 30 » ?",
+      "steps": [
+        {
+          "text": "3 = 三."
+        },
+        {
+          "text": "Heure = 点."
+        },
+        {
+          "text": "Et demie = 半."
+        },
+        {
+          "text": "三点半."
+        }
+      ],
+      "answer": "三点半 (sān diǎn bàn)."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Situer une activité",
+      "statement": "Dire « J’étudie le soir ».",
+      "steps": [
+        {
+          "text": "我 = je."
+        },
+        {
+          "text": "晚上 = le soir."
+        },
+        {
+          "text": "学习 = étudier."
+        },
+        {
+          "text": "我晚上学习."
+        }
+      ],
+      "answer": "我晚上学习 (wǒ wǎnshang xuéxí)."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "timeline",
+      "title": "Une journée en chinois",
+      "caption": "Les moments de la journée se placent avant le verbe.",
+      "alt": "Frise : matin, après-midi, soir, avec les termes chinois.",
+      "events": [
+        {
+          "id": "T-1",
+          "date": "早上",
+          "label": "zǎoshang",
+          "detail": "matin"
+        },
+        {
+          "id": "T-2",
+          "date": "上午",
+          "label": "shàngwǔ",
+          "detail": "matinée"
+        },
+        {
+          "id": "T-3",
+          "date": "下午",
+          "label": "xiàwǔ",
+          "detail": "après-midi"
+        },
+        {
+          "id": "T-4",
+          "date": "晚上",
+          "label": "wǎnshang",
+          "detail": "soir"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Dire l’heure »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Comment dit-on « 3 h 30 » ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "3 = 三."
+        },
+        {
+          "id": "MS-3",
+          "label": "Heure = 点."
+        },
+        {
+          "id": "MS-4",
+          "label": "Et demie = 半."
+        },
+        {
+          "id": "MS-5",
+          "label": "三点半."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : 三点半 (sān diǎn bàn)."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Demander l’heure",
+      "prompt": "Comment demande-t-on « Quelle heure est-il ? » ?",
+      "kind": "qcm",
+      "choices": [
+        "现在几点？",
+        "你叫什么？",
+        "你是哪国人？",
+        "今天几号？"
+      ],
+      "answer": "现在几点？",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "现在 = maintenant ; 几点 = quelle heure.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "现在几点？",
+        "steps": [
+          "On peut ajouter 现在 pour préciser « maintenant »."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_heure",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Heure et demie",
+      "prompt": "Comment dit-on « 3 h 30 » ?",
+      "kind": "qcm",
+      "choices": [
+        "三点半",
+        "三点",
+        "三半",
+        "半小时"
+      ],
+      "answer": "三点半",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "半 signifie et demie.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Trois heures et demie se disent 三点半.",
+        "steps": [
+          "三 = 3 ; 点 = heure ; 半 = demie."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_heure",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Jour de la semaine",
+      "prompt": "Comment dit-on « lundi » ?",
+      "kind": "qcm",
+      "choices": [
+        "星期一",
+        "一月",
+        "一点",
+        "早上"
+      ],
+      "answer": "星期一",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les jours utilisent 星期.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "星期一 (xīngqīyī).",
+        "steps": [
+          "星期 + 1."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_heure",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Ordre de la phrase",
+      "prompt": "Quelle phrase signifie « J’étudie le soir » ?",
+      "kind": "qcm",
+      "choices": [
+        "我晚上学习",
+        "我学习晚上",
+        "晚上我学习吗",
+        "学习我晚上"
+      ],
+      "answer": "我晚上学习",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le complément de temps précède le verbe.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "我晚上学习.",
+        "steps": [
+          "Sujet + temps + verbe."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_heure",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "几点 signifie…",
+      "choices": [
+        "quelle heure",
+        "quel jour",
+        "quel âge",
+        "combien"
+      ],
+      "answerIndex": 0,
+      "correction": "Question sur l’heure.",
+      "competencyId": "C1",
+      "conceptId": "c_heure"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "半 signifie…",
+      "choices": [
+        "demi",
+        "quart",
+        "matin",
+        "soir"
+      ],
+      "answerIndex": 0,
+      "correction": "Trois heures et demie = 三点半.",
+      "competencyId": "C1",
+      "conceptId": "c_heure"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le jour 星期三 correspond à…",
+      "choices": [
+        "mercredi",
+        "lundi",
+        "vendredi",
+        "dimanche"
+      ],
+      "answerIndex": 0,
+      "correction": "Trois = 三.",
+      "competencyId": "C1",
+      "conceptId": "c_heure"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Le complément de temps se place souvent…",
+      "choices": [
+        "avant le verbe",
+        "après le verbe",
+        "après le sujet seulement",
+        "en fin de phrase toujours"
+      ],
+      "answerIndex": 0,
+      "correction": "La phrase correcte est 我下午三点学习.",
+      "competencyId": "C1",
+      "conceptId": "c_heure"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Dire l’heure",
+        "successCriteria": [
+          "Mobiliser « Dire l’heure » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Situer dans la journée",
+        "successCriteria": [
+          "Mobiliser « Situer dans la journée » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Décrire une activité",
+        "successCriteria": [
+          "Mobiliser « Décrire une activité » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-ZH-06"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_heure"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_heure",
+          "label": "Heure et emploi du temps",
+          "prerequisiteIds": [
+            "c_nombres",
+            "c_zh_verbes"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Chinois",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "几点",
+          "back": "quelle heure"
+        },
+        {
+          "id": "FC-2",
+          "front": "三点半",
+          "back": "3 h 30"
+        },
+        {
+          "id": "FC-3",
+          "front": "星期一",
+          "back": "lundi"
+        },
+        {
+          "id": "FC-4",
+          "front": "下午",
+          "back": "après-midi"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

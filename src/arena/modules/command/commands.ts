@@ -14,7 +14,7 @@ import {
   FolderKanban,
   Globe2,
   Layers,
-
+  BookOpenCheck,
   Moon,
   Plus,
   Search,
@@ -55,7 +55,7 @@ export interface CommandDefinition {
 const MODULE_ICONS: Record<string, LucideIcon> = {
   brain: Brain, mastery: Activity, mistakes: AlertTriangle, briefing: Sun,
   projects: FolderKanban, command: Search, timeline: CalendarDays, math: SquareFunction,
-  languages: Layers, atlas: Globe2, code: Code2,
+  languages: Layers, atlas: Globe2, code: Code2, sessions: BookOpenCheck,
 };
 
 export const navigationCommands: CommandDefinition[] = MODULES.map((m) => ({

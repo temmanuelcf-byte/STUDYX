@@ -1,0 +1,707 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-MATH-06",
+  "slug": "suites-arithmetiques-geometriques",
+  "title": "Suites numériques : arithmétiques et géométriques",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "math",
+    "label": "Mathématiques",
+    "short": "Maths",
+    "color": "#43129A"
+  },
+  "chapter": {
+    "id": "sx2-math-suites",
+    "title": "Suites numériques",
+    "domain": "Algèbre",
+    "order": 6
+  },
+  "order": 6,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Reconnaître une suite arithmétique ou géométrique.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Calculer un terme à partir de la raison.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Utiliser le terme général.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Calculer une somme simple.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Calcul littéral",
+      "conceptId": "c_calcul_litteral",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Calcul littéral » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Puissances",
+      "conceptId": "c_puissances",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Puissances » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Identifier la nature d’une suite",
+      "short": "Identifier la nature d’un…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C2",
+      "label": "Calculer un terme",
+      "short": "Calculer un terme",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C3",
+      "label": "Calculer une somme",
+      "short": "Calculer une somme",
+      "domain": "Mathématiques"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Deux modes de croissance",
+      "text": "Une suite arithmétique ajoute toujours la même raison r : uₙ₊₁ = uₙ + r. Une suite géométrique multiplie toujours par la même raison q : uₙ₊₁ = q × uₙ. Une suite arithmétique croît linéairement ; une suite géométrique croît exponentiellement lorsque q > 1."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Terme général",
+      "items": [
+        "Arithmétique : uₙ = u₀ + n r (ou uₙ = u₁ + (n − 1)r si le premier terme est u₁).",
+        "Géométrique : uₙ = u₀ × qⁿ.",
+        "La raison se calcule par différence (arithmétique) ou par quotient (géométrique)."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Vérifier avant d’appliquer",
+      "text": "Pour montrer qu’une suite est arithmétique, vérifie que uₙ₊₁ − uₙ est constant. Pour une suite géométrique, vérifie que uₙ₊₁/uₙ est constant et non nul.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Suite",
+      "text": "Fonction définie sur les entiers naturels (ou à partir d’un rang donné), qui associe un nombre uₙ à chaque rang n."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Suite arithmétique",
+      "text": "Suite telle que uₙ₊₁ = uₙ + r pour un réel r constant."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Suite géométrique",
+      "text": "Suite telle que uₙ₊₁ = q × uₙ pour un réel q constant."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Terme général arithmétique",
+      "expression": "uₙ = u₀ + n r",
+      "latex": "u_n=u_0+n r"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Terme général géométrique",
+      "expression": "uₙ = u₀ × qⁿ",
+      "latex": "u_n=u_0\\times q^n"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Somme arithmétique",
+      "expression": "1 + 2 + … + n = n(n + 1)/2",
+      "latex": "1+2+\\cdots+n=\\frac{n(n+1)}{2}"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Suite arithmétique",
+      "statement": "u₀ = 3 et r = 4. Calculer u₅.",
+      "steps": [
+        {
+          "text": "u₅ = u₀ + 5r."
+        },
+        {
+          "text": "= 3 + 5 × 4 = 23."
+        }
+      ],
+      "answer": "u₅ = 23."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Suite géométrique",
+      "statement": "v₀ = 2 et q = 3. Calculer v₄.",
+      "steps": [
+        {
+          "text": "v₄ = v₀ × q⁴."
+        },
+        {
+          "text": "= 2 × 81 = 162."
+        }
+      ],
+      "answer": "v₄ = 162."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Comparer deux suites",
+      "caption": "La suite arithmétique ajoute 3 ; la suite géométrique multiplie par 2.",
+      "alt": "Tableau comparant les premiers termes d’une suite arithmétique et d’une suite géométrique.",
+      "headers": [
+        "Rang n",
+        "Arithmétique +3",
+        "Géométrique ×2"
+      ],
+      "rows": [
+        [
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "4",
+          "2"
+        ],
+        [
+          "2",
+          "7",
+          "4"
+        ],
+        [
+          "3",
+          "10",
+          "8"
+        ],
+        [
+          "4",
+          "13",
+          "16"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Suite arithmétique »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : u₀ = 3 et r = 4. Calculer u₅."
+        },
+        {
+          "id": "MS-2",
+          "label": "u₅ = u₀ + 5r."
+        },
+        {
+          "id": "MS-3",
+          "label": "= 3 + 5 × 4 = 23."
+        },
+        {
+          "id": "MS-4",
+          "label": "Conclure : u₅ = 23."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Terme d’une suite arithmétique",
+      "prompt": "u₀ = 3 et r = 4. Calcule u₅.",
+      "kind": "calcul",
+      "answer": "23",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "uₙ = u₀ + n r.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "u₅ = 3 + 5 × 4.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "u₅ = 23.",
+        "steps": [
+          "u₅ = u₀ + 5r.",
+          "= 3 + 20 = 23."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C2",
+      "conceptId": "c_suites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Terme d’une suite géométrique",
+      "prompt": "v₀ = 2 et q = 3. Calcule v₄.",
+      "kind": "calcul",
+      "answer": "162",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "vₙ = v₀ × qⁿ.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "3⁴ = 81.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "v₄ = 162.",
+        "steps": [
+          "v₄ = 2 × 3⁴.",
+          "3⁴ = 81.",
+          "2 × 81 = 162."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_suites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Identifier une suite arithmétique",
+      "prompt": "La suite définie par uₙ = 5 − 2n est arithmétique. Quelle est sa raison r ?",
+      "kind": "calcul",
+      "answer": "-2",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Calcule uₙ₊₁ − uₙ.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "uₙ₊₁ = 5 − 2(n + 1).",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "r = −2.",
+        "steps": [
+          "uₙ₊₁ − uₙ = [5 − 2(n + 1)] − [5 − 2n].",
+          "= 5 − 2n − 2 − 5 + 2n = −2.",
+          "La différence est constante : r = −2."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 3,
+      "competencyId": "C1",
+      "conceptId": "c_suites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Somme des entiers",
+      "prompt": "Calcule 1 + 2 + … + 10.",
+      "kind": "calcul",
+      "answer": "55",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Utilise n(n + 1)/2 avec n = 10.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "10 × 11 = 110.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "La somme vaut 55.",
+        "steps": [
+          "1 + 2 + … + n = n(n + 1)/2.",
+          "Pour n = 10 : 10 × 11/2 = 55."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_suites",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Une suite arithmétique est définie par…",
+      "choices": [
+        "uₙ₊₁ = uₙ + r",
+        "uₙ₊₁ = uₙ × r",
+        "uₙ₊₁ = uₙ²",
+        "uₙ₊₁ = 2uₙ + 1"
+      ],
+      "answerIndex": 0,
+      "correction": "On ajoute toujours la même raison r.",
+      "competencyId": "C1",
+      "conceptId": "c_suites"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Si u₀ = 5 et q = 2, alors u₃ vaut…",
+      "choices": [
+        "40",
+        "11",
+        "10",
+        "25"
+      ],
+      "answerIndex": 0,
+      "correction": "u₃ = 5 × 2³ = 5 × 8 = 40.",
+      "competencyId": "C1",
+      "conceptId": "c_suites"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "La somme 1 + 2 + … + 8 vaut…",
+      "choices": [
+        "36",
+        "28",
+        "45",
+        "64"
+      ],
+      "answerIndex": 0,
+      "correction": "8 × 9/2 = 36.",
+      "competencyId": "C1",
+      "conceptId": "c_suites"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Une suite géométrique de raison 0,5 est…",
+      "choices": [
+        "décroissante si ses termes sont positifs",
+        "croissante",
+        "constante",
+        "toujours négative"
+      ],
+      "answerIndex": 0,
+      "correction": "Multiplier par 0,5 divise par 2 : les termes positifs diminuent.",
+      "competencyId": "C1",
+      "conceptId": "c_suites"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Identifier la nature d’une suite",
+        "successCriteria": [
+          "Mobiliser « Identifier la nature d’une suite » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Calculer un terme",
+        "successCriteria": [
+          "Mobiliser « Calculer un terme » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Calculer une somme",
+        "successCriteria": [
+          "Mobiliser « Calculer une somme » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-MATH-07"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_suites"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_suites",
+          "label": "Suites arithmétiques et géométriques",
+          "prerequisiteIds": [
+            "c_calcul_litteral",
+            "c_puissances"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Maths",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Suite arithmétique",
+          "back": "uₙ = u₀ + n r"
+        },
+        {
+          "id": "FC-2",
+          "front": "Suite géométrique",
+          "back": "uₙ = u₀ × qⁿ"
+        },
+        {
+          "id": "FC-3",
+          "front": "Somme 1+…+n",
+          "back": "n(n+1)/2"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

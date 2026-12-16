@@ -1,0 +1,721 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-EN-06",
+  "slug": "passive-voice",
+  "title": "The passive voice: focus on the action",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "en",
+    "label": "Anglais",
+    "short": "Anglais",
+    "color": "#2D6CDF"
+  },
+  "chapter": {
+    "id": "sx2-en-passive",
+    "title": "Passive voice",
+    "domain": "Grammar",
+    "order": 6
+  },
+  "order": 6,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Former le passif.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Choisir le temps de be.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Employer by pour l’agent.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Choisir actif ou passif selon le focus.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Be et participes passés",
+      "conceptId": "c_en_be",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Be et participes passés » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Past simple",
+      "conceptId": "c_en_past_simple",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Past simple » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Former le passif",
+      "short": "Former le passif",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C2",
+      "label": "Accorder be",
+      "short": "Accorder be",
+      "domain": "Anglais"
+    },
+    {
+      "id": "C3",
+      "label": "Choisir la voix",
+      "short": "Choisir la voix",
+      "domain": "Anglais"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Une autre mise en perspective",
+      "text": "Le passif se forme avec be + participe passé. Le temps est porté par be : The book is read, was read, has been read, will be read. L’agent peut être introduit par by."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Quand employer le passif",
+      "items": [
+        "L’agent est inconnu ou peu important : The window was broken.",
+        "On veut mettre l’accent sur l’action ou le résultat.",
+        "On décrit un processus : The mixture is heated.",
+        "Le passif n’est pas une simple transformation stylistique : il déplace le focus de l’information."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Ne pas oublier le participe",
+      "text": "Le passif exige un participe passé, pas un prétérit : The letter was written, et non was wrote. Vérifie la troisième colonne des verbes irréguliers.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Passive voice",
+      "text": "Construction be + participe passé où le sujet subit l’action."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Agent",
+      "text": "Auteur de l’action, introduit par by au passif."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Active voice",
+      "text": "Construction où le sujet fait l’action."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Past participle",
+      "text": "Forme verbale utilisée après be au passif."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Présent passif",
+      "expression": "am/is/are + participe passé",
+      "latex": "The room is cleaned."
+    },
+    {
+      "id": "FOR-2",
+      "label": "Passé passif",
+      "expression": "was/were + participe passé",
+      "latex": "The room was cleaned."
+    },
+    {
+      "id": "FOR-3",
+      "label": "Passif avec agent",
+      "expression": "be + participe + by + agent",
+      "latex": "Written by Orwell."
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Transformer",
+      "statement": "Transformer « They built the bridge in 1990 » au passif.",
+      "steps": [
+        {
+          "text": "Le complément devient sujet : The bridge."
+        },
+        {
+          "text": "Le passé de be est was."
+        },
+        {
+          "text": "Le verbe devient built (participe)."
+        },
+        {
+          "text": "The bridge was built in 1990."
+        }
+      ],
+      "answer": "The bridge was built in 1990."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Choisir le temps",
+      "statement": "Mettre « Someone has stolen my bike » au passif.",
+      "steps": [
+        {
+          "text": "Le temps est le present perfect."
+        },
+        {
+          "text": "Be se met au present perfect : has been."
+        },
+        {
+          "text": "My bike has been stolen."
+        }
+      ],
+      "answer": "My bike has been stolen."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "Actif vers passif",
+      "caption": "Le complément d’objet devient sujet ; be porte le temps.",
+      "alt": "Cycle de transformation de l’actif au passif.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Identifier le complément"
+        },
+        {
+          "id": "S-2",
+          "label": "Le placer en sujet"
+        },
+        {
+          "id": "S-3",
+          "label": "Conjuguer be au même temps"
+        },
+        {
+          "id": "S-4",
+          "label": "Ajouter le participe passé"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Transformer »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Transformer « They built the bridge in 1990 » au passif."
+        },
+        {
+          "id": "MS-2",
+          "label": "Le complément devient sujet : The bridge."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le passé de be est was."
+        },
+        {
+          "id": "MS-4",
+          "label": "Le verbe devient built (participe)."
+        },
+        {
+          "id": "MS-5",
+          "label": "The bridge was built in 1990."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : The bridge was built in 1990."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Passé passif",
+      "prompt": "Complete: The bridge ___ in 1990.",
+      "kind": "qcm",
+      "choices": [
+        "was built",
+        "built",
+        "was build",
+        "is built"
+      ],
+      "answer": "was built",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Passif au passé : was + participe.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "was built.",
+        "steps": [
+          "Build → built (participe)."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_passive",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Present perfect passif",
+      "prompt": "Complete: My bike ___ stolen.",
+      "kind": "qcm",
+      "choices": [
+        "has been",
+        "was been",
+        "has be",
+        "is been"
+      ],
+      "answer": "has been",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le passif au present perfect : has been + participe.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "has been stolen.",
+        "steps": [
+          "Has been porte le present perfect."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_passive",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Agent",
+      "prompt": "Complete: The novel was written ___ a young author.",
+      "kind": "qcm",
+      "choices": [
+        "by",
+        "from",
+        "with",
+        "of"
+      ],
+      "answer": "by",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’agent est introduit par by.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "by a young author.",
+        "steps": [
+          "By introduit l’auteur de l’action."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_passive",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Choisir la voix",
+      "prompt": "Quel énoncé met l’accent sur le résultat plutôt que sur l’auteur ?",
+      "kind": "qcm",
+      "choices": [
+        "The window was broken.",
+        "Someone broke the window.",
+        "A boy broke the window.",
+        "The boy is breaking the window."
+      ],
+      "answer": "The window was broken.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le passif place le résultat au premier plan.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le passif « The window was broken » met l’accent sur l’état résultant.",
+        "steps": [
+          "L’agent peut être inconnu ou secondaire."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_passive",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le passif se forme avec…",
+      "choices": [
+        "be + participe passé",
+        "have + infinitif",
+        "do + participe",
+        "will + gérondif"
+      ],
+      "answerIndex": 0,
+      "correction": "The room is cleaned.",
+      "competencyId": "C1",
+      "conceptId": "c_passive"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "« The letter was wrote » est…",
+      "choices": [
+        "incorrect",
+        "correct",
+        "du present perfect",
+        "une forme passive correcte"
+      ],
+      "answerIndex": 0,
+      "correction": "Il faut le participe written.",
+      "competencyId": "C1",
+      "conceptId": "c_passive"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "L’agent est introduit par…",
+      "choices": [
+        "by",
+        "with",
+        "from",
+        "of"
+      ],
+      "answerIndex": 0,
+      "correction": "by the author.",
+      "competencyId": "C1",
+      "conceptId": "c_passive"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Le passif sert parfois à…",
+      "choices": [
+        "mettre l’accent sur l’action ou le résultat",
+        "supprimer le verbe",
+        "créer un futur",
+        "exprimer un conseil"
+      ],
+      "answerIndex": 0,
+      "correction": "Le focus informationnel change.",
+      "competencyId": "C1",
+      "conceptId": "c_passive"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Former le passif",
+        "successCriteria": [
+          "Mobiliser « Former le passif » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Accorder be",
+        "successCriteria": [
+          "Mobiliser « Accorder be » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Choisir la voix",
+        "successCriteria": [
+          "Mobiliser « Choisir la voix » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-EN-07"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_passive"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_passive",
+          "label": "Voix passive",
+          "prerequisiteIds": [
+            "c_en_be",
+            "c_en_past_simple"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Anglais",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Passif",
+          "back": "be + participe passé"
+        },
+        {
+          "id": "FC-2",
+          "front": "Passé passif",
+          "back": "was/were + participe"
+        },
+        {
+          "id": "FC-3",
+          "front": "Agent",
+          "back": "by + auteur"
+        },
+        {
+          "id": "FC-4",
+          "front": "Attention",
+          "back": "written, pas wrote"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

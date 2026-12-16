@@ -8,6 +8,7 @@ import {
   Activity,
   AlertTriangle,
   BookOpen,
+  BookOpenCheck,
   Brain,
   CalendarDays,
   Code2,
@@ -122,6 +123,14 @@ export const MODULES: ModuleDefinition[] = [
       'Éditeur multi-fichiers, Python via Pyodide dans un Web Worker, prévisualisation HTML/CSS/JS isolée, exercices corrigés.',
     route: '/code', icon: Code2, phase: 4, group: 'Outils', enabledByDefault: true,
     requiresBrowser: ['Pyodide (téléchargement unique, optionnel)', 'CodeMirror'],
+  },
+  {
+    id: 'sessions', number: '13', name: 'STUDYX Sessions', short: 'Sessions',
+    tagline: 'Une séance, un parcours complet.',
+    description:
+      'Cent séances déclaratives pour la seconde : cours, définitions, schémas, laboratoires interactifs, exercices progressifs, quiz, indices et bilan par compétence.',
+    route: '/sessions', icon: BookOpenCheck, phase: 4, group: 'Outils', enabledByDefault: true,
+    requiresBrowser: ['JSON déclaratif', 'React'],
   },
 ];
 

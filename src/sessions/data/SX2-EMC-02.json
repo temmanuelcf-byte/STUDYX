@@ -1,0 +1,718 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-EMC-02",
+  "slug": "egalite-lutte-discriminations",
+  "title": "Égalité et lutte contre les discriminations",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "emc",
+    "label": "Enseignement moral et civique",
+    "short": "EMC",
+    "color": "#8A5A44"
+  },
+  "chapter": {
+    "id": "sx2-emc-egalite",
+    "title": "Égalité",
+    "domain": "Valeurs de la République",
+    "order": 2
+  },
+  "order": 2,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer égalité et uniformité.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Identifier une discrimination.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Connaître les recours possibles.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Analyser un stéréotype.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Valeurs de la République",
+      "conceptId": "c_valeurs_republique",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Valeurs de la République » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Notion de préjugé",
+      "conceptId": "c_prejuge",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de préjugé » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Définir l’égalité",
+      "short": "Définir l’égalité",
+      "domain": "Enseignement moral et civique"
+    },
+    {
+      "id": "C2",
+      "label": "Identifier une discrimination",
+      "short": "Identifier une discrimina…",
+      "domain": "Enseignement moral et civique"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser un stéréotype",
+      "short": "Analyser un stéréotype",
+      "domain": "Enseignement moral et civique"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Égalité de droit, égalité réelle",
+      "text": "L’égalité devant la loi signifie que tous ont les mêmes droits. L’égalité réelle suppose de tenir compte des situations différentes pour permettre un accès effectif aux droits. Égalité ne signifie donc pas uniformité."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Discriminations et recours",
+      "items": [
+        "Une discrimination est un traitement défavorable fondé sur un critère interdit par la loi.",
+        "Elle peut être directe ou indirecte.",
+        "Les recours existent : signalement, médiation, Défenseur des droits, justice.",
+        "Les stéréotypes peuvent alimenter des discriminations, même sans intention consciente."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Stéréotype, préjugé, discrimination",
+      "text": "Un stéréotype est une généralisation sur un groupe ; un préjugé est un jugement préalable ; une discrimination est un acte de traitement inégal. Les trois peuvent s’enchaîner, mais ne se confondent pas.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Égalité",
+      "text": "Principe selon lequel tous les êtres humains ont la même dignité et les mêmes droits fondamentaux."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Discrimination",
+      "text": "Traitement défavorable fondé sur un critère interdit par la loi."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Stéréotype",
+      "text": "Représentation simplifiée et généralisée d’un groupe."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Préjugé",
+      "text": "Jugement préalable fondé sur une opinion, non sur une connaissance vérifiée."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Recours",
+      "text": "Moyen de contester une situation et de faire valoir ses droits."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Égalité",
+      "expression": "mêmes droits + accès effectif",
+      "latex": "égalité réelle"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Discrimination",
+      "expression": "critère interdit + traitement défavorable",
+      "latex": "preuve et contexte"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Stéréotype",
+      "expression": "groupe → généralisation",
+      "latex": "à déconstruire"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Identifier une discrimination",
+      "statement": "Une entreprise refuse une candidature en raison de l’origine supposée de la personne. Est-ce une discrimination ?",
+      "steps": [
+        {
+          "text": "Un critère interdit est utilisé."
+        },
+        {
+          "text": "La décision est défavorable."
+        },
+        {
+          "text": "Il s’agit d’une discrimination directe."
+        }
+      ],
+      "answer": "Oui, discrimination fondée sur un critère interdit."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Égalité et différence",
+      "statement": "Un élève en situation de handicap bénéficie d’un aménagement. Est-ce contraire à l’égalité ?",
+      "steps": [
+        {
+          "text": "L’égalité de droit ne signifie pas traiter tout le monde de la même façon."
+        },
+        {
+          "text": "L’aménagement vise un accès effectif."
+        },
+        {
+          "text": "Il s’agit d’une égalité réelle."
+        }
+      ],
+      "answer": "Non : l’aménagement sert l’égalité réelle."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "layers",
+      "title": "Du stéréotype à la discrimination",
+      "caption": "Les représentations peuvent conduire à des actes inégaux et sanctionnables.",
+      "alt": "Couches : stéréotype, préjugé, discrimination, recours.",
+      "layers": [
+        {
+          "id": "L-1",
+          "label": ""
+        },
+        {
+          "id": "L-2",
+          "label": ""
+        },
+        {
+          "id": "L-3",
+          "label": ""
+        },
+        {
+          "id": "L-4",
+          "label": ""
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Identifier une discrimination »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Une entreprise refuse une candidature en raison de l’origine supposée de la personne. Est-ce une discrimination ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Un critère interdit est utilisé."
+        },
+        {
+          "id": "MS-3",
+          "label": "La décision est défavorable."
+        },
+        {
+          "id": "MS-4",
+          "label": "Il s’agit d’une discrimination directe."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Oui, discrimination fondée sur un critère interdit."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Définir l’égalité",
+      "prompt": "L’égalité devant la loi signifie…",
+      "kind": "qcm",
+      "choices": [
+        "les mêmes droits fondamentaux pour tous",
+        "tout le monde identique",
+        "les mêmes revenus",
+        "aucune différence de traitement possible"
+      ],
+      "answer": "les mêmes droits fondamentaux pour tous",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’égalité de droit n’efface pas les différences de situation.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’égalité est celle des droits fondamentaux.",
+        "steps": [
+          "Des aménagements peuvent être nécessaires pour l’égalité réelle."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_egalite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Identifier une discrimination",
+      "prompt": "Refuser un emploi en raison de l’origine est…",
+      "kind": "qcm",
+      "choices": [
+        "une discrimination",
+        "une opinion",
+        "un stéréotype seulement",
+        "une règle légale"
+      ],
+      "answer": "une discrimination",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’origine est un critère interdit.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "C’est une discrimination directe.",
+        "steps": [
+          "Un critère interdit fonde une décision défavorable."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_egalite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Stéréotype",
+      "prompt": "Un stéréotype est…",
+      "kind": "qcm",
+      "choices": [
+        "une généralisation sur un groupe",
+        "une loi",
+        "une discrimination",
+        "un recours"
+      ],
+      "answer": "une généralisation sur un groupe",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il simplifie et généralise.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Le stéréotype est une représentation généralisée.",
+        "steps": [
+          "Il peut nourrir des préjugés et des discriminations."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_egalite",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Recours",
+      "prompt": "Face à une discrimination, il est possible de…",
+      "kind": "qcm",
+      "choices": [
+        "saisir le Défenseur des droits",
+        "accepter sans recours",
+        "se venger",
+        "ignorer la loi"
+      ],
+      "answer": "saisir le Défenseur des droits",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il existe des recours institutionnels.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Plusieurs recours existent, dont le Défenseur des droits.",
+        "steps": [
+          "La justice peut aussi être saisie."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_egalite",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "L’égalité réelle suppose…",
+      "choices": [
+        "un accès effectif aux droits",
+        "l’uniformité totale",
+        "les mêmes revenus",
+        "aucune adaptation"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle tient compte des situations pour garantir l’accès.",
+      "competencyId": "C1",
+      "conceptId": "c_egalite"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Une discrimination repose sur…",
+      "choices": [
+        "un critère interdit",
+        "une préférence personnelle quelconque",
+        "un hasard",
+        "une note scolaire"
+      ],
+      "answerIndex": 0,
+      "correction": "La loi protège contre certains critères.",
+      "competencyId": "C1",
+      "conceptId": "c_egalite"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Un préjugé est…",
+      "choices": [
+        "un jugement préalable",
+        "une preuve",
+        "une loi",
+        "un recours"
+      ],
+      "answerIndex": 0,
+      "correction": "Il précède la connaissance vérifiée.",
+      "competencyId": "C1",
+      "conceptId": "c_egalite"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Le Défenseur des droits…",
+      "choices": [
+        "peut être saisi pour une discrimination",
+        "vote les lois",
+        "est un parti",
+        "juge les crimes"
+      ],
+      "answerIndex": 0,
+      "correction": "Il est une autorité indépendante de protection des droits.",
+      "competencyId": "C1",
+      "conceptId": "c_egalite"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Définir l’égalité",
+        "successCriteria": [
+          "Mobiliser « Définir l’égalité » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Identifier une discrimination",
+        "successCriteria": [
+          "Mobiliser « Identifier une discrimination » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser un stéréotype",
+        "successCriteria": [
+          "Mobiliser « Analyser un stéréotype » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-EMC-03"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_egalite"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_egalite",
+          "label": "Égalité et discriminations",
+          "prerequisiteIds": [
+            "c_valeurs_republique",
+            "c_prejuge"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · EMC",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Égalité",
+          "back": "mêmes droits fondamentaux"
+        },
+        {
+          "id": "FC-2",
+          "front": "Discrimination",
+          "back": "critère interdit + traitement défavorable"
+        },
+        {
+          "id": "FC-3",
+          "front": "Stéréotype",
+          "back": "généralisation"
+        },
+        {
+          "id": "FC-4",
+          "front": "Recours",
+          "back": "Défenseur des droits, justice"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

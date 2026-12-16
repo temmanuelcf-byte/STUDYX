@@ -1,0 +1,708 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SES-02",
+  "slug": "entreprises-production-valeur-ajoutee",
+  "title": "Les entreprises : production, valeur ajoutée et profit",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "ses",
+    "label": "Sciences économiques et sociales",
+    "short": "SES",
+    "color": "#7A5A00"
+  },
+  "chapter": {
+    "id": "sx2-ses-entreprises",
+    "title": "Entreprises et production",
+    "domain": "Économie",
+    "order": 2
+  },
+  "order": 2,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer les facteurs de production.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Calculer une valeur ajoutée.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Distinguer chiffre d’affaires et profit.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Comprendre les choix de production.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Ménages et consommation",
+      "conceptId": "c_ses_menages",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Ménages et consommation » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Calcul de pourcentage",
+      "conceptId": "c_ses_pourcentage",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Calcul de pourcentage » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Définir la production",
+      "short": "Définir la production",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C2",
+      "label": "Calculer la valeur ajoutée",
+      "short": "Calculer la valeur ajoutée",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C3",
+      "label": "Analyser le profit",
+      "short": "Analyser le profit",
+      "domain": "Sciences économiques et sociales"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Produire, c’est transformer",
+      "text": "Une entreprise combine des facteurs de production — travail, capital, parfois ressources naturelles — pour produire des biens ou des services destinés à être vendus."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Valeur ajoutée et profit",
+      "items": [
+        "La valeur ajoutée mesure la richesse créée par l’entreprise : production − consommations intermédiaires.",
+        "Les consommations intermédiaires sont des biens ou services détruits ou transformés pendant la production.",
+        "Le chiffre d’affaires est le total des ventes.",
+        "Le profit (ou bénéfice) = chiffre d’affaires − coûts totaux.",
+        "Une entreprise peut avoir un chiffre d’affaires élevé et un faible profit si ses coûts sont importants."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Chiffre d’affaires n’est pas profit",
+      "text": "Le chiffre d’affaires mesure les ventes ; le profit mesure ce qui reste après avoir payé les coûts. Un CA de 100 000 € ne signifie pas que l’entreprise gagne 100 000 €.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Facteur de production",
+      "text": "Ressource mobilisée pour produire : travail, capital."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Consommation intermédiaire",
+      "text": "Bien ou service utilisé et transformé dans la production."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Valeur ajoutée",
+      "text": "Production − consommations intermédiaires."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Chiffre d’affaires",
+      "text": "Total des ventes réalisées."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Profit",
+      "text": "Chiffre d’affaires − coûts totaux."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Valeur ajoutée",
+      "expression": "production − consommations intermédiaires",
+      "latex": "VA"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Profit",
+      "expression": "chiffre d’affaires − coûts totaux",
+      "latex": "bénéfice"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Marge",
+      "expression": "profit ÷ chiffre d’affaires × 100",
+      "latex": "en %"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Calculer la valeur ajoutée",
+      "statement": "Une boulangerie vend pour 5 000 € de pain et utilise 2 000 € de farine, levure et énergie. Quelle est sa valeur ajoutée ?",
+      "steps": [
+        {
+          "text": "Les achats de farine, levure et énergie sont des consommations intermédiaires."
+        },
+        {
+          "text": "VA = 5 000 − 2 000."
+        },
+        {
+          "text": "VA = 3 000 €."
+        }
+      ],
+      "answer": "3 000 €."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Calculer un profit",
+      "statement": "Une entreprise a un chiffre d’affaires de 80 000 € et des coûts totaux de 70 000 €. Quel est son profit ?",
+      "steps": [
+        {
+          "text": "Profit = CA − coûts."
+        },
+        {
+          "text": "80 000 − 70 000 = 10 000."
+        }
+      ],
+      "answer": "10 000 €."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "Le circuit de production",
+      "caption": "Les consommations intermédiaires entrent, la valeur ajoutée est créée.",
+      "alt": "Cycle : facteurs, production, consommations intermédiaires, valeur ajoutée, ventes.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Facteurs de production"
+        },
+        {
+          "id": "S-2",
+          "label": "Production"
+        },
+        {
+          "id": "S-3",
+          "label": "Consommations intermédiaires"
+        },
+        {
+          "id": "S-4",
+          "label": "Valeur ajoutée"
+        },
+        {
+          "id": "S-5",
+          "label": "Ventes"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Calculer la valeur ajoutée »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Une boulangerie vend pour 5 000 € de pain et utilise 2 000 € de farine, levure et énergie. Quelle est sa valeur ajoutée ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "Les achats de farine, levure et énergie sont des consommations intermédiaires."
+        },
+        {
+          "id": "MS-3",
+          "label": "VA = 5 000 − 2 000."
+        },
+        {
+          "id": "MS-4",
+          "label": "VA = 3 000 €."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 3 000 €."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Facteurs",
+      "prompt": "Quels sont les deux principaux facteurs de production ?",
+      "kind": "qcm",
+      "choices": [
+        "Le travail et le capital",
+        "L’épargne et l’impôt",
+        "La monnaie et le crédit",
+        "Le prix et la demande"
+      ],
+      "answer": "Le travail et le capital",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "L’un est humain, l’autre technique.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Travail et capital.",
+        "steps": [
+          "Les ressources naturelles peuvent aussi être mobilisées."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_ses_entreprises",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Valeur ajoutée",
+      "prompt": "Une entreprise produit pour 10 000 € et achète 4 000 € de consommations intermédiaires. Quelle est sa valeur ajoutée ?",
+      "kind": "calcul",
+      "answer": "6000",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Production − consommations intermédiaires.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "6 000 €.",
+        "steps": [
+          "10 000 − 4 000 = 6 000."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_ses_entreprises",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Chiffre d’affaires",
+      "prompt": "Le chiffre d’affaires correspond…",
+      "kind": "qcm",
+      "choices": [
+        "aux ventes totales",
+        "au profit net",
+        "aux seuls salaires",
+        "à la valeur ajoutée"
+      ],
+      "answer": "aux ventes totales",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il ne déduit pas encore les coûts.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Aux ventes totales.",
+        "steps": [
+          "Le profit se calcule après déduction des coûts."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_ses_entreprises",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Profit",
+      "prompt": "Une entreprise a un CA de 50 000 € et des coûts de 45 000 €. Quel est son profit ?",
+      "kind": "calcul",
+      "answer": "5000",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "CA − coûts totaux.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "5 000 €.",
+        "steps": [
+          "50 000 − 45 000 = 5 000."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_ses_entreprises",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "La valeur ajoutée mesure…",
+      "choices": [
+        "la richesse créée par l’entreprise",
+        "le total des ventes",
+        "le montant des impôts",
+        "le nombre de salariés"
+      ],
+      "answerIndex": 0,
+      "correction": "Production − consommations intermédiaires.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_entreprises"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Une consommation intermédiaire est…",
+      "choices": [
+        "un bien ou service transformé dans la production",
+        "un salaire",
+        "un impôt",
+        "une épargne"
+      ],
+      "answerIndex": 0,
+      "correction": "Elle entre dans le processus de production.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_entreprises"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le profit se calcule…",
+      "choices": [
+        "après déduction des coûts",
+        "avant les ventes",
+        "en ajoutant les impôts",
+        "sans tenir compte des coûts"
+      ],
+      "answerIndex": 0,
+      "correction": "CA − coûts totaux.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_entreprises"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Un fort chiffre d’affaires…",
+      "choices": [
+        "ne garantit pas un fort profit",
+        "garantit un fort profit",
+        "signifie une perte",
+        "est interdit"
+      ],
+      "answerIndex": 0,
+      "correction": "Les coûts peuvent être élevés.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_entreprises"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Définir la production",
+        "successCriteria": [
+          "Mobiliser « Définir la production » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Calculer la valeur ajoutée",
+        "successCriteria": [
+          "Mobiliser « Calculer la valeur ajoutée » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Analyser le profit",
+        "successCriteria": [
+          "Mobiliser « Analyser le profit » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SES-03"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_ses_entreprises"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_ses_entreprises",
+          "label": "Entreprises et production",
+          "prerequisiteIds": [
+            "c_ses_menages",
+            "c_ses_pourcentage"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SES",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Facteurs",
+          "back": "travail, capital"
+        },
+        {
+          "id": "FC-2",
+          "front": "Valeur ajoutée",
+          "back": "production − consommations intermédiaires"
+        },
+        {
+          "id": "FC-3",
+          "front": "Chiffre d’affaires",
+          "back": "ventes totales"
+        },
+        {
+          "id": "FC-4",
+          "front": "Profit",
+          "back": "CA − coûts"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

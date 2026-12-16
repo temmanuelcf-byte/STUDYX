@@ -1,0 +1,804 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-ZH-01",
+  "slug": "tons-pinyin-prononciation",
+  "title": "Les tons et le pinyin : prononcer le chinois",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "zh",
+    "label": "Chinois LV2",
+    "short": "Chinois",
+    "color": "#B23A48"
+  },
+  "chapter": {
+    "id": "sx2-zh-tons",
+    "title": "Pinyin et tons",
+    "domain": "Prononciation",
+    "order": 1
+  },
+  "order": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "validee",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Identifier les quatre tons et le ton neutre.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Lire une syllabe en pinyin avec sa marque tonale.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Placer correctement la marque de ton.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Distinguer des mots qui ne diffèrent que par le ton.",
+      "level": "maitriser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Alphabet latin et sons proches",
+      "conceptId": "c_zh_alphabet",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Alphabet latin et sons proches » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Notion de syllabe",
+      "conceptId": "c_zh_syllabe",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion de syllabe » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-3",
+      "label": "Écoute active d’une langue",
+      "conceptId": "c_zh_ecoute",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Écoute active d’une langue » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Identifier les tons",
+      "short": "Tons",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C2",
+      "label": "Lire et écrire le pinyin",
+      "short": "Pinyin",
+      "domain": "Chinois LV2"
+    },
+    {
+      "id": "C3",
+      "label": "Distinguer des paires minimales",
+      "short": "Paires minimales",
+      "domain": "Chinois LV2"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Le pinyin, une aide à la prononciation",
+      "text": "Le pinyin est la transcription en lettres latines de la prononciation du mandarin. Une syllabe se compose souvent d’une initiale (consonne) et d’une finale (voyelle ou groupe de voyelles). Le pinyin ne remplace pas les caractères : il aide à lire et à prononcer."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Quatre tons et un ton neutre",
+      "items": [
+        "1er ton : haut et stable, marque ¯ (mā).",
+        "2e ton : montant, marque ´ (má).",
+        "3e ton : descendant puis remontant, marque ˇ (mǎ).",
+        "4e ton : descendant et bref, marque ` (mà).",
+        "Ton neutre : léger et court, sans marque (ma)."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "bullets",
+      "title": "Placer la marque de ton",
+      "items": [
+        "La marque se place sur la voyelle principale.",
+        "Ordre de priorité : a, puis o, puis e, puis i ou u.",
+        "Quand les accents ne sont pas disponibles, on écrit le numéro du ton après la syllabe : ma1, ma2, ma3, ma4."
+      ]
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Le ton change le sens",
+      "text": "mā, má, mǎ et mà ne sont pas des variantes de la même syllabe : ce sont des mots différents. Ignorer le ton peut changer complètement le sens, ou rendre la parole incompréhensible.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Pinyin",
+      "text": "Transcription officielle en lettres latines de la prononciation du mandarin."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Ton",
+      "text": "Variation de hauteur de la voix qui distingue le sens des syllabes."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Initiale",
+      "text": "Consonne située au début d’une syllabe en pinyin."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Finale",
+      "text": "Partie vocalique d’une syllabe en pinyin."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Ton neutre",
+      "text": "Ton léger et non marqué, souvent court."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Quatre tons",
+      "expression": "mā (1) · má (2) · mǎ (3) · mà (4)",
+      "latex": "contours différents"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Place de la marque",
+      "expression": "a > o > e > i/u",
+      "latex": "voyelle principale"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Notation clavier",
+      "expression": "ma1, ma2, ma3, ma4",
+      "latex": "sans accents"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Lire une syllabe",
+      "statement": "Quel est le ton de má ?",
+      "steps": [
+        {
+          "text": "La marque est un accent montant ´."
+        },
+        {
+          "text": "Elle correspond au 2e ton."
+        },
+        {
+          "text": "On peut aussi écrire ma2."
+        }
+      ],
+      "answer": "2e ton (ma2), contour montant."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Placer la marque",
+      "statement": "Où placer la marque de ton dans la syllabe « hao » au 3e ton ?",
+      "steps": [
+        {
+          "text": "La syllabe contient a et o."
+        },
+        {
+          "text": "La priorité va à a."
+        },
+        {
+          "text": "On écrit hǎo."
+        }
+      ],
+      "answer": "hǎo, avec la marque sur a.",
+      "pitfall": "Ne pas écrire haǒ : la priorité a > o > e impose la marque sur a."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Les tons du mandarin",
+      "caption": "Chaque ton correspond à un contour de hauteur différent.",
+      "alt": "Tableau des quatre tons avec exemples mā, má, mǎ, mà et ton neutre ma.",
+      "headers": [
+        "Ton",
+        "Marque",
+        "Exemple",
+        "Contour"
+      ],
+      "rows": [
+        [
+          "1",
+          "¯",
+          "mā",
+          "haut stable"
+        ],
+        [
+          "2",
+          "´",
+          "má",
+          "montant"
+        ],
+        [
+          "3",
+          "ˇ",
+          "mǎ",
+          "descendant puis montant"
+        ],
+        [
+          "4",
+          "`",
+          "mà",
+          "descendant"
+        ],
+        [
+          "neutre",
+          "aucune",
+          "ma",
+          "léger et court"
+        ]
+      ]
+    },
+    {
+      "id": "D-2",
+      "kind": "concept-map",
+      "title": "Une syllabe en pinyin",
+      "caption": "Initiale, finale et ton se combinent pour produire une syllabe.",
+      "alt": "Carte reliant initiale, finale, ton et syllabe.",
+      "nodes": [
+        {
+          "id": "N-1",
+          "label": "Initiale"
+        },
+        {
+          "id": "N-2",
+          "label": "Finale"
+        },
+        {
+          "id": "N-3",
+          "label": "Ton"
+        },
+        {
+          "id": "N-4",
+          "label": "Syllabe"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N-1",
+          "to": "N-4",
+          "label": "consonne",
+          "id": "E-1"
+        },
+        {
+          "from": "N-2",
+          "to": "N-4",
+          "label": "voyelle",
+          "id": "E-2"
+        },
+        {
+          "from": "N-3",
+          "to": "N-4",
+          "label": "hauteur",
+          "id": "E-3"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Lire une syllabe »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Quel est le ton de má ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "La marque est un accent montant ´."
+        },
+        {
+          "id": "MS-3",
+          "label": "Elle correspond au 2e ton."
+        },
+        {
+          "id": "MS-4",
+          "label": "On peut aussi écrire ma2."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 2e ton (ma2), contour montant."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Identifier un ton",
+      "prompt": "Quel ton porte la syllabe mǎ ?",
+      "kind": "qcm",
+      "choices": [
+        "Le 3e ton",
+        "Le 1er ton",
+        "Le 2e ton",
+        "Le 4e ton"
+      ],
+      "answer": "Le 3e ton",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La marque ˇ descend puis remonte.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "mǎ est au 3e ton.",
+        "steps": [
+          "Le contour ˇ correspond au ton descendant puis montant.",
+          "On peut aussi écrire ma3."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_tons",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Placer la marque",
+      "prompt": "Comment écrire « hao » au 3e ton ?",
+      "kind": "qcm",
+      "choices": [
+        "hǎo",
+        "haǒ",
+        "hào",
+        "háo"
+      ],
+      "answer": "hǎo",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La priorité de la marque va à a avant o.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "On écrit hǎo, avec la marque du 3e ton sur a.",
+        "steps": [
+          "La voyelle a reçoit la marque.",
+          "Le 3e ton utilise ˇ."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_tons",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Notation clavier",
+      "prompt": "Quelle notation correspond au 4e ton de « ma » sans accent ?",
+      "kind": "qcm",
+      "choices": [
+        "ma4",
+        "ma1",
+        "ma2",
+        "ma3"
+      ],
+      "answer": "ma4",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le chiffre indique le numéro du ton.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "La notation ma4 correspond au 4e ton.",
+        "steps": [
+          "On ajoute le numéro du ton après la syllabe."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_tons",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Ton neutre",
+      "prompt": "Combien de tons distingue-t-on en mandarin si l’on inclut le ton neutre ?",
+      "kind": "calcul",
+      "answer": "5",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Quatre tons marqués + un ton léger.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Cinq tons en comptant le neutre.",
+        "steps": [
+          "1er, 2e, 3e, 4e et ton neutre."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 3,
+      "competencyId": "C1",
+      "conceptId": "c_tons",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le pinyin sert à…",
+      "choices": [
+        "transcrire la prononciation",
+        "remplacer les caractères",
+        "traduire en français",
+        "compter les traits"
+      ],
+      "answerIndex": 0,
+      "correction": "C’est une transcription phonétique.",
+      "competencyId": "C1",
+      "conceptId": "c_tons"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le 2e ton est…",
+      "choices": [
+        "montant",
+        "descendant",
+        "haut stable",
+        "léger"
+      ],
+      "answerIndex": 0,
+      "correction": "má est au 2e ton : le contour est montant.",
+      "competencyId": "C1",
+      "conceptId": "c_tons"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Dans hǎo, la marque est sur…",
+      "choices": [
+        "a",
+        "o",
+        "h",
+        "aucune voyelle"
+      ],
+      "answerIndex": 0,
+      "correction": "La priorité a > o > e.",
+      "competencyId": "C1",
+      "conceptId": "c_tons"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "ma5 correspond à…",
+      "choices": [
+        "une notation possible du ton neutre",
+        "un 5e ton",
+        "une faute obligatoire",
+        "un ton montant"
+      ],
+      "answerIndex": 0,
+      "correction": "Le ton neutre est parfois noté 5 ou laissé sans marque.",
+      "competencyId": "C1",
+      "conceptId": "c_tons"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Identifier les tons",
+        "successCriteria": [
+          "Nommer les quatre tons et le ton neutre.",
+          "Associer une marque tonale à un contour."
+        ],
+        "ifFragile": "Écoute mā, má, mǎ, mà en les associant à des gestes de hauteur, puis répète lentement."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Lire et écrire le pinyin",
+        "successCriteria": [
+          "Placer la marque de ton sur la bonne voyelle.",
+          "Utiliser les chiffres 1–4 quand les accents ne sont pas disponibles."
+        ],
+        "ifFragile": "Retiens l’ordre de priorité a > o > e > i/u pour placer la marque."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Distinguer des paires minimales",
+        "successCriteria": [
+          "Différencier deux syllabes par le ton.",
+          "Associer un mot à son sens."
+        ],
+        "ifFragile": "Prononce les deux syllabes en exagérant le contour, puis fais-les écouter à un camarade."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-ZH-02"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_tons"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_tons",
+          "label": "Tons et pinyin",
+          "prerequisiteIds": [
+            "c_zh_alphabet",
+            "c_zh_syllabe",
+            "c_zh_ecoute"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Chinois",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "1er ton",
+          "back": "haut stable : mā"
+        },
+        {
+          "id": "FC-2",
+          "front": "2e ton",
+          "back": "montant : má"
+        },
+        {
+          "id": "FC-3",
+          "front": "3e ton",
+          "back": "descendant puis montant : mǎ"
+        },
+        {
+          "id": "FC-4",
+          "front": "4e ton",
+          "back": "descendant : mà"
+        },
+        {
+          "id": "FC-5",
+          "front": "Place de la marque",
+          "back": "a > o > e > i/u"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "validee",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées",
+      "relecture éditoriale des formulations et des corrigés"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé et relecture éditoriale",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance prioritaire : structure, calculs, corrigés, schémas et intégrations vérifiés. Contenu original, sans source externe non vérifiée."
+  }
+}

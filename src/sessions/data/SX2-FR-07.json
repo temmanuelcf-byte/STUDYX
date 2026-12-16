@@ -1,0 +1,718 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-FR-07",
+  "slug": "poesie-versification-rythme-images",
+  "title": "Poésie : versification, rythme et images",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "fr",
+    "label": "Français",
+    "short": "Français",
+    "color": "#792EF0"
+  },
+  "chapter": {
+    "id": "sx2-fr-poesie",
+    "title": "Poésie",
+    "domain": "Littérature",
+    "order": 7
+  },
+  "order": 7,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Compter les syllabes d’un vers.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Reconnaître une rime et une strophe.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Identifier un enjambement.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Interpréter une image poétique.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Syllabes et accents",
+      "conceptId": "c_syllabes",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Syllabes et accents » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Figures de style",
+      "conceptId": "c_figures_style",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Figures de style » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Analyser la versification",
+      "short": "Analyser la versification",
+      "domain": "Français"
+    },
+    {
+      "id": "C2",
+      "label": "Repérer le rythme",
+      "short": "Repérer le rythme",
+      "domain": "Français"
+    },
+    {
+      "id": "C3",
+      "label": "Interpréter les images",
+      "short": "Interpréter les images",
+      "domain": "Français"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Le vers comme unité",
+      "text": "Un alexandrin compte douze syllabes, un décasyllabe dix, un octosyllabe huit. Le e muet ne se prononce pas devant une voyelle ou en fin de vers, mais se prononce devant une consonne. La césure sépare deux hémistiches dans un alexandrin."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Rimes et strophes",
+      "items": [
+        "Les rimes peuvent être plates (AABB), croisées (ABAB) ou embrassées (ABBA).",
+        "Une strophe de quatre vers est un quatrain ; de trois vers, un tercet.",
+        "L’enjambement prolonge la phrase au-delà de la fin du vers."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Le rythme ne se réduit pas au nombre",
+      "text": "Deux alexandrins peuvent avoir le même nombre de syllabes et des rythmes très différents selon la place de la césure, les accents et les enjambements. L’analyse doit relier la forme au sens.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Alexandrin",
+      "text": "Vers de douze syllabes."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Rime",
+      "text": "Retour d’un même son à la fin de deux vers."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Strophe",
+      "text": "Groupe de vers séparé des autres par un blanc."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Enjambement",
+      "text": "Continuation d’une phrase d’un vers sur le suivant, sans ponctuation forte."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Alexandrin",
+      "expression": "12 syllabes",
+      "latex": "6 + 6 souvent"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Rimes croisées",
+      "expression": "ABAB",
+      "latex": "alternance"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Rimes embrassées",
+      "expression": "ABBA",
+      "latex": "encerclement"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Enjambement",
+      "expression": "phrase qui déborde le vers",
+      "latex": "effet de continuité"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Compter un alexandrin",
+      "statement": "Compter les syllabes de « Le vent dans les roseaux chante une plainte douce ».",
+      "steps": [
+        {
+          "text": "Le (1) vent (2) dans (3) les (4) ro (5) seaux (6) chan (7) te (8) une (9) plain (10) te (11) dou (12) ce (13)."
+        },
+        {
+          "text": "Le e muet de « plainte » ne se prononce pas devant « douce » ? Ici « plainte douce » : le e devant consonne se prononce."
+        },
+        {
+          "text": "Le vers compte treize syllabes : ce n’est pas un alexandrin."
+        }
+      ],
+      "answer": "Ce vers ne compte pas douze syllabes ; l’observation du e muet est indispensable."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Identifier une rime",
+      "statement": "Dans un quatrain de rimes ABAB, quelles rimes se répondent ?",
+      "steps": [
+        {
+          "text": "Les vers 1 et 3 portent la rime A."
+        },
+        {
+          "text": "Les vers 2 et 4 portent la rime B."
+        }
+      ],
+      "answer": "Les vers 1 et 3 riment ensemble, ainsi que les vers 2 et 4."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Disposition des rimes",
+      "caption": "La disposition des rimes structure la strophe.",
+      "alt": "Tableau des rimes plates, croisées et embrassées avec leur schéma.",
+      "headers": [
+        "Disposition",
+        "Schéma",
+        "Effet"
+      ],
+      "rows": [
+        [
+          "Plates",
+          "AABB",
+          "effet de couple"
+        ],
+        [
+          "Croisées",
+          "ABAB",
+          "alternance"
+        ],
+        [
+          "Embrassées",
+          "ABBA",
+          "encerclement"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Compter un alexandrin »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Compter les syllabes de « Le vent dans les roseaux chante une plainte douce »."
+        },
+        {
+          "id": "MS-2",
+          "label": "Le (1) vent (2) dans (3) les (4) ro (5) seaux (6) chan (7) te (8) une (9) plain (10) te (11) dou (12) ce (13)."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le e muet de « plainte » ne se prononce pas devant « douce » ? Ici « plainte douce » : le e devant consonne se prononce."
+        },
+        {
+          "id": "MS-4",
+          "label": "Le vers compte treize syllabes : ce n’est pas un alexandrin."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Ce vers ne compte pas douze syllabes ; l’observation du e muet est indispensable."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Compter les syllabes",
+      "prompt": "Combien de syllabes compte un alexandrin ?",
+      "kind": "calcul",
+      "answer": "12",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le nom vient d’Alexandre, héros de romans médiévaux.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "C’est le vers classique de la tragédie.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Un alexandrin a douze syllabes.",
+        "steps": [
+          "Il est souvent composé de deux hémistiches de six syllabes."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_poesie",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Reconnaître une strophe",
+      "prompt": "Comment appelle-t-on une strophe de quatre vers ?",
+      "kind": "qcm",
+      "choices": [
+        "Un quatrain",
+        "Un tercet",
+        "Un sonnet",
+        "Un distique"
+      ],
+      "answer": "Un quatrain",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Le préfixe renvoie à quatre.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Quatre vers forment un quatrain.",
+        "steps": [
+          "Un tercet compte trois vers ; un distique deux."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_poesie",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Identifier une rime",
+      "prompt": "Quel schéma correspond à des rimes embrassées ?",
+      "kind": "qcm",
+      "choices": [
+        "ABBA",
+        "ABAB",
+        "AABB",
+        "AAAA"
+      ],
+      "answer": "ABBA",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Les rimes B entourent les rimes A.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "ABBA correspond aux rimes embrassées.",
+        "steps": [
+          "A et A encadrent B et B."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_poesie",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Interpréter un enjambement",
+      "prompt": "Quel effet peut produire un enjambement ?",
+      "kind": "qcm",
+      "choices": [
+        "Il crée une continuité et peut accélérer le rythme.",
+        "Il supprime la rime.",
+        "Il rend le vers faux.",
+        "Il change le nombre de strophes."
+      ],
+      "answer": "Il crée une continuité et peut accélérer le rythme.",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "La phrase déborde du vers.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "L’enjambement crée un effet de continuité ou de suspension.",
+        "steps": [
+          "Il peut aussi mettre en valeur le mot rejeté au vers suivant."
+        ]
+      },
+      "difficulty": 3,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_poesie",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Un décasyllabe compte…",
+      "choices": [
+        "10 syllabes",
+        "12 syllabes",
+        "8 syllabes",
+        "6 syllabes"
+      ],
+      "answerIndex": 0,
+      "correction": "Le nom indique le nombre de syllabes.",
+      "competencyId": "C1",
+      "conceptId": "c_poesie"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Une rime plate suit le schéma…",
+      "choices": [
+        "AABB",
+        "ABAB",
+        "ABBA",
+        "ABCD"
+      ],
+      "answerIndex": 0,
+      "correction": "Les rimes se suivent deux par deux.",
+      "competencyId": "C1",
+      "conceptId": "c_poesie"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Un enjambement se produit quand…",
+      "choices": [
+        "la phrase continue au vers suivant",
+        "la rime est pauvre",
+        "le vers a douze syllabes",
+        "la strophe change"
+      ],
+      "answerIndex": 0,
+      "correction": "La syntaxe déborde la limite du vers.",
+      "competencyId": "C1",
+      "conceptId": "c_poesie"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Le e muet en fin de vers…",
+      "choices": [
+        "ne se prononce pas",
+        "se prononce toujours",
+        "compte double",
+        "supprime la rime"
+      ],
+      "answerIndex": 0,
+      "correction": "En fin de vers, le e muet ne s’entend pas.",
+      "competencyId": "C1",
+      "conceptId": "c_poesie"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Analyser la versification",
+        "successCriteria": [
+          "Mobiliser « Analyser la versification » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Repérer le rythme",
+        "successCriteria": [
+          "Mobiliser « Repérer le rythme » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Interpréter les images",
+        "successCriteria": [
+          "Mobiliser « Interpréter les images » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-FR-08"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_poesie"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_poesie",
+          "label": "Poésie : versification et images",
+          "prerequisiteIds": [
+            "c_syllabes",
+            "c_figures_style"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Français",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Alexandrin",
+          "back": "12 syllabes"
+        },
+        {
+          "id": "FC-2",
+          "front": "Rimes croisées",
+          "back": "ABAB"
+        },
+        {
+          "id": "FC-3",
+          "front": "Rimes embrassées",
+          "back": "ABBA"
+        },
+        {
+          "id": "FC-4",
+          "front": "Enjambement",
+          "back": "phrase qui déborde le vers"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

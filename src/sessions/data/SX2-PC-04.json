@@ -1,0 +1,728 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-PC-04",
+  "slug": "solutions-concentration-dilution",
+  "title": "Solutions aqueuses : concentration et dilution",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "pc",
+    "label": "Physique-Chimie",
+    "short": "Phys.-Chimie",
+    "color": "#08B0D1"
+  },
+  "chapter": {
+    "id": "sx2-pc-solutions",
+    "title": "Solutions aqueuses",
+    "domain": "Chimie",
+    "order": 4
+  },
+  "order": 4,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer soluté, solvant et solution.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Calculer une concentration massique.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Relier concentration, quantité de matière et volume.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Préparer une dilution et calculer la concentration finale.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Proportions et volumes",
+      "conceptId": "c_proportions_volumes",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Proportions et volumes » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Mole et quantité de matière",
+      "conceptId": "c_mole",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Mole et quantité de matière » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Décrire une solution",
+      "short": "Décrire une solution",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C2",
+      "label": "Calculer une concentration",
+      "short": "Calculer une concentration",
+      "domain": "Physique-Chimie"
+    },
+    {
+      "id": "C3",
+      "label": "Calculer une dilution",
+      "short": "Calculer une dilution",
+      "domain": "Physique-Chimie"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Le vocabulaire",
+      "text": "Une solution est un mélange homogène. Le soluté est l’espèce dissoute ; le solvant est l’espèce majoritaire. Dans une solution aqueuse, le solvant est l’eau. Une solution peut contenir des ions ou des molécules."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Concentration et dilution",
+      "items": [
+        "La concentration massique Cm = m/V, en g·L⁻¹.",
+        "La concentration en quantité de matière C = n/V, en mol·L⁻¹.",
+        "Lors d’une dilution, la quantité de matière de soluté est conservée : C₁V₁ = C₂V₂.",
+        "Le facteur de dilution vaut V₂/V₁."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Unités et conversions",
+      "text": "1 L = 1000 mL et 1 mL = 10⁻³ L. Une concentration de 5 g pour 250 mL vaut 5/0,250 = 20 g·L⁻¹, et non 5/250 = 0,02 g·L⁻¹.",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Solution",
+      "text": "Mélange homogène formé d’un solvant et d’un ou plusieurs solutés."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Concentration massique",
+      "text": "Masse de soluté dissous par litre de solution.",
+      "latex": "C_m=\\frac{m}{V}"
+    },
+    {
+      "id": "DEF-3",
+      "term": "Concentration en quantité de matière",
+      "text": "Quantité de matière de soluté par litre de solution.",
+      "latex": "C=\\frac{n}{V}"
+    },
+    {
+      "id": "DEF-4",
+      "term": "Dilution",
+      "text": "Ajout de solvant à une solution pour diminuer sa concentration."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Concentration massique",
+      "expression": "Cm = m/V",
+      "latex": "C_m=\\frac{m}{V}",
+      "conditions": "m en g, V en L"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Concentration molaire",
+      "expression": "C = n/V",
+      "latex": "C=\\frac{n}{V}",
+      "conditions": "n en mol, V en L"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Dilution",
+      "expression": "C₁V₁ = C₂V₂",
+      "latex": "C_1V_1=C_2V_2",
+      "conditions": "quantité de soluté conservée"
+    },
+    {
+      "id": "FOR-4",
+      "label": "Facteur de dilution",
+      "expression": "F = V₂/V₁ = C₁/C₂",
+      "latex": "F=\\frac{V_2}{V_1}"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Concentration massique",
+      "statement": "On dissout 5 g de sel dans 250 mL de solution. Calculer la concentration massique.",
+      "steps": [
+        {
+          "text": "V = 250 mL = 0,250 L."
+        },
+        {
+          "text": "Cm = m/V = 5/0,250."
+        },
+        {
+          "text": "Cm = 20 g·L⁻¹."
+        }
+      ],
+      "answer": "20 g·L⁻¹."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Dilution",
+      "statement": "On dilue 10 mL d’une solution à 0,10 mol·L⁻¹ dans 100 mL. Calculer la concentration finale.",
+      "steps": [
+        {
+          "text": "C₁ = 0,10 mol·L⁻¹ ; V₁ = 10 mL ; V₂ = 100 mL."
+        },
+        {
+          "text": "C₂ = C₁V₁/V₂."
+        },
+        {
+          "text": "C₂ = 0,10 × 10/100 = 0,010 mol·L⁻¹."
+        }
+      ],
+      "answer": "0,010 mol·L⁻¹ (facteur de dilution 10)."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "Préparer une dilution",
+      "caption": "La quantité de soluté prélevée reste la même ; seule la quantité de solvant augmente.",
+      "alt": "Étapes d’une dilution : prélever, verser dans une fiole, compléter avec de l’eau, homogénéiser.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Prélever V₁ avec une pipette"
+        },
+        {
+          "id": "S-2",
+          "label": "Verser dans une fiole jaugée"
+        },
+        {
+          "id": "S-3",
+          "label": "Compléter avec de l’eau distillée"
+        },
+        {
+          "id": "S-4",
+          "label": "Homogénéiser"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Concentration massique »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : On dissout 5 g de sel dans 250 mL de solution. Calculer la concentration massique."
+        },
+        {
+          "id": "MS-2",
+          "label": "V = 250 mL = 0,250 L."
+        },
+        {
+          "id": "MS-3",
+          "label": "Cm = m/V = 5/0,250."
+        },
+        {
+          "id": "MS-4",
+          "label": "Cm = 20 g·L⁻¹."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : 20 g·L⁻¹."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Concentration massique",
+      "prompt": "On dissout 5 g de sel dans 250 mL de solution. Quelle est la concentration massique en g/L ?",
+      "kind": "calcul",
+      "answer": "20",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Convertis 250 mL en L.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Cm = m/V.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Cm = 20 g·L⁻¹.",
+        "steps": [
+          "V = 0,250 L.",
+          "Cm = 5/0,250 = 20."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C2",
+      "conceptId": "c_solutions",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Calculer une quantité de matière",
+      "prompt": "Une solution a une concentration C = 0,10 mol/L et un volume V = 0,50 L. Quelle quantité de matière n contient-elle ?",
+      "kind": "calcul",
+      "answer": "0.05",
+      "alternatives": [
+        "0,05"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "n = C × V.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "0,10 × 0,50.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "n = 0,05 mol.",
+        "steps": [
+          "n = C × V.",
+          "n = 0,10 × 0,50 = 0,05 mol."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_solutions",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Dilution",
+      "prompt": "On dilue 10 mL de solution à 0,10 mol/L jusqu’à 100 mL. Quelle est la concentration finale en mol/L ?",
+      "kind": "calcul",
+      "answer": "0.01",
+      "alternatives": [
+        "0,01"
+      ],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "C₁V₁ = C₂V₂.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "C₂ = 0,10 × 10/100.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "C₂ = 0,010 mol·L⁻¹.",
+        "steps": [
+          "C₂ = C₁V₁/V₂.",
+          "= 0,10 × 10/100 = 0,010."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_solutions",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Facteur de dilution",
+      "prompt": "On passe de 20 mL à 100 mL. Quel est le facteur de dilution ?",
+      "kind": "calcul",
+      "answer": "5",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "F = V₂/V₁.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "100 ÷ 20 = 5.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Le facteur de dilution est 5.",
+        "steps": [
+          "F = 100/20 = 5.",
+          "La concentration est divisée par 5."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_solutions",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Dans une solution aqueuse, le solvant est…",
+      "choices": [
+        "l’eau",
+        "le soluté",
+        "toujours un sel",
+        "le récipient"
+      ],
+      "answerIndex": 0,
+      "correction": "Une solution aqueuse a l’eau pour solvant.",
+      "competencyId": "C1",
+      "conceptId": "c_solutions"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Une concentration molaire s’exprime en…",
+      "choices": [
+        "mol·L⁻¹",
+        "g·L⁻¹",
+        "L·mol⁻¹",
+        "mol"
+      ],
+      "answerIndex": 0,
+      "correction": "C = n/V, avec n en mol et V en L.",
+      "competencyId": "C1",
+      "conceptId": "c_solutions"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Lors d’une dilution, la quantité de soluté…",
+      "choices": [
+        "se conserve",
+        "double",
+        "devient nulle",
+        "est divisée par le volume"
+      ],
+      "answerIndex": 0,
+      "correction": "On ajoute seulement du solvant : C₁V₁ = C₂V₂.",
+      "competencyId": "C1",
+      "conceptId": "c_solutions"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "5 g dans 250 mL donnent…",
+      "choices": [
+        "20 g·L⁻¹",
+        "0,02 g·L⁻¹",
+        "5 g·L⁻¹",
+        "1,25 g·L⁻¹"
+      ],
+      "answerIndex": 0,
+      "correction": "5/0,250 = 20 g·L⁻¹.",
+      "competencyId": "C1",
+      "conceptId": "c_solutions"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Décrire une solution",
+        "successCriteria": [
+          "Mobiliser « Décrire une solution » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Calculer une concentration",
+        "successCriteria": [
+          "Mobiliser « Calculer une concentration » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Calculer une dilution",
+        "successCriteria": [
+          "Mobiliser « Calculer une dilution » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-PC-05"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_solutions"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_solutions",
+          "label": "Solutions aqueuses et dilution",
+          "prerequisiteIds": [
+            "c_mole",
+            "c_proportions_volumes"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Phys.-Chimie",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Concentration massique",
+          "back": "Cm = m/V"
+        },
+        {
+          "id": "FC-2",
+          "front": "Concentration molaire",
+          "back": "C = n/V"
+        },
+        {
+          "id": "FC-3",
+          "front": "Dilution",
+          "back": "C₁V₁ = C₂V₂"
+        },
+        {
+          "id": "FC-4",
+          "front": "Facteur de dilution",
+          "back": "F = V₂/V₁"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

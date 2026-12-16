@@ -1,0 +1,721 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-MATH-10",
+  "slug": "algorithmique-python-seconde",
+  "title": "Algorithmique et Python : variables, conditions et boucles",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "math",
+    "label": "Mathématiques",
+    "short": "Maths",
+    "color": "#43129A"
+  },
+  "chapter": {
+    "id": "sx2-math-algorithmique",
+    "title": "Algorithmique et programmation",
+    "domain": "Algorithmique",
+    "order": 10
+  },
+  "order": 10,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Lire et tracer un programme Python simple.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Comprendre une condition if/else.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Maîtriser une boucle for avec range.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Écrire une fonction qui renvoie un résultat.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Calcul littéral et tests",
+      "conceptId": "c_calcul_litteral",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Calcul littéral et tests » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Notion d’algorithme",
+      "conceptId": "c_algorithme_college",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Notion d’algorithme » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Lire un programme",
+      "short": "Lire un programme",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C2",
+      "label": "Prévoir une exécution",
+      "short": "Prévoir une exécution",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C3",
+      "label": "Écrire une fonction simple",
+      "short": "Écrire une fonction simple",
+      "domain": "Mathématiques"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Un programme se lit ligne par ligne",
+      "text": "Une variable stocke une valeur. L’affectation x = 3 range 3 dans x. Une condition if exécute un bloc seulement si le test est vrai. Une boucle for répète un bloc pour chaque valeur d’un intervalle."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "range et fonctions",
+      "items": [
+        "range(n) produit 0, 1, …, n − 1 : la borne n est exclue.",
+        "def f(x): définit une fonction ; return renvoie le résultat.",
+        "Une fonction sans return renvoie None : elle ne produit pas de valeur utilisable."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Le piège de range",
+      "text": "range(1, 4) produit 1, 2, 3 et non 1, 2, 3, 4. La borne supérieure est toujours exclue. Pour compter de 1 à n inclus, écrire range(1, n + 1).",
+      "tone": "warning"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Variable",
+      "text": "Nom associé à une valeur en mémoire, modifiable par affectation."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Condition",
+      "text": "Test booléen qui oriente l’exécution d’un programme."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Boucle",
+      "text": "Structure qui répète des instructions."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Fonction",
+      "text": "Bloc nommé qui reçoit des paramètres et peut renvoyer un résultat avec return."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Affectation",
+      "expression": "x = expression",
+      "latex": "x = 3"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Boucle bornée",
+      "expression": "for i in range(n):",
+      "latex": "range(n) → 0…n−1"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Fonction",
+      "expression": "def f(x): … return y",
+      "latex": "return renvoie une valeur"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Tracer une boucle",
+      "statement": "Que vaut s à la fin du programme ? s = 0 ; for i in range(1, 4): s = s + i.",
+      "steps": [
+        {
+          "text": "range(1, 4) donne 1, 2, 3."
+        },
+        {
+          "text": "s = 0 + 1 = 1."
+        },
+        {
+          "text": "s = 1 + 2 = 3."
+        },
+        {
+          "text": "s = 3 + 3 = 6."
+        }
+      ],
+      "answer": "s = 6."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Fonction avec condition",
+      "statement": "Que renvoie f(5) avec : def f(x): if x > 3: return x * 2 ; return x + 1 ?",
+      "steps": [
+        {
+          "text": "5 > 3 est vrai."
+        },
+        {
+          "text": "On exécute return 5 * 2."
+        },
+        {
+          "text": "La fonction renvoie 10 ; la ligne suivante n’est pas exécutée."
+        }
+      ],
+      "answer": "10."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "cycle",
+      "title": "Boucle bornée",
+      "caption": "L’initialisation précède la boucle ; le test et le corps se répètent.",
+      "alt": "Cycle d’une boucle : initialiser, tester, exécuter le corps, mettre à jour, puis sortir.",
+      "steps": [
+        {
+          "id": "S-1",
+          "label": "Initialiser s"
+        },
+        {
+          "id": "S-2",
+          "label": "Pour chaque i de range"
+        },
+        {
+          "id": "S-3",
+          "label": "Mettre à jour s"
+        },
+        {
+          "id": "S-4",
+          "label": "Fin de boucle"
+        },
+        {
+          "id": "S-5",
+          "label": "Afficher s"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Tracer une boucle »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Que vaut s à la fin du programme ? s = 0 ; for i in range(1, 4): s = s + i."
+        },
+        {
+          "id": "MS-2",
+          "label": "range(1, 4) donne 1, 2, 3."
+        },
+        {
+          "id": "MS-3",
+          "label": "s = 0 + 1 = 1."
+        },
+        {
+          "id": "MS-4",
+          "label": "s = 1 + 2 = 3."
+        },
+        {
+          "id": "MS-5",
+          "label": "s = 3 + 3 = 6."
+        },
+        {
+          "id": "MS-6",
+          "label": "Conclure : s = 6."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5",
+        "MS-6"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Valeur finale d’une boucle",
+      "prompt": "s = 0 ; for i in range(1, 4): s = s + i. Que vaut s à la fin ?",
+      "kind": "calcul",
+      "answer": "6",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "range(1, 4) donne 1, 2, 3.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Additionne ces trois valeurs.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "s = 6.",
+        "steps": [
+          "i = 1 : s = 1.",
+          "i = 2 : s = 3.",
+          "i = 3 : s = 6."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_algorithme",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Lire range",
+      "prompt": "Combien de valeurs produit range(3) ?",
+      "kind": "calcul",
+      "answer": "3",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "range(3) commence à 0.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Les valeurs sont 0, 1 et 2.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "range(3) produit 3 valeurs : 0, 1, 2.",
+        "steps": [
+          "range(n) va de 0 à n − 1.",
+          "Ici : 0, 1, 2."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_algorithme",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Tracer une fonction",
+      "prompt": "def carre(x): return x * x. Que vaut carre(5) ?",
+      "kind": "calcul",
+      "answer": "25",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Remplace x par 5.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Chaque côté mesure 5 unités : 5 × 5.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "carre(5) = 25.",
+        "steps": [
+          "x = 5.",
+          "return 5 * 5 = 25."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 2,
+      "competencyId": "C3",
+      "conceptId": "c_algorithme",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Prévoir une condition",
+      "prompt": "def f(x): if x > 3: return x * 2 ; return x + 1. Que renvoie f(2) ?",
+      "kind": "calcul",
+      "answer": "3",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Teste 2 > 3.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Si le test est faux, la fonction passe à la ligne suivante.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "f(2) = 3.",
+        "steps": [
+          "2 > 3 est faux.",
+          "On exécute return x + 1.",
+          "2 + 1 = 3."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C2",
+      "conceptId": "c_algorithme",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "range(1, 4) produit…",
+      "choices": [
+        "1, 2, 3",
+        "1, 2, 3, 4",
+        "0, 1, 2, 3",
+        "4 valeurs"
+      ],
+      "answerIndex": 0,
+      "correction": "La borne 4 est exclue.",
+      "competencyId": "C1",
+      "conceptId": "c_algorithme"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "return dans une fonction sert à…",
+      "choices": [
+        "renvoyer une valeur",
+        "afficher à l’écran",
+        "créer une boucle",
+        "supprimer la variable"
+      ],
+      "answerIndex": 0,
+      "correction": "return transmet une valeur à l’appelant et termine la fonction.",
+      "competencyId": "C1",
+      "conceptId": "c_algorithme"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Une condition if exécute son bloc…",
+      "choices": [
+        "si le test est vrai",
+        "toujours",
+        "si le test est faux",
+        "une seule fois par programme"
+      ],
+      "answerIndex": 0,
+      "correction": "Le bloc est exécuté lorsque la condition est évaluée à True.",
+      "competencyId": "C1",
+      "conceptId": "c_algorithme"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Après x = 3 puis x = x + 2, x vaut…",
+      "choices": [
+        "5",
+        "3",
+        "2",
+        "6"
+      ],
+      "answerIndex": 0,
+      "correction": "La deuxième affectation remplace l’ancienne valeur : 3 + 2 = 5.",
+      "competencyId": "C1",
+      "conceptId": "c_algorithme"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Lire un programme",
+        "successCriteria": [
+          "Mobiliser « Lire un programme » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Prévoir une exécution",
+        "successCriteria": [
+          "Mobiliser « Prévoir une exécution » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Écrire une fonction simple",
+        "successCriteria": [
+          "Mobiliser « Écrire une fonction simple » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-MATH-01"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_algorithme"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_algorithme",
+          "label": "Algorithmique et Python",
+          "prerequisiteIds": [
+            "c_calcul_litteral",
+            "c_algorithme_college"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Maths",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "range(n)",
+          "back": "0, 1, …, n − 1"
+        },
+        {
+          "id": "FC-2",
+          "front": "Boucle for",
+          "back": "répète pour chaque valeur"
+        },
+        {
+          "id": "FC-3",
+          "front": "return",
+          "back": "renvoie une valeur et termine la fonction"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

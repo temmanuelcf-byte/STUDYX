@@ -1,0 +1,732 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-SES-10",
+  "slug": "inegalites-justice-sociale",
+  "title": "Inégalités et justice sociale",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "ses",
+    "label": "Sciences économiques et sociales",
+    "short": "SES",
+    "color": "#7A5A00"
+  },
+  "chapter": {
+    "id": "sx2-ses-inegalites",
+    "title": "Inégalités",
+    "domain": "Économie et société",
+    "order": 10
+  },
+  "order": 10,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Distinguer inégalités de revenus et de patrimoine.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Lire un rapport interdécile.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Comprendre les effets de la redistribution.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Discuter des principes de justice sociale.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Revenus et redistribution",
+      "conceptId": "c_ses_revenus",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Revenus et redistribution » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Pourcentage",
+      "conceptId": "c_ses_pourcentage",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Pourcentage » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Mesurer les inégalités",
+      "short": "Mesurer les inégalités",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C2",
+      "label": "Interpréter un indicateur",
+      "short": "Interpréter un indicateur",
+      "domain": "Sciences économiques et sociales"
+    },
+    {
+      "id": "C3",
+      "label": "Discuter des principes",
+      "short": "Discuter des principes",
+      "domain": "Sciences économiques et sociales"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Des inégalités multiples",
+      "text": "Les inégalités peuvent porter sur les revenus, le patrimoine, l’éducation, la santé, le logement ou l’accès au numérique. Elles ne se superposent pas toujours."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Mesurer",
+      "items": [
+        "Le rapport interdécile compare le niveau de vie des 10 % les plus aisés à celui des 10 % les plus modestes.",
+        "Un rapport de 4 signifie que les plus aisés ont un niveau de vie quatre fois supérieur.",
+        "Le coefficient de Gini varie de 0 (égalité parfaite) à 1 (inégalité maximale).",
+        "Le patrimoine est bien plus concentré que les revenus dans de nombreux pays."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "bullets",
+      "title": "Justice sociale",
+      "items": [
+        "L’égalité des droits, l’égalité des chances et l’égalité des situations sont des objectifs distincts.",
+        "La redistribution peut réduire les inégalités de revenus, mais elle ne supprime pas les inégalités de patrimoine.",
+        "Les choix de justice sociale impliquent des arbitrages : efficacité, liberté, solidarité."
+      ]
+    },
+    {
+      "id": "B-4",
+      "kind": "callout",
+      "title": "Un indicateur ne résume pas tout",
+      "text": "Un rapport interdécile ne dit rien des inégalités à l’intérieur des groupes ni des inégalités de patrimoine. Il faut croiser plusieurs indicateurs.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Inégalité",
+      "text": "Différence d’accès à des ressources socialement valorisées."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Patrimoine",
+      "text": "Ensemble des biens et actifs détenus."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Rapport interdécile",
+      "text": "Rapport entre le niveau de vie des plus aisés et celui des plus modestes."
+    },
+    {
+      "id": "DEF-4",
+      "term": "Coefficient de Gini",
+      "text": "Indicateur d’inégalité entre 0 et 1."
+    },
+    {
+      "id": "DEF-5",
+      "term": "Justice sociale",
+      "text": "Principes qui définissent une répartition jugée équitable."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Rapport interdécile",
+      "expression": "D9 ÷ D1",
+      "latex": "comparaison"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Gini",
+      "expression": "0 = égalité ; 1 = inégalité maximale",
+      "latex": "indice"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Part des revenus",
+      "expression": "revenu du groupe ÷ total × 100",
+      "latex": "%"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Lire un rapport interdécile",
+      "statement": "Le rapport interdécile est de 3,5. Comment l’interpréter ?",
+      "steps": [
+        {
+          "text": "D9 représente les 10 % les plus aisés ; D1 les 10 % les plus modestes."
+        },
+        {
+          "text": "Le rapport vaut 3,5."
+        },
+        {
+          "text": "Les plus aisés ont un niveau de vie 3,5 fois supérieur."
+        }
+      ],
+      "answer": "Les 10 % les plus aisés ont un niveau de vie 3,5 fois supérieur aux 10 % les plus modestes."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Lire un coefficient de Gini",
+      "statement": "Un coefficient de Gini de 0,25 est-il élevé ?",
+      "steps": [
+        {
+          "text": "0 correspond à l’égalité parfaite."
+        },
+        {
+          "text": "1 correspond à l’inégalité maximale."
+        },
+        {
+          "text": "0,25 indique une inégalité modérée, à comparer avec d’autres pays et d’autres périodes."
+        }
+      ],
+      "answer": "Il indique une inégalité relativement modérée, mais doit être comparé."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "table",
+      "title": "Revenus et patrimoine",
+      "caption": "Les deux formes d’inégalité ne se confondent pas.",
+      "alt": "Tableau comparant inégalités de revenus et de patrimoine.",
+      "headers": [
+        "Dimension",
+        "Revenus",
+        "Patrimoine"
+      ],
+      "rows": [
+        [
+          "Nature",
+          "flux",
+          "stock"
+        ],
+        [
+          "Concentration",
+          "plus faible",
+          "plus forte"
+        ],
+        [
+          "Exemple",
+          "salaire",
+          "logement, épargne"
+        ]
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Lire un rapport interdécile »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Le rapport interdécile est de 3,5. Comment l’interpréter ?"
+        },
+        {
+          "id": "MS-2",
+          "label": "D9 représente les 10 % les plus aisés ; D1 les 10 % les plus modestes."
+        },
+        {
+          "id": "MS-3",
+          "label": "Le rapport vaut 3,5."
+        },
+        {
+          "id": "MS-4",
+          "label": "Les plus aisés ont un niveau de vie 3,5 fois supérieur."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : Les 10 % les plus aisés ont un niveau de vie 3,5 fois supérieur aux 10 % les plus modestes."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Patrimoine",
+      "prompt": "Le patrimoine est…",
+      "kind": "qcm",
+      "choices": [
+        "un stock de biens et d’actifs",
+        "un revenu mensuel",
+        "un impôt",
+        "une prestation"
+      ],
+      "answer": "un stock de biens et d’actifs",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Il se conserve et peut se transmettre.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Un stock.",
+        "steps": [
+          "Le revenu est un flux."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C1",
+      "conceptId": "c_ses_inegalites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Interdécile",
+      "prompt": "Un rapport interdécile de 4 signifie…",
+      "kind": "qcm",
+      "choices": [
+        "les plus aisés ont un niveau de vie 4 fois supérieur",
+        "40 % de la population est pauvre",
+        "le chômage est de 4 %",
+        "les prix ont augmenté de 4 %"
+      ],
+      "answer": "les plus aisés ont un niveau de vie 4 fois supérieur",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "D9 ÷ D1.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Un rapport de 4.",
+        "steps": [
+          "Il compare les déciles extrêmes."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C2",
+      "conceptId": "c_ses_inegalites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Coefficient de Gini",
+      "prompt": "Un coefficient de Gini proche de 1 indique…",
+      "kind": "qcm",
+      "choices": [
+        "une forte inégalité",
+        "une égalité parfaite",
+        "une inflation élevée",
+        "un chômage nul"
+      ],
+      "answer": "une forte inégalité",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "0 = égalité, 1 = inégalité maximale.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Une forte inégalité.",
+        "steps": [
+          "L’indicateur est borné entre 0 et 1."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_ses_inegalites",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Redistribution",
+      "prompt": "La redistribution réduit surtout…",
+      "kind": "qcm",
+      "choices": [
+        "les inégalités de revenus",
+        "toutes les inégalités de patrimoine",
+        "le chômage structurel",
+        "les prix"
+      ],
+      "answer": "les inégalités de revenus",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Elle agit sur les revenus disponibles.",
+          "cost": 0
+        }
+      ],
+      "correction": {
+        "summary": "Les inégalités de revenus.",
+        "steps": [
+          "Les inégalités de patrimoine persistent souvent."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 4,
+      "competencyId": "C3",
+      "conceptId": "c_ses_inegalites",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Le patrimoine est…",
+      "choices": [
+        "un stock",
+        "un flux",
+        "un salaire",
+        "une taxe"
+      ],
+      "answerIndex": 0,
+      "correction": "Il comprend biens et actifs.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_inegalites"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Le rapport interdécile compare…",
+      "choices": [
+        "les 10 % les plus aisés et les 10 % les plus modestes",
+        "deux pays",
+        "deux impôts",
+        "deux salaires"
+      ],
+      "answerIndex": 0,
+      "correction": "Le rapport interdécile se calcule par D9 ÷ D1.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_inegalites"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Un Gini de 0 signifie…",
+      "choices": [
+        "égalité parfaite",
+        "inégalité maximale",
+        "chômage nul",
+        "inflation nulle"
+      ],
+      "answerIndex": 0,
+      "correction": "L’indicateur est borné.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_inegalites"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "La justice sociale…",
+      "choices": [
+        "implique des choix et des arbitrages",
+        "est une loi unique",
+        "supprime les marchés",
+        "est un indicateur de prix"
+      ],
+      "answerIndex": 0,
+      "correction": "Plusieurs principes peuvent entrer en tension.",
+      "competencyId": "C1",
+      "conceptId": "c_ses_inegalites"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Mesurer les inégalités",
+        "successCriteria": [
+          "Mobiliser « Mesurer les inégalités » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Interpréter un indicateur",
+        "successCriteria": [
+          "Mobiliser « Interpréter un indicateur » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Discuter des principes",
+        "successCriteria": [
+          "Mobiliser « Discuter des principes » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-SES-01"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_ses_inegalites"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_ses_inegalites",
+          "label": "Inégalités et justice sociale",
+          "prerequisiteIds": [
+            "c_ses_revenus",
+            "c_ses_pourcentage"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · SES",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Patrimoine",
+          "back": "stock"
+        },
+        {
+          "id": "FC-2",
+          "front": "D9/D1",
+          "back": "rapport interdécile"
+        },
+        {
+          "id": "FC-3",
+          "front": "Gini",
+          "back": "0 égalité, 1 inégalité"
+        },
+        {
+          "id": "FC-4",
+          "front": "Redistribution",
+          "back": "revenus disponibles"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}

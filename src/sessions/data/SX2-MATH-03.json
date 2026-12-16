@@ -1,0 +1,734 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "SX2-MATH-03",
+  "slug": "second-degre-forme-canonique-discriminant",
+  "title": "Second degré : forme canonique, discriminant et racines",
+  "level": "seconde-generale",
+  "subject": {
+    "id": "math",
+    "label": "Mathématiques",
+    "short": "Maths",
+    "color": "#43129A"
+  },
+  "chapter": {
+    "id": "sx2-math-second-degre",
+    "title": "Polynômes du second degré",
+    "domain": "Algèbre",
+    "order": 3
+  },
+  "order": 3,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "status": "complete",
+  "durationLabel": "5–10 min · 20–35 min · 45–60 min · adaptatif",
+  "objectives": [
+    {
+      "id": "OBJ-1",
+      "text": "Passer de la forme développée à la forme canonique.",
+      "level": "decouvrir"
+    },
+    {
+      "id": "OBJ-2",
+      "text": "Calculer un discriminant.",
+      "level": "comprendre"
+    },
+    {
+      "id": "OBJ-3",
+      "text": "Déterminer le nombre de racines réelles.",
+      "level": "appliquer"
+    },
+    {
+      "id": "OBJ-4",
+      "text": "Résoudre une équation du second degré.",
+      "level": "analyser"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "PRE-1",
+      "label": "Identités remarquables",
+      "conceptId": "c_identites",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Identités remarquables » : relis sa fiche avant l’exercice 1."
+    },
+    {
+      "id": "PRE-2",
+      "label": "Équations du premier degré",
+      "conceptId": "c_equation_premier_degre",
+      "refresher": "STUDYX Brain relie cette notion au prérequis « Équations du premier degré » : relis sa fiche avant l’exercice 1."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C1",
+      "label": "Mettre sous forme canonique",
+      "short": "Mettre sous forme canoniq…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C2",
+      "label": "Calculer et interpréter le discriminant",
+      "short": "Calculer et interpréter l…",
+      "domain": "Mathématiques"
+    },
+    {
+      "id": "C3",
+      "label": "Résoudre une équation du second degré",
+      "short": "Résoudre une équation du…",
+      "domain": "Mathématiques"
+    }
+  ],
+  "course": [
+    {
+      "id": "B-1",
+      "kind": "paragraph",
+      "title": "Trois écritures complémentaires",
+      "text": "Un polynôme du second degré s’écrit ax² + bx + c avec a ≠ 0. La forme canonique a(x − α)² + β met en évidence le sommet S(α ; β) de la parabole. La forme factorisée, lorsqu’elle existe, donne immédiatement les racines."
+    },
+    {
+      "id": "B-2",
+      "kind": "bullets",
+      "title": "Le discriminant décide du nombre de racines",
+      "items": [
+        "Δ = b² − 4ac.",
+        "Si Δ > 0, il y a deux racines réelles distinctes.",
+        "Si Δ = 0, il y a une racine double.",
+        "Si Δ < 0, il n’y a aucune racine réelle."
+      ]
+    },
+    {
+      "id": "B-3",
+      "kind": "callout",
+      "title": "Formule à mémoriser avec son domaine",
+      "text": "Les formules de racines ne s’appliquent qu’aux équations du second degré écrites sous la forme ax² + bx + c = 0 avec a ≠ 0. Il faut donc toujours ramener l’équation à cette forme avant de calculer Δ.",
+      "tone": "info"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DEF-1",
+      "term": "Forme canonique",
+      "text": "Écriture a(x − α)² + β d’un trinôme, où α = −b/(2a) et β = f(α)."
+    },
+    {
+      "id": "DEF-2",
+      "term": "Discriminant",
+      "text": "Nombre Δ = b² − 4ac qui détermine le nombre de solutions réelles de ax² + bx + c = 0."
+    },
+    {
+      "id": "DEF-3",
+      "term": "Racine",
+      "text": "Nombre r tel que f(r) = 0 ; c’est l’abscisse d’un point d’intersection de la parabole avec l’axe des abscisses."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-1",
+      "label": "Forme canonique",
+      "expression": "a(x − α)² + β avec α = −b/(2a)",
+      "latex": "a(x-\\alpha)^2+\\beta,\\quad \\alpha=-\\frac{b}{2a}"
+    },
+    {
+      "id": "FOR-2",
+      "label": "Discriminant",
+      "expression": "Δ = b² − 4ac",
+      "latex": "\\Delta=b^2-4ac"
+    },
+    {
+      "id": "FOR-3",
+      "label": "Racines si Δ ≥ 0",
+      "expression": "x = (−b ± √Δ)/(2a)",
+      "latex": "x_{1,2}=\\frac{-b\\pm\\sqrt{\\Delta}}{2a}"
+    }
+  ],
+  "examples": [
+    {
+      "id": "EXM-1",
+      "title": "Forme canonique",
+      "statement": "Écrire x² − 4x + 1 sous forme canonique.",
+      "steps": [
+        {
+          "text": "α = −(−4)/(2 × 1) = 2."
+        },
+        {
+          "text": "β = f(2) = 4 − 8 + 1 = −3."
+        },
+        {
+          "text": "Donc x² − 4x + 1 = (x − 2)² − 3."
+        }
+      ],
+      "answer": "(x − 2)² − 3."
+    },
+    {
+      "id": "EXM-2",
+      "title": "Résoudre avec le discriminant",
+      "statement": "Résoudre x² − 5x + 6 = 0.",
+      "steps": [
+        {
+          "text": "Δ = (−5)² − 4 × 1 × 6 = 25 − 24 = 1."
+        },
+        {
+          "text": "√Δ = 1."
+        },
+        {
+          "text": "x₁ = (5 − 1)/2 = 2 et x₂ = (5 + 1)/2 = 3."
+        }
+      ],
+      "answer": "S = {2 ; 3}.",
+      "pitfall": "Ne pas oublier le signe −b : ici b = −5, donc −b = 5."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "D-1",
+      "kind": "axes",
+      "title": "Parabole et racines",
+      "caption": "La parabole coupe l’axe des abscisses aux deux racines 2 et 3.",
+      "alt": "Parabole représentant x² − 5x + 6, coupant l’axe des abscisses en 2 et 3.",
+      "xLabel": "x",
+      "yLabel": "y",
+      "xRange": [
+        -6,
+        6
+      ],
+      "yRange": [
+        -6,
+        6
+      ],
+      "points": [
+        {
+          "id": "P-1",
+          "x": 2,
+          "y": 0,
+          "label": "x₁ = 2"
+        },
+        {
+          "id": "P-2",
+          "x": 3,
+          "y": 0,
+          "label": "x₂ = 3"
+        },
+        {
+          "id": "P-3",
+          "x": 2.5,
+          "y": -0.25,
+          "label": "S"
+        }
+      ],
+      "segments": [
+        {
+          "id": "S-1",
+          "from": "P-1",
+          "to": "P-3",
+          "label": "axe de symétrie",
+          "dashed": true
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-1",
+      "kind": "method-order",
+      "title": "Laboratoire : reconstituer « Forme canonique »",
+      "instructions": "Remets dans l’ordre l’énoncé, les étapes de résolution et la conclusion. Utilise les boutons Monter et Descendre, puis vérifie ta proposition.",
+      "steps": [
+        {
+          "id": "MS-1",
+          "label": "Lire l’énoncé : Écrire x² − 4x + 1 sous forme canonique."
+        },
+        {
+          "id": "MS-2",
+          "label": "α = −(−4)/(2 × 1) = 2."
+        },
+        {
+          "id": "MS-3",
+          "label": "β = f(2) = 4 − 8 + 1 = −3."
+        },
+        {
+          "id": "MS-4",
+          "label": "Donc x² − 4x + 1 = (x − 2)² − 3."
+        },
+        {
+          "id": "MS-5",
+          "label": "Conclure : (x − 2)² − 3."
+        }
+      ],
+      "solution": [
+        "MS-1",
+        "MS-2",
+        "MS-3",
+        "MS-4",
+        "MS-5"
+      ],
+      "observations": [
+        "Une méthode se retient par son ordre : chaque étape utilise le résultat de la précédente.",
+        "Si une étape semble déplacée, demande-toi quelle information elle réutilise.",
+        "La conclusion s’écrit après la dernière vérification, pas avant."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "EXE-1",
+      "title": "Calculer un discriminant",
+      "prompt": "Calcule le discriminant de x² − 5x + 6.",
+      "kind": "calcul",
+      "answer": "1",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Identifie a = 1, b = −5, c = 6.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Δ = b² − 4ac.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Δ = 1.",
+        "steps": [
+          "Δ = (−5)² − 4 × 1 × 6.",
+          "Δ = 25 − 24 = 1."
+        ]
+      },
+      "difficulty": 1,
+      "progression": 1,
+      "competencyId": "C2",
+      "conceptId": "c_second_degre",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-2",
+      "title": "Forme canonique",
+      "prompt": "Quelle est la forme canonique de x² − 4x + 1 ?",
+      "kind": "qcm",
+      "choices": [
+        "(x − 2)² − 3",
+        "(x + 2)² − 3",
+        "(x − 2)² + 5",
+        "(x − 4)² + 1"
+      ],
+      "answer": "(x − 2)² − 3",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Calcule α = −b/(2a).",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Calcule ensuite f(α).",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "(x − 2)² − 3.",
+        "steps": [
+          "α = 4/2 = 2.",
+          "β = 2² − 4 × 2 + 1 = −3."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 2,
+      "competencyId": "C1",
+      "conceptId": "c_second_degre",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-3",
+      "title": "Résoudre une équation",
+      "prompt": "Résous x² + 2x − 3 = 0. Donne la plus petite solution.",
+      "kind": "calcul",
+      "answer": "-3",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Calcule Δ = b² − 4ac.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Δ = 4 + 12 = 16, puis applique la formule.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Les solutions sont −3 et 1 ; la plus petite est −3.",
+        "steps": [
+          "Δ = 2² − 4 × 1 × (−3) = 4 + 12 = 16.",
+          "√Δ = 4.",
+          "x₁ = (−2 − 4)/2 = −3 ; x₂ = (−2 + 4)/2 = 1."
+        ],
+        "pitfall": "Ici c = −3 : le produit −4ac vaut +12."
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C3",
+      "conceptId": "c_second_degre",
+      "timeSec": 180
+    },
+    {
+      "id": "EXE-4",
+      "title": "Nombre de solutions",
+      "prompt": "Combien de solutions réelles possède 2x² + x + 1 = 0 ?",
+      "kind": "calcul",
+      "answer": "0",
+      "alternatives": [],
+      "hints": [
+        {
+          "id": "H-1",
+          "text": "Calcule Δ.",
+          "cost": 0
+        },
+        {
+          "id": "H-2",
+          "text": "Δ = 1 − 8 = −7.",
+          "cost": 1
+        }
+      ],
+      "correction": {
+        "summary": "Aucune solution réelle car Δ < 0.",
+        "steps": [
+          "Δ = 1² − 4 × 2 × 1.",
+          "Δ = 1 − 8 = −7.",
+          "Un discriminant strictement négatif signifie qu’il n’y a pas de racine réelle."
+        ]
+      },
+      "difficulty": 2,
+      "progression": 3,
+      "competencyId": "C2",
+      "conceptId": "c_second_degre",
+      "timeSec": 180
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q-1",
+      "prompt": "Quelle est la formule du discriminant ?",
+      "choices": [
+        "b² − 4ac",
+        "b² + 4ac",
+        "−b/(2a)",
+        "4ac − b²"
+      ],
+      "answerIndex": 0,
+      "correction": "Δ = b² − 4ac.",
+      "competencyId": "C1",
+      "conceptId": "c_second_degre"
+    },
+    {
+      "id": "Q-2",
+      "prompt": "Si Δ = 0, l’équation admet…",
+      "choices": [
+        "une racine double",
+        "deux racines distinctes",
+        "aucune racine",
+        "une infinité de racines"
+      ],
+      "answerIndex": 0,
+      "correction": "La racine est −b/(2a), comptée deux fois.",
+      "competencyId": "C1",
+      "conceptId": "c_second_degre"
+    },
+    {
+      "id": "Q-3",
+      "prompt": "Le sommet de la parabole d’équation y = a(x − α)² + β est…",
+      "choices": [
+        "S(α ; β)",
+        "S(−α ; β)",
+        "S(β ; α)",
+        "S(0 ; β)"
+      ],
+      "answerIndex": 0,
+      "correction": "La forme canonique donne directement le sommet S(α ; β).",
+      "competencyId": "C1",
+      "conceptId": "c_second_degre"
+    },
+    {
+      "id": "Q-4",
+      "prompt": "Les solutions de x² − 5x + 6 = 0 sont…",
+      "choices": [
+        "2 et 3",
+        "−2 et −3",
+        "1 et 6",
+        "0 et 5"
+      ],
+      "answerIndex": 0,
+      "correction": "Δ = 1 ; x = (5 ± 1)/2, donc 2 et 3.",
+      "competencyId": "C1",
+      "conceptId": "c_second_degre"
+    }
+  ],
+  "assessment": {
+    "scale": [
+      {
+        "min": 0,
+        "max": 49,
+        "label": "À consolider",
+        "advice": "Reprends le cours et refais les exercices 1 et 2 avec les indices.",
+        "tone": "danger"
+      },
+      {
+        "min": 50,
+        "max": 69,
+        "label": "Fragile",
+        "advice": "La méthode est comprise par moments : refais la série en expliquant chaque étape à voix haute.",
+        "tone": "warning"
+      },
+      {
+        "min": 70,
+        "max": 84,
+        "label": "Solide",
+        "advice": "Les bases sont là. Passe au mode approfondi et ajoute des flashcards.",
+        "tone": "info"
+      },
+      {
+        "min": 85,
+        "max": 100,
+        "label": "Maîtrisé",
+        "advice": "Entretiens la notion avec une révision espacée et un exercice de transfert.",
+        "tone": "success"
+      }
+    ],
+    "byCompetency": [
+      {
+        "competencyId": "C1",
+        "label": "Mettre sous forme canonique",
+        "successCriteria": [
+          "Mobiliser « Mettre sous forme canonique » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C2",
+        "label": "Calculer et interpréter le discriminant",
+        "successCriteria": [
+          "Mobiliser « Calculer et interpréter le discriminant » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      },
+      {
+        "competencyId": "C3",
+        "label": "Résoudre une équation du second degré",
+        "successCriteria": [
+          "Mobiliser « Résoudre une équation du second degré » dans une situation guidée.",
+          "Justifier la réponse avec le vocabulaire du cours."
+        ],
+        "ifFragile": "Relis le bloc de cours associé, puis refais le premier exercice avec les indices."
+      }
+    ]
+  },
+  "revision": {
+    "recommendations": [
+      {
+        "id": "R-1",
+        "when": "score-below-50",
+        "title": "Reprendre les fondations",
+        "minutes": 15,
+        "actions": [
+          "Relis le rappel de cours et recopie les définitions clés.",
+          "Refais les exercices 1 et 2 avec un seul indice à la fois.",
+          "Note dans Mistakes l’erreur qui t’a le plus bloqué."
+        ]
+      },
+      {
+        "id": "R-2",
+        "when": "score-50-79",
+        "title": "Consolider la méthode",
+        "minutes": 12,
+        "actions": [
+          "Explique à voix haute la correction de l’exercice 2 sans regarder.",
+          "Refais la série en mode standard, puis vérifie le bilan par compétence.",
+          "Ajoute deux flashcards sur les points hésitants."
+        ]
+      },
+      {
+        "id": "R-3",
+        "when": "score-80-plus",
+        "title": "Transférer et mémoriser",
+        "minutes": 10,
+        "actions": [
+          "Fais un exercice du mode approfondi sans indice.",
+          "Programme une révision espacée à J+2 puis J+7.",
+          "Relie la notion à une autre séance de la même matière dans Brain."
+        ]
+      }
+    ],
+    "nextSessionIds": [
+      "SX2-MATH-04"
+    ]
+  },
+  "modes": {
+    "express": {
+      "minutes": 8,
+      "exercises": 2,
+      "quiz": 3,
+      "sections": [
+        "objectifs",
+        "cours",
+        "formules",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "standard": {
+      "minutes": 28,
+      "exercises": 4,
+      "quiz": 4,
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "exercices",
+        "quiz",
+        "bilan"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "approfondi": {
+      "minutes": 52,
+      "exercises": "all",
+      "quiz": "all",
+      "sections": [
+        "objectifs",
+        "prerequis",
+        "cours",
+        "definitions",
+        "formules",
+        "exemples",
+        "schemas",
+        "laboratoire",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "on-request",
+      "corrections": "immediate"
+    },
+    "adaptatif": {
+      "minutes": {
+        "min": 10,
+        "max": 55
+      },
+      "exercises": "adaptive",
+      "quiz": "adaptive",
+      "sections": [
+        "objectifs",
+        "cours",
+        "exercices",
+        "quiz",
+        "bilan",
+        "revisions"
+      ],
+      "hints": "always",
+      "corrections": "immediate"
+    }
+  },
+  "integrations": {
+    "mastery": {
+      "module": "STUDYX Mastery",
+      "conceptIds": [
+        "c_second_degre"
+      ],
+      "evidence": "attempts",
+      "minEvidence": 3,
+      "description": "Chaque item réussi ou échoué devient une tentative rattachée à la notion ; Mastery recalcule le score et la prochaine révision espacée."
+    },
+    "mistakes": {
+      "module": "STUDYX Mistakes",
+      "autoCreateOnFailure": true,
+      "categories": [
+        "calcul",
+        "comprehension",
+        "methode",
+        "memorisation",
+        "inattention"
+      ],
+      "description": "Un échec crée une erreur classée avec l’énoncé, la réponse donnée, la correction et la méthode ; les réussites suivantes la font progresser."
+    },
+    "brain": {
+      "module": "STUDYX Brain",
+      "concepts": [
+        {
+          "id": "c_second_degre",
+          "label": "Polynômes du second degré",
+          "prerequisiteIds": [
+            "c_identites",
+            "c_equation_premier_degre"
+          ]
+        }
+      ],
+      "description": "Les notions et prérequis sont fusionnés dans le graphe Brain sans dupliquer une notion existante."
+    },
+    "flashcards": {
+      "module": "Flashcards",
+      "deck": "Seconde · Maths",
+      "cards": [
+        {
+          "id": "FC-1",
+          "front": "Discriminant",
+          "back": "Δ = b² − 4ac"
+        },
+        {
+          "id": "FC-2",
+          "front": "Forme canonique",
+          "back": "a(x − α)² + β avec α = −b/(2a)"
+        },
+        {
+          "id": "FC-3",
+          "front": "Racines",
+          "back": "x = (−b ± √Δ)/(2a) si Δ ≥ 0"
+        }
+      ],
+      "description": "Les cartes sont proposées dans le deck de la matière et suivent le calendrier SM-2 simplifié de STUDYX."
+    },
+    "examMode": {
+      "module": "Mode contrôle",
+      "durationMin": 25,
+      "itemIds": [
+        "EXE-1",
+        "EXE-2",
+        "EXE-3",
+        "Q-1",
+        "Q-2",
+        "Q-3"
+      ],
+      "hintsAllowed": false,
+      "feedback": "fin-de-session",
+      "description": "Sans indice ni correction immédiate : les corrections et le bilan sont révélés à la remise de la copie."
+    }
+  },
+  "sources": {
+    "policy": "Contenu original. Aucune source externe n’est citée tant qu’elle n’a pas été vérifiée ; les références non vérifiées sont exclues du JSON.",
+    "references": []
+  },
+  "validation": {
+    "status": "complete",
+    "automatedChecks": [
+      "schéma JSON 1.0.0 et champs obligatoires",
+      "identifiants uniques et références internes résolues",
+      "indice et correction détaillée pour chaque item",
+      "durées et quatre modes conformes au cahier des charges",
+      "connexions Mastery, Mistakes, Brain, Flashcards et mode contrôle déclarées"
+    ],
+    "reviewedBy": "STUDYX — contrôle automatisé",
+    "reviewedAt": "2026-12-16",
+    "notes": "Séance complète et validée automatiquement ; une relecture éditoriale finale reste recommandée avant publication."
+  }
+}
