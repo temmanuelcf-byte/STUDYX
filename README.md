@@ -14,6 +14,25 @@ Le lecteur des cours reprend une mise en page de livre : papier clair ou sombre,
 
 Voir [la vérification du lecteur](docs/VERIFICATION-1.3.1.md). Le rapport 1.3.0 décrit les contrôles de la bibliothèque et des fonctions inchangées.
 
+## STUDYX Studio
+
+Studio est l’éditeur visuel de contenus pédagogiques : fiches de révision,
+infographies, schémas scientifiques, cartes mentales, présentations, frises
+chronologiques, supports d’exposé et quiz interactifs. Le canvas propose la
+sélection rectangulaire, le déplacement aimanté, les poignées et la rotation,
+les formes, les images (glisser-déposer, collage), les formules KaTeX, les
+liens entre éléments, l’annulation sur 60 pas et la sauvegarde automatique en
+IndexedDB. Les exports PNG, SVG et PDF sont autonomes (polices KaTeX inlinées),
+sans API payante ni compte. L’interface est pensée pour l’iPad et l’Apple
+Pencil (pointer events, pression, pincement, cibles tactiles) et suit
+l’identité 01B (violet `#43129A`/`#792EF0`, cyan `#08B0D1`/`#32C4E0`, fonds
+`#EDF3EB`/`#15121D`).
+
+Ouvrir depuis la palette de commandes, le hub des outils ou `/studio`. L’ancien
+Studio (documents par sections) reste disponible sur `/studio-texte`.
+
+Consulter [le guide de STUDYX Studio](docs/STUDIO.md).
+
 ## Démarrer
 
 Node 22.13 ou plus récent (Node 22 LTS conseillé).

@@ -15,6 +15,7 @@ Données et fonctions existantes conservées. STUDYX Sync reste désactivé et a
 - [x] 6. Briefing, Timeline, Command.
 - [x] 7. Harmonisation du design.
 - [x] 8. Tests des parcours, persistance, interactions et non-régression.
+- [x] 9. STUDYX Studio : éditeur visuel (`src/studio/`, route `/studio`), 9 types de documents, exports PNG/SVG/PDF, tests (`tests/studio.test.mjs`) et guide (`docs/STUDIO.md`). Ancien Studio conservé sur `/studio-texte`.
 
 ## Décisions
 
