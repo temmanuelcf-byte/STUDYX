@@ -1,0 +1,129 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "mathematiques",
+  "title": "Mathématiques — Seconde",
+  "subject": "math",
+  "language": "fr",
+  "source": "Programme de seconde — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "mathematiques-001",
+      "type": "math",
+      "subject": "math",
+      "chapter": "second-degre",
+      "front": "Comment calcule-t-on les racines réelles de $ax^2+bx+c=0$ lorsque $\\Delta \\ge 0$ ?",
+      "back": "$x_1=\\dfrac{-b-\\sqrt{\\Delta}}{2a}$ et $x_2=\\dfrac{-b+\\sqrt{\\Delta}}{2a}$, avec $\\Delta=b^2-4ac$.",
+      "latex": "\\Delta = b^2 - 4ac",
+      "difficulty": 2,
+      "tags": ["equation", "second-degre"],
+      "source": "Programme de seconde — algèbre"
+    },
+    {
+      "id": "mathematiques-002",
+      "type": "cloze",
+      "subject": "math",
+      "chapter": "second-degre",
+      "front": "Pour $ax^2+bx+c=0$ avec $a\\neq 0$ : si $\\Delta<0$, l’ensemble des solutions est [[vide]] ; si $\\Delta=0$, il y a une seule solution [[double]] $-\\dfrac{b}{2a}$ ; si $\\Delta>0$, il y a [[deux]] solutions réelles distinctes.",
+      "back": "Pour ax² + bx + c = 0 avec a ≠ 0 : si Δ < 0, l’ensemble des solutions est vide ; si Δ = 0, il y a une seule solution double −b/2a ; si Δ > 0, il y a deux solutions réelles distinctes.",
+      "difficulty": 2,
+      "tags": ["equation", "second-degre", "discriminant"],
+      "source": "Programme de seconde — algèbre"
+    },
+    {
+      "id": "mathematiques-003",
+      "type": "math",
+      "subject": "math",
+      "chapter": "second-degre",
+      "front": "Quelle est la forme canonique d’une fonction du second degré et que représentent $\\alpha$ et $\\beta$ ?",
+      "back": "$f(x)=a(x-\\alpha)^2+\\beta$ avec $\\alpha=-\\dfrac{b}{2a}$ et $\\beta=f(\\alpha)$ : le point de coordonnées $(\\alpha,\\beta)$ est le sommet de la parabole.",
+      "latex": "f(x)=a(x-\\alpha)^2+\\beta",
+      "difficulty": 3,
+      "tags": ["fonction", "second-degre", "canonique"],
+      "source": "Programme de seconde — algèbre"
+    },
+    {
+      "id": "mathematiques-004",
+      "type": "math",
+      "subject": "math",
+      "chapter": "second-degre",
+      "front": "Que donnent les relations de Viète pour les racines $x_1$ et $x_2$ de $ax^2+bx+c=0$ ?",
+      "back": "$x_1+x_2=-\\dfrac{b}{a}$ et $x_1 \\times x_2=\\dfrac{c}{a}$.",
+      "latex": "x_1+x_2=-b/a,\\quad x_1x_2=c/a",
+      "difficulty": 2,
+      "tags": ["equation", "viete"],
+      "source": "Programme de seconde — algèbre"
+    },
+    {
+      "id": "mathematiques-005",
+      "type": "text",
+      "subject": "math",
+      "chapter": "suites",
+      "front": "Qu’est-ce qu’une suite arithmétique ?",
+      "back": "Une suite dans laquelle la différence de deux termes consécutifs est constante : $u_{n+1}=u_n+r$, où $r$ est la raison. Le terme général est $u_n=u_0+nr$.",
+      "difficulty": 2,
+      "tags": ["suites", "arithmetique"],
+      "source": "Programme de seconde — suites numériques"
+    },
+    {
+      "id": "mathematiques-006",
+      "type": "math",
+      "subject": "math",
+      "chapter": "suites",
+      "front": "Quel est le terme général d’une suite géométrique de raison $q$ ?",
+      "back": "$u_n=u_0 \\times q^n$ (à partir de $n=0$). La suite est croissante si $u_0>0$ et $q>1$.",
+      "latex": "u_n = u_0 \\times q^n",
+      "difficulty": 2,
+      "tags": ["suites", "geometrique"],
+      "source": "Programme de seconde — suites numériques"
+    },
+    {
+      "id": "mathematiques-007",
+      "type": "visual",
+      "subject": "math",
+      "chapter": "second-degre",
+      "front": "Sur ce schéma, quelle expression donne l’abscisse du sommet S de la parabole ?",
+      "back": "$x_S=-\\dfrac{b}{2a}$ : le sommet est aussi le milieu des deux racines $x_1$ et $x_2$.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 190\" role=\"img\" aria-label=\"Parabole coupant l’axe des abscisses en deux points\"><line x1=\"20\" y1=\"150\" x2=\"240\" y2=\"150\" stroke=\"#606d80\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"15\" x2=\"130\" y2=\"175\" stroke=\"#606d80\" stroke-width=\"1.5\"/><path d=\"M45 170 Q130 74 215 170\" fill=\"none\" stroke=\"#4576c2\" stroke-width=\"2.5\"/><circle cx=\"65\" cy=\"150\" r=\"4\" fill=\"#1f7d54\"/><circle cx=\"195\" cy=\"150\" r=\"4\" fill=\"#1f7d54\"/><circle cx=\"130\" cy=\"122\" r=\"5\" fill=\"#b93b3b\"/><text x=\"137\" y=\"115\" font-size=\"13\" fill=\"#b93b3b\" font-family=\"sans-serif\">S</text><text x=\"46\" y=\"168\" font-size=\"13\" fill=\"#1f7d54\" font-family=\"sans-serif\">x₁</text><text x=\"200\" y=\"168\" font-size=\"13\" fill=\"#1f7d54\" font-family=\"sans-serif\">x₂</text></svg>",
+      "difficulty": 3,
+      "tags": ["second-degre", "graphique"],
+      "source": "Schéma STUDYX"
+    },
+    {
+      "id": "mathematiques-008",
+      "type": "text",
+      "subject": "math",
+      "chapter": "vecteurs",
+      "front": "Comment calcule-t-on les coordonnées du vecteur $\\overrightarrow{AB}$ si $A(x_A;y_A)$ et $B(x_B;y_B)$ ?",
+      "back": "$\\overrightarrow{AB}=(x_B-x_A\\;;\\;y_B-y_A)$.",
+      "latex": "\\overrightarrow{AB}=(x_B-x_A; y_B-y_A)",
+      "difficulty": 1,
+      "tags": ["vecteurs", "coordonnees"],
+      "source": "Programme de seconde — vecteurs"
+    },
+    {
+      "id": "mathematiques-009",
+      "type": "math",
+      "subject": "math",
+      "chapter": "probabilites",
+      "front": "Quelle relation caractérise deux événements indépendants A et B ?",
+      "back": "$P(A \\cap B)=P(A) \\times P(B)$ : connaître la réalisation de l’un n’apporte aucune information sur l’autre.",
+      "latex": "P(A \\cap B) = P(A) \\times P(B)",
+      "difficulty": 3,
+      "tags": ["probabilites", "independance"],
+      "source": "Programme de seconde — probabilités"
+    },
+    {
+      "id": "mathematiques-010",
+      "type": "math",
+      "subject": "math",
+      "chapter": "thalès",
+      "front": "Dans un triangle ABC, si (DE) est parallèle à (BC) avec D sur (AB) et E sur (AC), que dit le théorème de Thalès ?",
+      "back": "$\\dfrac{AD}{AB}=\\dfrac{AE}{AC}=\\dfrac{DE}{BC}$, dès que D et E sont distincts de A.",
+      "latex": "\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC}",
+      "difficulty": 3,
+      "tags": ["thalès", "geometrie"],
+      "source": "Programme de seconde — géométrie"
+    }
+  ]
+}

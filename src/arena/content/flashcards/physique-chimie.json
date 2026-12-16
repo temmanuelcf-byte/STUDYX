@@ -1,0 +1,127 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "physique-chimie",
+  "title": "Physique-chimie — Seconde",
+  "subject": "pc",
+  "language": "fr",
+  "source": "Programme de seconde — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "physique-chimie-001",
+      "type": "math",
+      "subject": "pc",
+      "chapter": "grandeurs-mesures",
+      "front": "Quelle relation lie masse volumique, masse et volume ?",
+      "back": "$\\rho=\\dfrac{m}{V}$, avec $\\rho$ en kg/m³, $m$ en kg et $V$ en m³.",
+      "latex": "\\rho = \\frac{m}{V}",
+      "difficulty": 1,
+      "tags": ["mesure", "volumique"],
+      "source": "Programme de seconde — physique"
+    },
+    {
+      "id": "physique-chimie-002",
+      "type": "math",
+      "subject": "pc",
+      "chapter": "electricite",
+      "front": "Qu’est-ce que la loi d’Ohm ?",
+      "back": "$U=R \\times I$ : la tension aux bornes d’un dipôle ohmique est égale au produit de sa résistance par l’intensité qui le traverse.",
+      "latex": "U = R \\times I",
+      "difficulty": 1,
+      "tags": ["electricite", "ohm"],
+      "source": "Programme de seconde — physique"
+    },
+    {
+      "id": "physique-chimie-003",
+      "type": "text",
+      "subject": "pc",
+      "chapter": "gaz-parfaits",
+      "front": "Que dit la loi de Gay-Lussac pour un gaz parfait de masse fixe dans un volume constant ?",
+      "back": "Le rapport $\\dfrac{p}{T}$ est constant : si la température absolue augmente, la pression augmente dans la même proportion (et inversement).",
+      "difficulty": 3,
+      "tags": ["gaz", "thermodynamique"],
+      "source": "Programme de seconde — physique"
+    },
+    {
+      "id": "physique-chimie-004",
+      "type": "cloze",
+      "subject": "pc",
+      "chapter": "oxydo-reduction",
+      "front": "Lors d’une réaction d’oxydo-réduction, l’espèce qui gagne des électrons est [[réduite]] ; elle joue le rôle d’[[oxydant]].",
+      "back": "Lors d’une réaction d’oxydo-réduction, l’espèce qui gagne des électrons est « réduite » ; elle joue le rôle d’« oxydant ».",
+      "extra": "Moyen mnémotechnique : O.R. — Oxydant se Réduit (et gagne des électrons).",
+      "difficulty": 3,
+      "tags": ["oxydoreduction", "electrons"],
+      "source": "Programme de seconde — chimie"
+    },
+    {
+      "id": "physique-chimie-005",
+      "type": "math",
+      "subject": "pc",
+      "chapter": "acides-bases",
+      "front": "Comment calcule-t-on le pH d’une solution à 25 °C ?",
+      "back": "$\\mathrm{pH}=-\\log_{10}[\\mathrm{H_3O^+}]$ ; à 25 °C, la solution est acide si $\\mathrm{pH}<7$, neutre si $\\mathrm{pH}=7$, basique si $\\mathrm{pH}>7$.",
+      "latex": "\\mathrm{pH} = -\\log_{10}[\\mathrm{H_3O^+}]",
+      "difficulty": 3,
+      "tags": ["acides-bases", "ph"],
+      "source": "Programme de seconde — chimie"
+    },
+    {
+      "id": "physique-chimie-006",
+      "type": "visual",
+      "subject": "pc",
+      "chapter": "electricite",
+      "front": "D’après la loi d’Ohm, que vaut la tension U aux bornes de la résistance du circuit représenté ?",
+      "back": "$U=R \\times I=50 \\times 0{,}2=10\\ \\mathrm{V}$.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 160\" role=\"img\" aria-label=\"Circuit avec pile et résistance\"><rect x=\"40\" y=\"35\" width=\"200\" height=\"90\" fill=\"none\" stroke=\"#606d80\" stroke-width=\"2\"/><rect x=\"115\" y=\"27\" width=\"50\" height=\"16\" fill=\"#e8effb\" stroke=\"#4576c2\" stroke-width=\"2\"/><text x=\"121\" y=\"40\" font-size=\"11\" fill=\"#2f5e9e\" font-family=\"sans-serif\">R = 50 Ω</text><line x1=\"34\" y1=\"65\" x2=\"46\" y2=\"65\" stroke=\"#1a2230\" stroke-width=\"3\"/><line x1=\"37\" y1=\"75\" x2=\"43\" y2=\"75\" stroke=\"#1a2230\" stroke-width=\"6\"/><line x1=\"34\" y1=\"95\" x2=\"46\" y2=\"95\" stroke=\"#1a2230\" stroke-width=\"3\"/><line x1=\"37\" y1=\"105\" x2=\"43\" y2=\"105\" stroke=\"#1a2230\" stroke-width=\"6\"/><text x=\"8\" y=\"90\" font-size=\"12\" fill=\"#1a2230\" font-family=\"sans-serif\">pile</text><path d=\"M75 95 L75 60\" fill=\"none\" stroke=\"#b93b3b\" stroke-width=\"2\"/><path d=\"M70 68 L75 58 L80 68\" fill=\"none\" stroke=\"#b93b3b\" stroke-width=\"2\"/><text x=\"82\" y=\"80\" font-size=\"12\" fill=\"#b93b3b\" font-family=\"sans-serif\">I = 0,2 A</text><text x=\"120\" y=\"75\" font-size=\"13\" fill=\"#1f7d54\" font-family=\"sans-serif\">U = ?</text></svg>",
+      "difficulty": 2,
+      "tags": ["electricite", "circuit"],
+      "source": "Schéma STUDYX"
+    },
+    {
+      "id": "physique-chimie-007",
+      "type": "cloze",
+      "subject": "pc",
+      "chapter": "structure-atome",
+      "front": "Les éléments du groupe VIIA (halogènes) possèdent [[7]] électrons sur leur couche de valence ; dans un atome neutre, le nombre de protons est égal au nombre d’[[électrons]].",
+      "back": "Les éléments du groupe VIIA (halogènes) possèdent « 7 » électrons sur leur couche de valence ; dans un atome neutre, le nombre de protons est égal au nombre d’« électrons ».",
+      "difficulty": 2,
+      "tags": ["atome", "tableau-periodique"],
+      "source": "Programme de seconde — chimie"
+    },
+    {
+      "id": "physique-chimie-008",
+      "type": "math",
+      "subject": "pc",
+      "chapter": "mecanique",
+      "front": "Quelle est l’expression de l’énergie cinétique d’un mobile de masse m se déplaçant à la vitesse v ?",
+      "back": "$E_c=\\dfrac{1}{2}mv^2$ (en joules si m est en kg et v en m/s).",
+      "latex": "E_c = \\frac{1}{2}mv^2",
+      "difficulty": 1,
+      "tags": ["mecanique", "energie"],
+      "source": "Programme de seconde — physique"
+    },
+    {
+      "id": "physique-chimie-009",
+      "type": "text",
+      "subject": "pc",
+      "chapter": "stoechiometrie",
+      "front": "Qu’est-ce qu’une espèce limitante dans une réaction chimique ?",
+      "back": "L’espèce qui est entièrement consommée la première : elle limite la quantité de produits formés et fixe l’avancement maximal de la réaction.",
+      "difficulty": 3,
+      "tags": ["stoechiometrie", "reaction"],
+      "source": "Programme de seconde — chimie"
+    },
+    {
+      "id": "physique-chimie-010",
+      "type": "cloze",
+      "subject": "pc",
+      "chapter": "structure-atome",
+      "front": "Le nombre de protons du noyau d’un atome définit son [[numéro atomique]] Z, et c’est ce nombre qui identifie l’[[élément chimique]].",
+      "back": "Le nombre de protons du noyau d’un atome définit son « numéro atomique » Z, et c’est ce nombre qui identifie l’« élément chimique ».",
+      "difficulty": 2,
+      "tags": ["atome", "numero-atomique"],
+      "source": "Programme de seconde — chimie"
+    }
+  ]
+}

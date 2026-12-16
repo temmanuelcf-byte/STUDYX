@@ -38,6 +38,9 @@ Sauvegarde du code avant intégration : `School/backups/studyx-before-12-modules
 | Languages | `/#/languages` |
 | Atlas géographique | `/#/atlas-monde` |
 | Code | `/#/code` |
+| Mémoire | `/#/memoire` |
+
+Le treisième espace, **Mémoire**, ajoute les révisions espacées avec le moteur FSRS-6 écrit dans le dépôt : file du jour, difficultés, historique des réponses, prévision des échéances et 100 cartes de seconde en JSON validé, avec ponts vers Mastery, Brain et Mistakes. Contrats et procédures : `docs/CODEX-CLOUD.md`, `docs/FLASHCARDS-FORMAT.md` et `docs/FLASHCARDS-MOTEUR.md`.
 
 `/#/atlas` conserve l’ancien Knowledge Map. Les anciennes routes et fonctions restent accessibles. Le tableau de bord comprend une synthèse de maîtrise, erreurs et projets ; « Tous mes espaces » référence les douze outils.
 

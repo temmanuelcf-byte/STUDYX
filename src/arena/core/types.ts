@@ -1,4 +1,5 @@
 /** Types partagés du domaine STUDYX. Tous les modules s'appuient sur ce contrat. */
+import type { SrsMemoryRecord, StudyCardType } from './srs/types';
 
 export type ID = string;
 
@@ -199,12 +200,22 @@ export interface Flashcard {
   mistakeId?: ID;
   createdAt: number;
   due: number;
-  /** SM-2 simplifié, borné. */
+  /** Intervalle planifié en jours (0 pendant une étape d’apprentissage). */
   intervalDays: number;
   ease: number;
   reps: number;
   lapses: number;
   suspended?: boolean;
+  /** État FSRS (absent = carte SM-2 : migrée à la première revue FSRS). */
+  srs?: SrsMemoryRecord;
+  /** Type de contenu du format v1 (text, cloze, math, visual, vocab, hanzi). */
+  cardType?: StudyCardType;
+  /** Empreinte de déduplication du format v1 (voir srs/format.mjs). */
+  fingerprint?: string;
+  /** Paquet d’origine (pack de contenu STUDYX). */
+  packId?: string;
+  /** Provenance de la carte. */
+  origin?: 'pack' | 'utilisateur' | 'erreur' | 'note';
 }
 
 export interface Deck {

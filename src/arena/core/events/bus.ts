@@ -32,7 +32,7 @@ export interface StudyxEventMap {
   'homework:created': { homeworkId: ID; title: string; subjectId: ID };
   'homework:completed': { homeworkId: ID; title: string; subjectId: ID };
   'assessment:created': { assessmentId: ID; title: string; subjectId: ID };
-  'flashcard:reviewed': { cardId: ID; grade: 1 | 2 | 3 | 4; deckId: ID; lang?: string };
+  'flashcard:reviewed': { cardId: ID; grade: 1 | 2 | 3 | 4; deckId: ID; lang?: string; intervalDays?: number; state?: string };
   'flashcard:created': { cardId: ID; front: string };
   'oral:session-saved': { sessionId: ID; title: string; mode: string };
   'code:exercise-completed': {

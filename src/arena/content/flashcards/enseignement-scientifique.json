@@ -1,0 +1,101 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "enseignement-scientifique",
+  "title": "Enseignement scientifique — Seconde",
+  "subject": "es",
+  "language": "fr",
+  "source": "Programme d’enseignement scientifique de seconde — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "enseignement-scientifique-001",
+      "type": "text",
+      "subject": "es",
+      "chapter": "pensee-scientifique",
+      "front": "Qu’est-ce qu’un modèle en science ?",
+      "back": "Une représentation simplifiée de la réalité qui permet d’expliquer des phénomènes et d’en prévoir d’autres. Il est révisable : un modèle se remplace quand les observations l’exigent.",
+      "difficulty": 3,
+      "tags": ["modele", "methode"],
+      "source": "Programme d’enseignement scientifique"
+    },
+    {
+      "id": "enseignement-scientifique-002",
+      "type": "text",
+      "subject": "es",
+      "chapter": "pensee-scientifique",
+      "front": "Quelle est la différence entre une hypothèse et une loi scientifique ?",
+      "back": "L’hypothèse est une explication proposée, testable et réfutable ; la loi décrit une régularité établie par l’observation ou l’expérience, sans expliquer la cause du phénomène.",
+      "difficulty": 3,
+      "tags": ["hypothese", "loi", "methode"],
+      "source": "Programme d’enseignement scientifique"
+    },
+    {
+      "id": "enseignement-scientifique-003",
+      "type": "cloze",
+      "subject": "es",
+      "chapter": "energie",
+      "front": "L’énergie ne se crée pas et ne se disparaît pas : elle se [[transforme]] d’une forme à l’autre. C’est le principe de [[conservation]] de l’énergie.",
+      "back": "L’énergie ne se crée pas et ne se disparaît pas : elle se « transforme » d’une forme à l’autre. C’est le principe de « conservation » de l’énergie.",
+      "difficulty": 2,
+      "tags": ["energie", "principe"],
+      "source": "Programme d’enseignement scientifique"
+    },
+    {
+      "id": "enseignement-scientifique-004",
+      "type": "visual",
+      "subject": "es",
+      "chapter": "terre",
+      "front": "Dans cette coupe schématique de la Terre, quelle est la nature du noyau central (en rouge) ?",
+      "back": "Le noyau est composé de fer et de nickel : le noyau interne est solide, le noyau externe est liquide (fonte). Sa chaleur entretient le champ magnétique terrestre.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" role=\"img\" aria-label=\"Coupe des couches internes de la Terre\"><circle cx=\"110\" cy=\"100\" r=\"88\" fill=\"#e8effb\" stroke=\"#4576c2\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"100\" r=\"72\" fill=\"#fdf4e3\" stroke=\"#8f6412\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"100\" r=\"38\" fill=\"#fdeeee\" stroke=\"#b93b3b\" stroke-width=\"2.5\"/><circle cx=\"110\" cy=\"100\" r=\"17\" fill=\"#b93b3b\"/><line x1=\"110\" y1=\"62\" x2=\"175\" y2=\"40\" stroke=\"#606d80\" stroke-width=\"1.5\"/><text x=\"150\" y=\"32\" font-size=\"11\" fill=\"#1a2230\" font-family=\"sans-serif\">croûte</text><line x1=\"110\" y1=\"128\" x2=\"175\" y2=\"150\" stroke=\"#606d80\" stroke-width=\"1.5\"/><text x=\"150\" y=\"166\" font-size=\"11\" fill=\"#1a2230\" font-family=\"sans-serif\">manteau</text><line x1=\"95\" y1=\"88\" x2=\"45\" y2=\"60\" stroke=\"#606d80\" stroke-width=\"1.5\"/><text x=\"4\" y=\"54\" font-size=\"11\" fill=\"#b93b3b\" font-family=\"sans-serif\">noyau</text></svg>",
+      "difficulty": 3,
+      "tags": ["terre", "interne", "couches"],
+      "source": "Schéma STUDYX"
+    },
+    {
+      "id": "enseignement-scientifique-005",
+      "type": "math",
+      "subject": "es",
+      "chapter": "sante",
+      "front": "Comment calcule-t-on l’indice de masse corporelle (IMC) ?",
+      "back": "$\\mathrm{IMC}=\\dfrac{m}{h^2}$ avec $m$ la masse en kg et $h$ la taille en mètres.",
+      "latex": "\\mathrm{IMC} = \\frac{m}{h^2}",
+      "difficulty": 2,
+      "tags": ["sante", "indicateur"],
+      "source": "Programme d’enseignement scientifique"
+    },
+    {
+      "id": "enseignement-scientifique-006",
+      "type": "text",
+      "subject": "es",
+      "chapter": "vivant",
+      "front": "Qu’est-ce qu’un virus ?",
+      "back": "Un agent infectieux non cellulaire, beaucoup plus petit qu’une cellule : il ne peut se reproduire qu’en parasitant la machinerie d’une cellule hôte (parasitisme obligatoire).",
+      "difficulty": 2,
+      "tags": ["virus", "infection"],
+      "source": "Programme d’enseignement scientifique"
+    },
+    {
+      "id": "enseignement-scientifique-007",
+      "type": "cloze",
+      "subject": "es",
+      "chapter": "tectonique",
+      "front": "La tectonique des plaques : les mouvements des [[plaques]] lithosphériques expliquent la répartition des [[séismes]] et des volcans, concentrés aux frontières des plaques.",
+      "back": "La tectonique des plaques : les mouvements des « plaques » lithosphériques expliquent la répartition des « séismes » et des volcans, concentrés aux frontières des plaques.",
+      "difficulty": 3,
+      "tags": ["tectonique", "seismes"],
+      "source": "Programme d’enseignement scientifique"
+    },
+    {
+      "id": "enseignement-scientifique-008",
+      "type": "text",
+      "subject": "es",
+      "chapter": "ecosysteme",
+      "front": "Qu’est-ce qu’un écosystème ?",
+      "back": "L’ensemble formé par une communauté d’êtres vivants et leur milieu de vie, avec les échanges de matière et d’énergie qui les relient (production, consommation, décomposition).",
+      "difficulty": 2,
+      "tags": ["ecosysteme", "ecologie"],
+      "source": "Programme d’enseignement scientifique"
+    }
+  ]
+}

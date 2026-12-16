@@ -1,9 +1,16 @@
-/** Flashcards : répétition espacée SM-2 borné, decks, pont vers Mistakes. */
+/**
+ * Flashcards : decks, création (utilisateur, erreur, note) et révision.
+ * La révision passe désormais par le moteur FSRS-6 (srsService) ; la fonction
+ * garde sa signature historique (grade 1–4) pour tous les appelants existants.
+ * L’ancien SM-2 borné (intelligence/mastery.scheduleSrs) reste disponible pour
+ * les autres consommateurs mais n’est plus utilisé par les flashcards.
+ */
 import { getDB } from '../database/db';
-import { DAY_MS, uid } from '../ids';
+import { uid } from '../ids';
 import { emit } from '../events/bus';
-import { scheduleSrs } from '../../intelligence/mastery';
 import { addTimelineEvent } from '../database/timelineService';
+import { reviewCardFsrs } from './srsService';
+import { fingerprint } from '../srs/format.mjs';
 import type { Deck, Flashcard, Mistake } from '../types';
 
 export async function dueCards(deckId?: string, limit = 30): Promise<Flashcard[]> {
@@ -19,24 +26,14 @@ export async function dueCards(deckId?: string, limit = 30): Promise<Flashcard[]
 }
 
 export async function reviewCard(cardId: string, grade: 1 | 2 | 3 | 4): Promise<Flashcard | null> {
-  const db = getDB();
-  const card = await db.flashcards.get(cardId);
-  if (!card) return null;
-  const next = scheduleSrs(
-    { intervalDays: card.intervalDays, ease: card.ease, reps: card.reps, lapses: card.lapses },
-    grade,
-  );
-  const updated: Flashcard = {
-    ...card,
-    intervalDays: next.intervalDays,
-    ease: next.ease,
-    reps: next.reps,
-    lapses: next.lapses,
-    due: Date.now() + next.delayDays * DAY_MS,
-  };
-  await db.flashcards.put(updated);
-  emit('flashcard:reviewed', { cardId, grade, deckId: card.deckId });
-  return updated;
+  try {
+    const { card } = await reviewCardFsrs(cardId, grade, { source: 'flashcards' });
+    return card;
+  } catch (error) {
+    // Carte introuvable ou note invalide : comportement historique (null).
+    if (error instanceof RangeError) throw error;
+    return null;
+  }
 }
 
 export async function createCard(input: {
@@ -65,6 +62,14 @@ export async function createCard(input: {
     ease: 2.4,
     reps: 0,
     lapses: 0,
+    origin: input.mistakeId ? 'erreur' : 'utilisateur',
+    cardType: 'text',
+    fingerprint: fingerprint({
+      subject: input.subjectId ?? '',
+      type: 'text',
+      front: input.front,
+      back: input.back,
+    }),
   };
   await getDB().flashcards.put(card);
   emit('flashcard:created', { cardId: card.id, front: card.front });

@@ -17,6 +17,7 @@ import {
   FolderKanban,
   Globe2,
   Layers,
+  Repeat,
   ShieldCheck,
   Sparkles,
   SquareFunction,
@@ -131,6 +132,13 @@ export const MODULES: ModuleDefinition[] = [
       'Cent séances déclaratives pour la seconde : cours, définitions, schémas, laboratoires interactifs, exercices progressifs, quiz, indices et bilan par compétence.',
     route: '/sessions', icon: BookOpenCheck, phase: 4, group: 'Outils', enabledByDefault: true,
     requiresBrowser: ['JSON déclaratif', 'React'],
+  },
+  {
+    id: 'memoire', number: '14', name: 'STUDYX Mémoire', short: 'Mémoire',
+    tagline: 'La répétition espacée, expliquée.',
+    description: 'Moteur FSRS-6 avec file du jour, historique des réponses, prévision des échéances, gestion des difficultés, 100 cartes de seconde embarquées et ponts vers Mastery, Brain et Mistakes.',
+    route: '/memoire', icon: Repeat, phase: 4, group: 'Intelligence', enabledByDefault: true,
+    requiresBrowser: ['IndexedDB'],
   },
 ];
 

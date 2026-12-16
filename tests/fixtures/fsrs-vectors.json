@@ -1,0 +1,943 @@
+{
+  "generatedWith": "ts-fsrs@5.4.2 (MIT) — FSRS-6.0",
+  "note": "Vecteurs de référence pour valider src/arena/core/srs/fsrs.mjs. T0 = 2026-01-01T10:00:00Z.",
+  "t0": 1767261600000,
+  "steps": [
+    {
+      "rating": 3,
+      "at": 1767261600000,
+      "before": {
+        "state": "New",
+        "stability": 0,
+        "difficulty": 0,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 0,
+        "lapses": 0,
+        "due": 1767261600000,
+        "lastReview": null
+      },
+      "after": {
+        "state": "Learning",
+        "stability": 2.3065,
+        "difficulty": 2.11810397,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 1,
+        "reps": 1,
+        "lapses": 0,
+        "due": 1767262200000,
+        "lastReview": 1767261600000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "New",
+        "due": 1767261600000,
+        "stability": 0,
+        "difficulty": 0,
+        "elapsedDays": 0,
+        "lastElapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "review": 1767261600000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1767262200000,
+      "before": {
+        "state": "Learning",
+        "stability": 2.3065,
+        "difficulty": 2.11810397,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 1,
+        "reps": 1,
+        "lapses": 0,
+        "due": 1767262200000,
+        "lastReview": 1767261600000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 2.3065,
+        "difficulty": 2.11121424,
+        "elapsedDays": 0,
+        "scheduledDays": 2,
+        "learningStep": 0,
+        "reps": 2,
+        "lapses": 0,
+        "due": 1767435000000,
+        "lastReview": 1767262200000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Learning",
+        "due": 1767261600000,
+        "stability": 2.3065,
+        "difficulty": 2.11810397,
+        "elapsedDays": 0,
+        "lastElapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 1,
+        "review": 1767262200000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 2,
+      "at": 1767434400000,
+      "before": {
+        "state": "Review",
+        "stability": 2.3065,
+        "difficulty": 2.11121424,
+        "elapsedDays": 0,
+        "scheduledDays": 2,
+        "learningStep": 0,
+        "reps": 2,
+        "lapses": 0,
+        "due": 1767435000000,
+        "lastReview": 1767262200000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 7.51735908,
+        "difficulty": 4.74828477,
+        "elapsedDays": 2,
+        "scheduledDays": 8,
+        "learningStep": 0,
+        "reps": 3,
+        "lapses": 0,
+        "due": 1768125600000,
+        "lastReview": 1767434400000
+      },
+      "log": {
+        "rating": "Hard",
+        "state": "Review",
+        "due": 1767262200000,
+        "stability": 2.3065,
+        "difficulty": 2.11121424,
+        "elapsedDays": 2,
+        "lastElapsedDays": 0,
+        "scheduledDays": 2,
+        "learningStep": 0,
+        "review": 1767434400000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1767520800000,
+      "before": {
+        "state": "Review",
+        "stability": 7.51735908,
+        "difficulty": 4.74828477,
+        "elapsedDays": 2,
+        "scheduledDays": 8,
+        "learningStep": 0,
+        "reps": 3,
+        "lapses": 0,
+        "due": 1768125600000,
+        "lastReview": 1767434400000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 10.796516,
+        "difficulty": 4.73876485,
+        "elapsedDays": 1,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "reps": 4,
+        "lapses": 0,
+        "due": 1768471200000,
+        "lastReview": 1767520800000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Review",
+        "due": 1767434400000,
+        "stability": 7.51735908,
+        "difficulty": 4.74828477,
+        "elapsedDays": 1,
+        "lastElapsedDays": 2,
+        "scheduledDays": 8,
+        "learningStep": 0,
+        "review": 1767520800000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 1,
+      "at": 1767693600000,
+      "before": {
+        "state": "Review",
+        "stability": 10.796516,
+        "difficulty": 4.73876485,
+        "elapsedDays": 1,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "reps": 4,
+        "lapses": 0,
+        "due": 1768471200000,
+        "lastReview": 1767520800000
+      },
+      "after": {
+        "state": "Relearning",
+        "stability": 1.28398644,
+        "difficulty": 8.25589615,
+        "elapsedDays": 2,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 5,
+        "lapses": 1,
+        "due": 1767694200000,
+        "lastReview": 1767693600000
+      },
+      "log": {
+        "rating": "Again",
+        "state": "Review",
+        "due": 1767520800000,
+        "stability": 10.796516,
+        "difficulty": 4.73876485,
+        "elapsedDays": 2,
+        "lastElapsedDays": 1,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "review": 1767693600000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1767694200000,
+      "before": {
+        "state": "Relearning",
+        "stability": 1.28398644,
+        "difficulty": 8.25589615,
+        "elapsedDays": 2,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 5,
+        "lapses": 1,
+        "due": 1767694200000,
+        "lastReview": 1767693600000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 1.32710203,
+        "difficulty": 8.24286862,
+        "elapsedDays": 0,
+        "scheduledDays": 1,
+        "learningStep": 0,
+        "reps": 6,
+        "lapses": 1,
+        "due": 1767780600000,
+        "lastReview": 1767694200000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Relearning",
+        "due": 1767693600000,
+        "stability": 1.28398644,
+        "difficulty": 8.25589615,
+        "elapsedDays": 0,
+        "lastElapsedDays": 2,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "review": 1767694200000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1767780000000,
+      "before": {
+        "state": "Review",
+        "stability": 1.32710203,
+        "difficulty": 8.24286862,
+        "elapsedDays": 0,
+        "scheduledDays": 1,
+        "learningStep": 0,
+        "reps": 6,
+        "lapses": 1,
+        "due": 1767780600000,
+        "lastReview": 1767694200000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 2.85335628,
+        "difficulty": 8.22985412,
+        "elapsedDays": 1,
+        "scheduledDays": 3,
+        "learningStep": 0,
+        "reps": 7,
+        "lapses": 1,
+        "due": 1768039200000,
+        "lastReview": 1767780000000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Review",
+        "due": 1767694200000,
+        "stability": 1.32710203,
+        "difficulty": 8.24286862,
+        "elapsedDays": 1,
+        "lastElapsedDays": 0,
+        "scheduledDays": 1,
+        "learningStep": 0,
+        "review": 1767780000000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 4,
+      "at": 1768125600000,
+      "before": {
+        "state": "Review",
+        "stability": 2.85335628,
+        "difficulty": 8.22985412,
+        "elapsedDays": 1,
+        "scheduledDays": 3,
+        "learningStep": 0,
+        "reps": 7,
+        "lapses": 1,
+        "due": 1768039200000,
+        "lastReview": 1767780000000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 11.29808943,
+        "difficulty": 7.62358223,
+        "elapsedDays": 4,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "reps": 8,
+        "lapses": 1,
+        "due": 1769076000000,
+        "lastReview": 1768125600000
+      },
+      "log": {
+        "rating": "Easy",
+        "state": "Review",
+        "due": 1767780000000,
+        "stability": 2.85335628,
+        "difficulty": 8.22985412,
+        "elapsedDays": 4,
+        "lastElapsedDays": 1,
+        "scheduledDays": 3,
+        "learningStep": 0,
+        "review": 1768125600000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 1,
+      "at": 1768989600000,
+      "before": {
+        "state": "Review",
+        "stability": 11.29808943,
+        "difficulty": 7.62358223,
+        "elapsedDays": 4,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "reps": 8,
+        "lapses": 1,
+        "due": 1769076000000,
+        "lastReview": 1768125600000
+      },
+      "after": {
+        "state": "Relearning",
+        "stability": 1.42343876,
+        "difficulty": 9.204116,
+        "elapsedDays": 10,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 9,
+        "lapses": 2,
+        "due": 1768990200000,
+        "lastReview": 1768989600000
+      },
+      "log": {
+        "rating": "Again",
+        "state": "Review",
+        "due": 1768125600000,
+        "stability": 11.29808943,
+        "difficulty": 7.62358223,
+        "elapsedDays": 10,
+        "lastElapsedDays": 4,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "review": 1768989600000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1768993200000,
+      "before": {
+        "state": "Relearning",
+        "stability": 1.42343876,
+        "difficulty": 9.204116,
+        "elapsedDays": 10,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 9,
+        "lapses": 2,
+        "due": 1768990200000,
+        "lastReview": 1768989600000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 1.46128945,
+        "difficulty": 9.19014025,
+        "elapsedDays": 0,
+        "scheduledDays": 1,
+        "learningStep": 0,
+        "reps": 10,
+        "lapses": 2,
+        "due": 1769079600000,
+        "lastReview": 1768993200000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Relearning",
+        "due": 1768989600000,
+        "stability": 1.42343876,
+        "difficulty": 9.204116,
+        "elapsedDays": 0,
+        "lastElapsedDays": 10,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "review": 1768993200000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1769248800000,
+      "before": {
+        "state": "Review",
+        "stability": 1.46128945,
+        "difficulty": 9.19014025,
+        "elapsedDays": 0,
+        "scheduledDays": 1,
+        "learningStep": 0,
+        "reps": 10,
+        "lapses": 2,
+        "due": 1769079600000,
+        "lastReview": 1768993200000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 3.60136539,
+        "difficulty": 9.17617848,
+        "elapsedDays": 3,
+        "scheduledDays": 4,
+        "learningStep": 0,
+        "reps": 11,
+        "lapses": 2,
+        "due": 1769594400000,
+        "lastReview": 1769248800000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Review",
+        "due": 1768993200000,
+        "stability": 1.46128945,
+        "difficulty": 9.19014025,
+        "elapsedDays": 3,
+        "lastElapsedDays": 0,
+        "scheduledDays": 1,
+        "learningStep": 0,
+        "review": 1769248800000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 4,
+      "at": 1769767200000,
+      "before": {
+        "state": "Review",
+        "stability": 3.60136539,
+        "difficulty": 9.17617848,
+        "elapsedDays": 3,
+        "scheduledDays": 4,
+        "learningStep": 0,
+        "reps": 11,
+        "lapses": 2,
+        "due": 1769594400000,
+        "lastReview": 1769248800000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 11.14354337,
+        "difficulty": 8.88612408,
+        "elapsedDays": 6,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "reps": 12,
+        "lapses": 2,
+        "due": 1770717600000,
+        "lastReview": 1769767200000
+      },
+      "log": {
+        "rating": "Easy",
+        "state": "Review",
+        "due": 1769248800000,
+        "stability": 3.60136539,
+        "difficulty": 9.17617848,
+        "elapsedDays": 6,
+        "lastElapsedDays": 3,
+        "scheduledDays": 4,
+        "learningStep": 0,
+        "review": 1769767200000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 2,
+      "at": 1771063200000,
+      "before": {
+        "state": "Review",
+        "stability": 11.14354337,
+        "difficulty": 8.88612408,
+        "elapsedDays": 6,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "reps": 12,
+        "lapses": 2,
+        "due": 1770717600000,
+        "lastReview": 1769767200000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 17.41331976,
+        "difficulty": 9.24578562,
+        "elapsedDays": 15,
+        "scheduledDays": 17,
+        "learningStep": 0,
+        "reps": 13,
+        "lapses": 2,
+        "due": 1772532000000,
+        "lastReview": 1771063200000
+      },
+      "log": {
+        "rating": "Hard",
+        "state": "Review",
+        "due": 1769767200000,
+        "stability": 11.14354337,
+        "difficulty": 8.88612408,
+        "elapsedDays": 15,
+        "lastElapsedDays": 6,
+        "scheduledDays": 11,
+        "learningStep": 0,
+        "review": 1771063200000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1772791200000,
+      "before": {
+        "state": "Review",
+        "stability": 17.41331976,
+        "difficulty": 9.24578562,
+        "elapsedDays": 15,
+        "scheduledDays": 17,
+        "learningStep": 0,
+        "reps": 13,
+        "lapses": 2,
+        "due": 1772532000000,
+        "lastReview": 1771063200000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 28.68338858,
+        "difficulty": 9.2317682,
+        "elapsedDays": 20,
+        "scheduledDays": 29,
+        "learningStep": 0,
+        "reps": 14,
+        "lapses": 2,
+        "due": 1775296800000,
+        "lastReview": 1772791200000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Review",
+        "due": 1771063200000,
+        "stability": 17.41331976,
+        "difficulty": 9.24578562,
+        "elapsedDays": 20,
+        "lastElapsedDays": 15,
+        "scheduledDays": 17,
+        "learningStep": 0,
+        "review": 1772791200000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 1,
+      "at": 1775383200000,
+      "before": {
+        "state": "Review",
+        "stability": 28.68338858,
+        "difficulty": 9.2317682,
+        "elapsedDays": 20,
+        "scheduledDays": 29,
+        "learningStep": 0,
+        "reps": 14,
+        "lapses": 2,
+        "due": 1775296800000,
+        "lastReview": 1772791200000
+      },
+      "after": {
+        "state": "Relearning",
+        "stability": 2.20670223,
+        "difficulty": 9.7327158,
+        "elapsedDays": 30,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 15,
+        "lapses": 3,
+        "due": 1775383800000,
+        "lastReview": 1775383200000
+      },
+      "log": {
+        "rating": "Again",
+        "state": "Review",
+        "due": 1772791200000,
+        "stability": 28.68338858,
+        "difficulty": 9.2317682,
+        "elapsedDays": 30,
+        "lastElapsedDays": 20,
+        "scheduledDays": 29,
+        "learningStep": 0,
+        "review": 1775383200000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 2,
+      "at": 1775383800000,
+      "before": {
+        "state": "Relearning",
+        "stability": 2.20670223,
+        "difficulty": 9.7327158,
+        "elapsedDays": 30,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 15,
+        "lapses": 3,
+        "due": 1775383800000,
+        "lastReview": 1775383200000
+      },
+      "after": {
+        "state": "Relearning",
+        "stability": 2.20670223,
+        "difficulty": 9.80779266,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 16,
+        "lapses": 3,
+        "due": 1775384700000,
+        "lastReview": 1775383800000
+      },
+      "log": {
+        "rating": "Hard",
+        "state": "Relearning",
+        "due": 1775383200000,
+        "stability": 2.20670223,
+        "difficulty": 9.7327158,
+        "elapsedDays": 0,
+        "lastElapsedDays": 30,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "review": 1775383800000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 4,
+      "at": 1775384700000,
+      "before": {
+        "state": "Relearning",
+        "stability": 2.20670223,
+        "difficulty": 9.80779266,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 16,
+        "lapses": 3,
+        "due": 1775384700000,
+        "lastReview": 1775383800000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 3.78631992,
+        "difficulty": 9.72879429,
+        "elapsedDays": 0,
+        "scheduledDays": 4,
+        "learningStep": 0,
+        "reps": 17,
+        "lapses": 3,
+        "due": 1775730300000,
+        "lastReview": 1775384700000
+      },
+      "log": {
+        "rating": "Easy",
+        "state": "Relearning",
+        "due": 1775383800000,
+        "stability": 2.20670223,
+        "difficulty": 9.80779266,
+        "elapsedDays": 0,
+        "lastElapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "review": 1775384700000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1775556000000,
+      "before": {
+        "state": "Review",
+        "stability": 3.78631992,
+        "difficulty": 9.72879429,
+        "elapsedDays": 0,
+        "scheduledDays": 4,
+        "learningStep": 0,
+        "reps": 17,
+        "lapses": 3,
+        "due": 1775730300000,
+        "lastReview": 1775384700000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 5.06140154,
+        "difficulty": 9.71429387,
+        "elapsedDays": 2,
+        "scheduledDays": 6,
+        "learningStep": 0,
+        "reps": 18,
+        "lapses": 3,
+        "due": 1776074400000,
+        "lastReview": 1775556000000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Review",
+        "due": 1775384700000,
+        "stability": 3.78631992,
+        "difficulty": 9.72879429,
+        "elapsedDays": 2,
+        "lastElapsedDays": 0,
+        "scheduledDays": 4,
+        "learningStep": 0,
+        "review": 1775556000000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 1,
+      "at": 1776333600000,
+      "before": {
+        "state": "Review",
+        "stability": 5.06140154,
+        "difficulty": 9.71429387,
+        "elapsedDays": 2,
+        "scheduledDays": 6,
+        "learningStep": 0,
+        "reps": 18,
+        "lapses": 3,
+        "due": 1776074400000,
+        "lastReview": 1775556000000
+      },
+      "after": {
+        "state": "Relearning",
+        "stability": 0.99145233,
+        "difficulty": 9.8913187,
+        "elapsedDays": 9,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 19,
+        "lapses": 4,
+        "due": 1776334200000,
+        "lastReview": 1776333600000
+      },
+      "log": {
+        "rating": "Again",
+        "state": "Review",
+        "due": 1775556000000,
+        "stability": 5.06140154,
+        "difficulty": 9.71429387,
+        "elapsedDays": 9,
+        "lastElapsedDays": 2,
+        "scheduledDays": 6,
+        "learningStep": 0,
+        "review": 1776333600000
+      },
+      "retrievabilityAfter": 1
+    },
+    {
+      "rating": 3,
+      "at": 1776420000000,
+      "before": {
+        "state": "Relearning",
+        "stability": 0.99145233,
+        "difficulty": 9.8913187,
+        "elapsedDays": 9,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 19,
+        "lapses": 4,
+        "due": 1776334200000,
+        "lastReview": 1776333600000
+      },
+      "after": {
+        "state": "Review",
+        "stability": 1.58815827,
+        "difficulty": 9.87665575,
+        "elapsedDays": 1,
+        "scheduledDays": 2,
+        "learningStep": 0,
+        "reps": 20,
+        "lapses": 4,
+        "due": 1776592800000,
+        "lastReview": 1776420000000
+      },
+      "log": {
+        "rating": "Good",
+        "state": "Relearning",
+        "due": 1776333600000,
+        "stability": 0.99145233,
+        "difficulty": 9.8913187,
+        "elapsedDays": 1,
+        "lastElapsedDays": 9,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "review": 1776420000000
+      },
+      "retrievabilityAfter": 1
+    }
+  ],
+  "previewNew": {
+    "1": {
+      "after": {
+        "state": "Learning",
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 1,
+        "lapses": 0,
+        "due": 1767261660000,
+        "lastReview": 1767261600000
+      }
+    },
+    "2": {
+      "after": {
+        "state": "Learning",
+        "stability": 1.2931,
+        "difficulty": 5.11217071,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 1,
+        "lapses": 0,
+        "due": 1767261960000,
+        "lastReview": 1767261600000
+      }
+    },
+    "3": {
+      "after": {
+        "state": "Learning",
+        "stability": 2.3065,
+        "difficulty": 2.11810397,
+        "elapsedDays": 0,
+        "scheduledDays": 0,
+        "learningStep": 1,
+        "reps": 1,
+        "lapses": 0,
+        "due": 1767262200000,
+        "lastReview": 1767261600000
+      }
+    },
+    "4": {
+      "after": {
+        "state": "Review",
+        "stability": 8.2956,
+        "difficulty": 1,
+        "elapsedDays": 0,
+        "scheduledDays": 8,
+        "learningStep": 0,
+        "reps": 1,
+        "lapses": 0,
+        "due": 1767952800000,
+        "lastReview": 1767261600000
+      }
+    }
+  },
+  "previewMid": {
+    "1": {
+      "after": {
+        "state": "Relearning",
+        "stability": 1.92281047,
+        "difficulty": 9.7327158,
+        "elapsedDays": 4,
+        "scheduledDays": 0,
+        "learningStep": 0,
+        "reps": 15,
+        "lapses": 3,
+        "due": 1773137400000,
+        "lastReview": 1773136800000
+      }
+    },
+    "2": {
+      "after": {
+        "state": "Review",
+        "stability": 30.46316186,
+        "difficulty": 9.4752403,
+        "elapsedDays": 4,
+        "scheduledDays": 30,
+        "learningStep": 0,
+        "reps": 15,
+        "lapses": 2,
+        "due": 1775728800000,
+        "lastReview": 1773136800000
+      }
+    },
+    "3": {
+      "after": {
+        "state": "Review",
+        "stability": 31.64277215,
+        "difficulty": 9.2177648,
+        "elapsedDays": 4,
+        "scheduledDays": 32,
+        "learningStep": 0,
+        "reps": 15,
+        "lapses": 2,
+        "due": 1775901600000,
+        "lastReview": 1773136800000
+      }
+    },
+    "4": {
+      "after": {
+        "state": "Review",
+        "stability": 34.22601806,
+        "difficulty": 8.9602893,
+        "elapsedDays": 4,
+        "scheduledDays": 34,
+        "learningStep": 0,
+        "reps": 15,
+        "lapses": 2,
+        "due": 1776074400000,
+        "lastReview": 1773136800000
+      }
+    }
+  }
+}

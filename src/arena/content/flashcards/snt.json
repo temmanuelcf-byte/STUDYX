@@ -1,0 +1,77 @@
+{
+  "format": "studyx-flashcards",
+  "version": 1,
+  "pack": "snt",
+  "title": "SNT — Seconde",
+  "subject": "snt",
+  "language": "fr",
+  "source": "Sciences numériques et technologie — cartes originales STUDYX, relues une à une.",
+  "cards": [
+    {
+      "id": "snt-001",
+      "type": "text",
+      "subject": "snt",
+      "chapter": "algorithmique",
+      "front": "Qu’est-ce qu’un algorithme ?",
+      "back": "Une suite finie d’instructions non ambiguës, exécutées dans un ordre précis, qui résout un problème ou réalise une tâche. Il est déterministe : les mêmes données donnent le même résultat.",
+      "difficulty": 2,
+      "tags": ["algorithme", "programmation"],
+      "source": "Programme SNT"
+    },
+    {
+      "id": "snt-002",
+      "type": "text",
+      "subject": "snt",
+      "chapter": "algorithmique",
+      "front": "Qu’est-ce qu’une variable en programmation ?",
+      "back": "Un emplacement nommé qui stocke une valeur pouvant changer au cours de l’exécution (nombre, texte, booléen…), identifié par un identifiant.",
+      "difficulty": 1,
+      "tags": ["variable", "programmation"],
+      "source": "Programme SNT"
+    },
+    {
+      "id": "snt-003",
+      "type": "text",
+      "subject": "snt",
+      "chapter": "reseaux",
+      "front": "Qu’est-ce qu’un réseau pair-à-pair (peer-to-peer) ?",
+      "back": "Un réseau où chaque machine est à la fois client et serveur : les ressources sont partagées directement entre les pairs, sans serveur central unique.",
+      "difficulty": 3,
+      "tags": ["reseau", "p2p"],
+      "source": "Programme SNT"
+    },
+    {
+      "id": "snt-004",
+      "type": "cloze",
+      "subject": "snt",
+      "chapter": "reseaux",
+      "front": "Le [[protocole]] HTTP définit les règles d’échange entre le navigateur et le serveur ; sa version chiffrée, qui protège les données échangées, s’appelle [[HTTPS]].",
+      "back": "Le « protocole » HTTP définit les règles d’échange entre le navigateur et le serveur ; sa version chiffrée, qui protège les données échangées, s’appelle « HTTPS ».",
+      "difficulty": 2,
+      "tags": ["http", "securite", "reseau"],
+      "source": "Programme SNT"
+    },
+    {
+      "id": "snt-005",
+      "type": "text",
+      "subject": "snt",
+      "chapter": "open-data",
+      "front": "Que signifie « open source » ?",
+      "back": "Dont le code source est accessible : chacun peut le consulter, le modifier et le redistribuer, dans les conditions définies par sa licence (ex. GPL, MIT).",
+      "difficulty": 2,
+      "tags": ["open-source", "licence"],
+      "source": "Programme SNT"
+    },
+    {
+      "id": "snt-006",
+      "type": "text",
+      "subject": "snt",
+      "chapter": "donnees",
+      "front": "Qu’est-ce qu’une donnée personnelle ?",
+      "back": "Toute information permettant d’identifier directement ou indirectement une personne (nom, adresse, numéro, adresse IP, données de santé…). Elle est protégée par le RGPD.",
+      "difficulty": 2,
+      "tags": ["donnees", "rgpd", "identite"],
+      "source": "Programme SNT"
+    }
+  ]
+}

@@ -18,9 +18,17 @@ Le lecteur des cours reprend une mise en page de livre : papier clair ou sombre,
 
 Voir [la vérification du lecteur](docs/VERIFICATION-1.3.1.md). Le rapport 1.3.0 décrit les contrôles de la bibliothèque et des fonctions inchangées.
 
+## Mémoire · révisions espacées (FSRS) · 1.4.0
+
+Le module Mémoire (`/#/memoire`) applique l’algorithme **FSRS-6** (rétention visée 90 %) à des flashcards de seconde générale : file du jour avec quotas, gestion des difficultés (leechs, cartes fragiles), historique des réponses complet, prévision des échéances et ponts vers Mastery, Brain et Mistakes. Le moteur est écrit dans le dépôt, sans dépendance externe, et validé sur les vecteurs de référence de `ts-fsrs` (MIT).
+
+La livraison initiale contient **100 cartes vérifiées** dans 12 paquets (texte, texte à trous, mathématiques, visuel, vocabulaire anglais, chinois avec pinyin), au format JSON validé et dédupliqué, puis se développe progressivement vers 2 000 cartes. L’interface est utilisable hors connexion, au doigt sur iPad, avec retour de carte au clavier (Espace, 1–4, Échap).
+
+Consulter [le format des cartes](docs/FLASHCARDS-FORMAT.md), [le moteur](docs/FLASHCARDS-MOTEUR.md) et [l’intégration Codex Cloud](docs/CODEX-CLOUD.md).
+
 ## Démarrer
 
-Node 22.13 ou plus récent (Node 22 LTS conseillé).
+Node 22.15 ou plus récent (Node 22 LTS conseillé) : les tests chargent les modules TypeScript du dépôt (`node --test` + helper de résolution).
 
 ```sh
 npm ci

@@ -1,0 +1,345 @@
+/*
+ * Styles du module Mémoire (révisions espacées FSRS) — STUDYX 01B.
+ * Importé par MemoirePage.tsx. Jetons sombres/clairs automatiques via les
+ * variables de `arena.css` (--surface, --ink, --line, --primary…) et
+ * `app.css` (--text, --card…). Cibles tactiles ≥ 44 px pour iPad.
+ */
+
+.module-page {
+  max-width: 1440px;
+  margin: auto;
+  min-width: 0;
+}
+
+/* ——— Face de carte ——— */
+.srs-card-face {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  min-height: clamp(240px, 42vh, 400px);
+}
+.srs-card-visual { max-width: 100%; height: auto; }
+.srs-card-hanzi {
+  font-size: clamp(2rem, 7vw, 3.4rem);
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.04em;
+}
+.srs-card-pinyin { font-size: 1rem; color: var(--primary); }
+.srs-card-text {
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+  line-height: 1.65;
+  color: var(--ink);
+  max-width: 60ch;
+}
+.srs-card-extra {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-2);
+  max-width: 62ch;
+}
+
+/* ——— Lecteur de révision ——— */
+.srs-player {
+  display: grid;
+  gap: 1.5rem;
+  justify-items: center;
+  padding: 1rem 0 2rem;
+}
+.srs-player-empty,
+.srs-player-done {
+  text-align: center;
+  color: var(--text-2);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  padding: 2.5rem 1rem;
+  max-width: 52ch;
+}
+.srs-player-empty svg { color: var(--primary); margin-bottom: 0.75rem; }
+.srs-player-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+.srs-player-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.78rem;
+  color: var(--text-3);
+  width: min(760px, 100%);
+}
+.srs-player-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.srs-player-progressbar {
+  display: block;
+  width: min(760px, 100%);
+  height: 6px;
+  border: none;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--border);
+}
+.srs-player-progressbar::-webkit-progress-bar {
+  background: var(--border);
+  border-radius: 4px;
+}
+.srs-player-progressbar::-webkit-progress-value {
+  background: var(--primary);
+  border-radius: 4px;
+}
+.srs-player-progressbar::-moz-progress-bar {
+  background: var(--primary);
+  border-radius: 4px;
+}
+.srs-player-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--text-3);
+}
+.srs-player-hint kbd {
+  border: 1px solid var(--border-strong);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  background: var(--card-2);
+  color: var(--text-2);
+}
+
+/* Carte retournable (flip 3D, recto/verso superposés en grille) */
+.srs-card {
+  width: min(760px, 100%);
+  perspective: 1600px;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.srs-card:disabled { cursor: default; opacity: 0.85; }
+.srs-card-flip {
+  display: grid;
+  width: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.srs-card-revealed .srs-card-flip { transform: rotateY(180deg); }
+.srs-card-side {
+  grid-area: 1 / 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius, 14px);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.srs-card-back { transform: rotateY(180deg); }
+.srs-card:not(.srs-card-revealed) .srs-card-back { pointer-events: none; }
+.srs-card-revealed .srs-card-front { pointer-events: none; }
+.srs-card-side-label {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  pointer-events: none;
+}
+.srs-card-revealed .srs-card-side-label { color: var(--primary); }
+
+.srs-player-wait,
+.srs-player-error {
+  text-align: center;
+  color: var(--text-3);
+  font-size: 0.9rem;
+  padding: 2rem 1rem;
+}
+.srs-player-error { color: var(--danger); }
+
+/* Boutons d'action */
+.srs-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.75rem 1.6rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: var(--card-2);
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s, background 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.srs-button:active { transform: scale(0.97); }
+.srs-button-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+/* ——— Barre de notation ——— */
+.srs-rating-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+  width: min(760px, 100%);
+}
+.srs-rating-bar-compact {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  width: auto;
+}
+.srs-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  min-height: 64px;
+  padding: 0.6rem 0.4rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s, background 0.15s, border-color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.srs-rating:hover { transform: translateY(-2px); }
+.srs-rating:active { transform: scale(0.97); }
+.srs-rating:disabled { opacity: 0.55; cursor: default; transform: none; }
+.srs-rating-danger {
+  background: var(--danger-soft);
+  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+  color: var(--danger);
+}
+.srs-rating-warn {
+  background: var(--warn-soft);
+  border-color: color-mix(in srgb, var(--warn) 35%, transparent);
+  color: var(--warn);
+}
+.srs-rating-ok {
+  background: var(--ok-soft);
+  border-color: color-mix(in srgb, var(--ok) 35%, transparent);
+  color: var(--ok);
+}
+.srs-rating-primary {
+  background: var(--primary-soft);
+  border-color: color-mix(in srgb, var(--primary) 35%, transparent);
+  color: var(--primary);
+}
+.srs-rating-label { font-size: 0.8rem; }
+.srs-rating-delay { font-size: 0.75rem; opacity: 0.85; font-weight: 500; }
+.srs-rating-bar-compact .srs-rating { min-height: 44px; padding: 0.45rem 1rem; }
+
+/* ——— Prévision ——— */
+.srs-forecast {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+.srs-forecast-svg { width: 100%; height: auto; display: block; }
+.srs-forecast-bar { fill: var(--primary); }
+.srs-forecast-bar-today { fill: var(--violet); }
+.srs-forecast-value { fill: var(--ink-2); font-size: 11px; font-weight: 600; }
+.srs-forecast-tick { fill: var(--text-3); font-size: 10px; }
+.srs-forecast-axis { stroke: var(--line); stroke-width: 1; }
+.srs-forecast-caption { font-size: 0.8rem; color: var(--text-3); }
+
+/* ——— Suivi : statistiques et historique ——— */
+.srs-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+.srs-stat {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface-2);
+  padding: 0.9rem 1rem;
+}
+.srs-stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 650;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.srs-stat-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-3);
+  margin-top: 0.2rem;
+}
+.srs-stat-hint {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--text-3);
+  margin-top: 0.3rem;
+}
+.srs-history { display: grid; gap: 1.25rem; }
+.srs-rating-distribution { display: grid; gap: 0.6rem; }
+.srs-rating-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 52px;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+}
+.srs-rating-row-label { color: var(--text-2); font-weight: 600; }
+.srs-rating-row-track {
+  height: 10px;
+  border-radius: 6px;
+  background: var(--border);
+  overflow: hidden;
+}
+.srs-rating-row-fill { display: block; height: 100%; border-radius: 6px; }
+.srs-rating-fill-1 { background: var(--danger); }
+.srs-rating-fill-2 { background: var(--warn); }
+.srs-rating-fill-3 { background: var(--ok); }
+.srs-rating-fill-4 { background: var(--primary); }
+.srs-rating-row-count { color: var(--text-3); text-align: right; }
+.srs-history-note { font-size: 0.8rem; color: var(--text-3); line-height: 1.6; }
+
+@media (max-width: 650px) {
+  .srs-rating-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .srs-player-head { flex-wrap: wrap; }
+  .srs-player-progress { max-width: none; }
+  .srs-rating-row { grid-template-columns: 76px 1fr 44px; gap: 0.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .srs-card-flip { transition: none; }
+  .srs-rating:hover { transform: none; }
+}
