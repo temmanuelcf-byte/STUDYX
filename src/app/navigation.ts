@@ -52,6 +52,7 @@ export const navigationGroups: NavigationGroup[] = [
     ['/arcade', 'Arcade', Gamepad2],
     ['/focus', 'Concentration', Timer],
     ['/outils', 'Outils', Wrench],
+    ['/infinity', 'STUDYX Infinity', Layers],
     ['/espaces', 'Tous mes espaces', Layers],
   ] },
   { id: 'personal', label: 'Personnel', links: [

@@ -7,3 +7,7 @@
 | NASA/JPL | Transcription des valeurs factuelles des tableaux techniques, avec attribution et URL. |
 
 Les droits et versions sont documentés par jeu. Les conditions des données additionnelles seront vérifiées avant redistribution. [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) · [NASA Images and Media](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+## Modules Infinity
+
+Les nouveaux repères numériques s’appuient sur les sources scientifiques citées. Les figures de Quantum utilisent le catalogue déjà présent dans STUDYX. Les schémas anatomiques et historiques sont originaux. Les liens externes renvoient vers leurs pages de référence. Les documents importés restent sous les droits applicables à leurs propriétaires.
