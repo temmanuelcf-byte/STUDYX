@@ -1,15 +1,19 @@
-import { Globe2, History } from 'lucide-react';
+import { Globe2, History, Map } from 'lucide-react';
+import { lazy, Suspense } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { PageHeader, Tabs } from '../../shared/components/ui';
-import { Badge } from '../../shared/components/Badge';
 import { MapPanel } from './MapPanel';
 import { HistoryPanel } from './HistoryPanel';
 
+const GlobePanel = lazy(() => import('./GlobePanel'));
+type AtlasTab = 'geographie' | 'globe' | 'histoire';
+
 export function AtlasPage() {
   const [params, setParams] = useSearchParams();
-  const tab = (params.get('tab') as 'geographie' | 'histoire') || 'geographie';
+  const requested = params.get('tab');
+  const tab = requested === 'globe' || requested === 'histoire' ? requested : 'geographie';
 
-  function setTab(next: 'geographie' | 'histoire') {
+  function setTab(next: AtlasTab) {
     const p = new URLSearchParams(params);
     p.set('tab', next);
     setParams(p, { replace: true });
@@ -18,22 +22,23 @@ export function AtlasPage() {
   return (
     <div>
       <PageHeader
-        eyebrow="Module 11"
         title="STUDYX Atlas"
-        description="Carte du monde et frises historiques, disponibles hors ligne après leur premier chargement."
-        actions={<Badge tone="primary">Cartes annotées · repères historiques</Badge>}
+        description="Explore le globe, annote la carte du monde ou retrouve tes repères historiques."
       />
       <div className="mb-3">
         <Tabs
           value={tab}
           onChange={setTab}
           tabs={[
-            { id: 'geographie', label: 'Géographie', icon: <Globe2 size={13} /> },
+            { id: 'geographie', label: 'Carte', icon: <Map size={13} /> },
+            { id: 'globe', label: 'Globe', icon: <Globe2 size={13} /> },
             { id: 'histoire', label: 'Histoire', icon: <History size={13} /> },
           ]}
         />
       </div>
-      {tab === 'geographie' ? <MapPanel /> : <HistoryPanel />}
+      {tab === 'geographie' && <MapPanel />}
+      {tab === 'globe' && <Suspense fallback={<p role="status">Chargement du globe…</p>}><GlobePanel /></Suspense>}
+      {tab === 'histoire' && <HistoryPanel />}
     </div>
   );
 }
