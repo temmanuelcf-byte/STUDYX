@@ -31,7 +31,7 @@ import {
   X,
 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useLiveQuery } from '../../shared/hooks/useLiveQuery';
 import { getDB } from '../../core/database/db';
 import { uid } from '../../core/ids';
@@ -367,7 +367,7 @@ function BrainCanvas() {
 
   async function syncLinks(targetId: string, prerequisiteIds: string[]) {
     const db = getDB();
-    const existing = await db.conceptLinks.where('targetId').equals(targetId).toArray();
+    const existing = await db.conceptLinks.where('targetId').equals(targetId).filter(link => link.kind === 'prerequis').toArray();
     for (const link of existing) {
       if (!prerequisiteIds.includes(link.sourceId)) await db.conceptLinks.delete(link.id);
     }
@@ -492,6 +492,7 @@ function BrainCanvas() {
 
   return (
     <div>
+      <Link to="/brain/universe" className="btn btn-soft"><Network size={16}/> Explorer Brain Universe</Link>
       <PageHeader
         eyebrow="Module 01"
         title="STUDYX Brain"

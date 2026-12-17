@@ -19,6 +19,7 @@ export const navigationGroups: NavigationGroup[] = [
   ] },
   { id: 'intelligence', label: 'Intelligence', links: [
     ['/brain', 'Brain · connaissances', Network],
+    ['/brain/universe', 'Brain Universe · 3D', Network],
     ['/ia', 'Professeur IA', Sparkles],
     ['/mastery', 'Mastery · maîtrise', Target],
     ['/mistakes', 'Mistakes · erreurs', NotebookPen],

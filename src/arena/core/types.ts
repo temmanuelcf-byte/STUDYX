@@ -53,6 +53,7 @@ export interface ConceptLink {
   sourceId: ID;
   targetId: ID;
   kind: ConceptLinkKind;
+  reason?: string;
   /** Une relation générée automatiquement doit être vérifiée par l'élève. */
   verified: boolean;
   createdAt: number;
