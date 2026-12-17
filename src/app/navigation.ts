@@ -69,6 +69,7 @@ export const navigationGroups: NavigationGroup[] = [
 
 const searchOnly: NavigationItem[] = [
   ['/atlas-monde', 'Atlas · monde', Globe2],
+  ['/space', 'Space · système solaire', Globe2],
   ['/code', 'Code · SNT', Wrench],
   ['/command', 'Command · actions', Search],
   ['/creer-cartes', 'Cartes depuis mes notes', Layers],

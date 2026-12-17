@@ -1,0 +1,25 @@
+.sx-explore-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 19rem); gap: 1rem; align-items: start; }
+.sx-explore-stage { position: relative; display: grid; min-width: 0; min-height: 340px; height: clamp(350px, 66dvh, 710px); overflow: hidden; border: 1px solid #34354c; border-radius: 12px; background: radial-gradient(ellipse at 48% 48%, #221b3a, #101324 68%); color: #edf3eb; }
+.sx-explore-stage canvas { touch-action: none; }
+.sx-explore-stage:fullscreen { width: 100%; height: 100%; border: 0; border-radius: 0; }
+.sx-explore-aspect { width: 100%; height: 100%; }
+.sx-explore-fullscreen { position: absolute; top: .7rem; right: .7rem; z-index: 2; display: grid; min-width: 44px; min-height: 44px; place-items: center; border: 1px solid #75728d; border-radius: 8px; background: #211a2c; color: #edf3eb; }
+.sx-explore-overlay { position: absolute; left: .75rem; top: .7rem; z-index: 2; }
+.sx-explore-info, .sx-explore-timeline { display: grid; gap: .6rem; padding: 1rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+.sx-explore-timeline { grid-column: 1 / -1; }
+.sx-explore-info h2 { font-size: 1.3rem; font-weight: 700; }
+.sx-explore-info h3 { font-weight: 650; }
+.sx-explore-info dl div { display: flex; justify-content: space-between; gap: .5rem; border-top: 1px solid var(--border); padding-block: .4rem; }
+.sx-explore-info dd { font-variant-numeric: tabular-nums; text-align: right; }
+.sx-explore-info select, .sx-explore-info input[type="search"], .sx-explore-timeline select { min-width: 0; min-height: 44px; border: 1px solid var(--border-strong, var(--border)); border-radius: 7px; padding: .4rem .55rem; background: var(--card-2); color: var(--text); }
+.sx-explore-info input[type="range"], .sx-explore-timeline input[type="range"] { width: 100%; min-height: 34px; }
+.sx-explore-info a, .sx-explore-timeline a { text-decoration: underline; }
+.sx-explore-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.sx-explore-fallback { overflow: auto; padding: 1rem; }
+.sx-explore-fallback ul { display: grid; gap: .25rem; }
+.sx-explore-diagram { display: block; width: 100%; height: 100%; }
+@media (max-width: 780px) {
+  .sx-explore-layout { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+  .sx-explore-timeline { grid-row: 2; }
+  .sx-explore-stage { height: min(57dvh, 520px); min-height: 300px; }
+}

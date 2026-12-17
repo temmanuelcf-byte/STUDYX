@@ -1,0 +1,5 @@
+# Sources de Space
+
+L’implémentation utilise les six éléments et les six taux de la table 1 de JPL Solar System Dynamics. Les angles sont en degrés, le demi-grand axe en unités astronomiques et les taux par siècle julien. La scène résout l’équation de Kepler puis transforme les coordonnées du plan orbital. Les rayons moyens proviennent de la table des paramètres physiques JPL pour les planètes et de la valeur nominale UAI pour le Soleil, en kilomètres. [JPL Table 1](https://ssd.jpl.nasa.gov/planets/approx_pos.html) · [JPL paramètres physiques](https://ssd.jpl.nasa.gov/planets/phys_par.html) · [UAI B3](https://arxiv.org/abs/1510.07674)
+
+Le Soleil est l’origine héliocentrique. La Terre utilise le barycentre Terre–Lune de la table. Les couleurs de la scène simplifient l’identification des objets et ne constituent pas une imagerie scientifique. L’origine temporelle affichée correspond à J2000, le 1er janvier 2000 à midi UTC dans l’interface. Le décalage entre UTC et les échelles dynamiques du JPL est ignoré dans cette approximation pédagogique.

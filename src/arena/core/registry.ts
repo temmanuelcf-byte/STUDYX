@@ -118,6 +118,12 @@ export const MODULES: ModuleDefinition[] = [
     requiresBrowser: ['Leaflet'],
   },
   {
+    id: 'space', number: '15', name: 'STUDYX Space', short: 'Space',
+    tagline: 'Le système solaire à explorer.',
+    description: 'Scène 3D, orbites approximatives JPL, comparaison des tailles et horloge de simulation.',
+    route: '/space', icon: Compass, phase: 4, group: 'Outils', enabledByDefault: true,
+  },
+  {
     id: 'code', number: '12', name: 'STUDYX Code', short: 'Code',
     tagline: 'Python et web, exécutés chez vous.',
     description:
