@@ -1,10 +1,18 @@
+@font-face {
+  font-family: Inter;
+  src: url('./fonts/inter-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Brand 01B. Keep semantic colors for scores, alerts and subject labels. */
 :root,
 [data-theme="apple-dark"] {
   --bg: #15121d;
-  --card: #20192d;
+  --card: #211a2c;
   --card-2: #2b213a;
-  --bg-elev: #352947;
+  --bg-elev: #30263c;
   --text: var(--studyx-secondary);
   --text-2: #d3cad9;
   --text-3: #bcb0cb;
@@ -92,3 +100,9 @@
 .auth-page .auth-story > p { color: var(--pub-muted); }
 .public-page :is(.public-eyebrow,.public-hero em,.public-section h2 em,.public-final em),
 .auth-page .auth-story h1 em { color: var(--studyx-secondary-warm); }
+
+/* A solid selection color keeps small calendar labels legible in both themes. */
+.studyx-shell .ref-month-grid button[aria-pressed="true"] {
+  background: var(--studyx-primary);
+  color: #fff;
+}

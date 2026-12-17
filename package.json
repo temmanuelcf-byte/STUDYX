@@ -31,7 +31,8 @@
     "test:a11y": "node tests/accessibility-browser.mjs",
     "verify:local": "npm test && npm run build && npm run test:release",
     "arena:css": "node scripts/build-arena-css.mjs",
-    "predev": "npm run arena:css"
+    "predev": "npm run arena:css",
+    "arena:check-deliveries": "node --experimental-strip-types scripts/check-arena-deliveries.mjs"
   },
   "dependencies": {
     "@codemirror/lang-css": "^6.3.1",

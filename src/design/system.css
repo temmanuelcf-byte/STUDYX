@@ -1,0 +1,76 @@
+/* Shared primitives. Semantic theme values come from the 01B theme. */
+:root {
+  --sx-space-1: .25rem;
+  --sx-space-2: .5rem;
+  --sx-space-3: .75rem;
+  --sx-space-4: 1rem;
+  --sx-space-6: 1.5rem;
+  --sx-space-8: 2rem;
+  --sx-text-sm: .875rem;
+  --sx-text-base: 1rem;
+  --sx-text-title: clamp(1.75rem, 3vw, 2.5rem);
+  --sx-radius-control: 8px;
+  --sx-radius-panel: 12px;
+  --sx-control-height: 44px;
+  --sx-border: 1px solid var(--border-strong);
+  --sx-shadow-dialog: 0 16px 48px #100a1b55;
+  --sx-transition: 140ms ease-out;
+}
+
+.sxui-stack { display: grid; gap: var(--sx-space-4); min-width: 0; }
+.sxui-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sx-space-2); }
+.sxui-grid { display: grid; gap: var(--sx-space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+.sxui-page { max-width: 1080px; margin-inline: auto; }
+.sxui-page h1 { font-size: var(--sx-text-title); line-height: 1.18; letter-spacing: -.035em; }
+.sxui-page h2 { font-size: 1.125rem; }
+.sxui-page p { color: var(--text-2); }
+.sxui-surface { min-width: 0; padding: var(--sx-space-4); border: var(--sx-border); border-radius: var(--sx-radius-panel); background: var(--card); }
+.sxui-button, .sxui-control {
+  min-height: var(--sx-control-height);
+  min-width: 0;
+  padding: var(--sx-space-2) var(--sx-space-3);
+  border: var(--sx-border);
+  border-radius: var(--sx-radius-control);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  transition: background var(--sx-transition), border-color var(--sx-transition);
+}
+.sxui-button { display: inline-flex; gap: var(--sx-space-2); align-items: center; justify-content: center; font-weight: 600; cursor: pointer; }
+.sxui-button:enabled:hover { background: var(--card-2); border-color: var(--accent); }
+.sxui-button:enabled:active { background: var(--bg-elev); }
+.sxui-button[data-variant="primary"] { background: var(--studyx-gradient-action); color: var(--studyx-ink-action); border-color: var(--studyx-accent); }
+.sxui-button[data-variant="primary"]:enabled:hover, .sxui-button[data-variant="primary"]:enabled:active { background: var(--studyx-accent-light); }
+.sxui-button[data-variant="quiet"] { border-color: transparent; background: transparent; }
+.sxui-button[data-variant="danger"] { color: var(--err); }
+.sxui-button:disabled { opacity: .58; cursor: not-allowed; }
+.sxui-icon-button { width: var(--sx-control-height); padding: 0; }
+.sxui-button:focus-visible, .sxui-control:focus-visible, .sxui-page summary:focus-visible { outline: 2px solid var(--studyx-focus); outline-offset: 3px; }
+.sxui-field { display: grid; gap: var(--sx-space-2); min-width: 0; }
+.sxui-control { width: 100%; }
+.sxui-field small { color: var(--text-2); }
+.sxui-control[aria-invalid="true"] { border-color: var(--err); }
+.sxui-field small[data-error="true"] { color: var(--err); }
+.sxui-badge { border: var(--sx-border); border-radius: 6px; padding: var(--sx-space-1) var(--sx-space-2); font-size: var(--sx-text-sm); }
+.sxui-progress { display: grid; grid-template-columns: 1fr auto; gap: var(--sx-space-2); }
+.sxui-progress progress { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
+.sxui-feedback { display: flex; align-items: flex-start; flex-wrap: wrap; gap: var(--sx-space-3); }
+.sxui-feedback h2 { font-size: var(--sx-text-base); }
+.sxui-feedback p { color: var(--text-2); }
+.sxui-dialog { width: min(94vw, 440px); max-height: 85dvh; margin: auto; padding: var(--sx-space-6); border: var(--sx-border); border-radius: var(--sx-radius-panel); background: var(--card); color: var(--text); box-shadow: var(--sx-shadow-dialog); }
+.sxui-dialog h2 { margin-bottom: var(--sx-space-4); }
+.sxui-dialog::backdrop { background: #100a1b99; }
+.sxui-skeleton { display: grid; gap: var(--sx-space-3); }
+.sxui-skeleton > div { height: 72px; border-radius: var(--sx-radius-panel); background: var(--card-2); }
+.sxui-skeleton > div:first-child { height: 112px; }
+.sxui-spinner { animation: sxui-spin 1s linear infinite; }
+@keyframes sxui-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .sxui-spinner { animation: none; }
+  .sxui-button, .sxui-control { transition: none; }
+}
+
+@media (max-width: 650px) {
+  .studyx-shell:not(.mobile-open) .app-sidebar { visibility: hidden; }
+  .studyx-shell .mobile-bottom :is(a,button) { min-height: var(--sx-control-height); }
+}

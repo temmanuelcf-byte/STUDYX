@@ -35,3 +35,8 @@
 .public-brand .studyx-wordmark img { width: clamp(94px, 22vw, 128px); }
 .app-sidebar .brand { gap: 11px; }
 .app-sidebar .brand small { display: block; margin-top: 5px; }
+
+.studyx-shell .studyx-logo-dark { display: block; }
+[data-theme="apple-light"] .studyx-shell .studyx-logo-dark { display: none; }
+[data-theme="apple-light"] .studyx-shell .studyx-logo-light { display: block; }
+.sxui-monochrome { background: #15121d; padding: 5px; box-sizing: content-box; border-radius: 6px; }

@@ -1,5 +1,9 @@
 # STUDYX
 
+**Learn without limits.**
+
+[Plan V2](docs/v2/STUDYX_MASTERPLAN.md) · [Avancement](docs/v2/IMPLEMENTATION_PROGRESS.md) · [Tests](docs/v2/TEST_REPORT.md)
+
 Application scolaire SPA/PWA, en français, sans serveur applicatif ni clé API obligatoire. Cette livraison fusionne les moteurs locaux et les contenus des projets fournis, avec une interface React/Vite inspirée de FINANCEX.
 
 ## Bibliothèque de cours et de livres · 1.3.0

@@ -7,6 +7,7 @@
  --studyx-accent-light:#32C4E0;
  --studyx-gradient-brand:linear-gradient(135deg,#43129A,#792EF0);
  --studyx-gradient-action:linear-gradient(90deg,#08B0D1,#32C4E0);
+ --studyx-gradient-surface:linear-gradient(135deg,#EDF3EB,#DFCCB2);
  --studyx-gradient-ai:linear-gradient(120deg,#43129A,#792EF0,#08B0D1);
  --studyx-font-family:Inter,Arial,sans-serif;
 }
