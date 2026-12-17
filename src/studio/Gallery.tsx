@@ -3,7 +3,7 @@
 
 import React, { useCallback, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { studioStorage } from './db.ts';
+import { studioStorage } from './workspaceStorage.ts';
 import { DOC_TYPES, DOC_TYPE_LABEL, PAGE_SIZE, createDocument } from './templates.ts';
 import { buildPageSvg, svgDataUrl } from './exportSvg.ts';
 import { inlineKatexCss } from './katexCss.ts';
@@ -146,8 +146,12 @@ export default function Gallery() {
   const importJson = async (file: File | undefined) => {
     if (!file) return;
     try {
+      if (file.size > 12_000_000) throw new Error('taille');
       const parsed = JSON.parse(await file.text()) as StudioDoc;
-      if (!parsed || !Array.isArray(parsed.pages) || !parsed.pages.length) throw new Error('structure');
+      if (!parsed || !Array.isArray(parsed.pages) || !parsed.pages.length || parsed.pages.length > 200 ||
+        parsed.pages.some(page => !page || !Array.isArray(page.elements) || page.elements.length > 500 ||
+          page.elements.some(element => !element || typeof element.id !== 'string' ||
+            (element.kind === 'image' && !/^data:image\/(?:png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/i.test(element.src))))) throw new Error('structure');
       const existing = await studioStorage.listMetas();
       const doc: StudioDoc = {
         id: existing.some((m) => m.id === parsed.id) ? uid('doc') : parsed.id || uid('doc'),

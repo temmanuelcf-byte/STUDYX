@@ -1,6 +1,6 @@
 # Contributions Arena à STUDYX V2
 
-Les six agents travaillent hors du dépôt. Chaque ZIP est renseigné dans ce tableau à sa réception. **Aucune livraison reçue à ce stade.**
+Les six agents travaillent hors du dépôt. Chaque ZIP est renseigné dans ce tableau à sa réception. Les trois branches GitHub ci-dessous sont intégrées sur la branche locale `arena-integration`.
 
 | Agent | Cible annoncée | Clé de contribution | Point d’intégration prévu | État |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@ Les six agents travaillent hors du dépôt. Chaque ZIP est renseigné dans ce ta
 | 3 | 1 000 exercices | `exercise` | Banque de questions, corrigés, saisie des tentatives | En cours chez l’agent |
 | 4 | Notes et Apple Pencil | `notes` | Cahiers, IndexedDB de l’espace courant et blobs | En cours chez l’agent |
 | 5 | Calcul, graphes et géométrie | `math` | `arena/modules/math`, Math.js et JSXGraph | En cours chez l’agent |
-| 6 | 100 séances | `session` | Lecteur de séance, références aux exercices et laboratoires | En cours chez l’agent |
+| 6 | 100 séances | `session` | Lecteur de séance, références aux exercices et laboratoires | Intégré localement depuis GitHub |
 
 Le projet hôte avance sur navigation, tokens et modèle commun. Les objectifs annoncés ne comptent que les objets acceptés après revue. Un lot partiel peut être validé sans attendre le quota final.
 
@@ -60,6 +60,8 @@ Le contrat décrit du contenu statique. Le stockage de notes et de progression p
 
 | Lot | Agent | Empreinte ZIP | Reçus / retenus | Écarts et tests | Commit |
 |---|---|---|---|---|---|
-| Aucun lot reçu | — | — | — | — | — |
+| Séances de seconde | 6 | Branche GitHub | 100 / 100 | Dix séances indiquées comme relues dans la livraison | `3b59c68` |
+| Mémoire (hors des six lots annoncés) | — | Branche GitHub | 100 / 100 | FSRS, historique ajouté aux espaces existants | `7cc3bc8` |
+| Studio visuel (hors des six lots annoncés) | — | Branche GitHub | 1 module / 1 | Stockage dans la sauvegarde STUDYX, route distincte | `f54d5d9` |
 
 États à renseigner : reçu, en revue, corrections demandées, accepté, intégré.

@@ -10,6 +10,8 @@ import { registerHooks } from 'node:module';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
+const PROJECT_SOURCE = new URL('../../src/', import.meta.url).href;
+
 const TS_EXTENSIONS = ['.ts', '.tsx', '.mjs', '.js', '.json'];
 
 function isRelative(specifier) {
@@ -40,7 +42,7 @@ registerHooks({
   load(url, context, nextLoad) {
     // Les imports JSON sont écrits sans attribut `with { type: 'json' }`
     // (syntaxe Vite) : on les convertit en module ES.
-    if (url.endsWith('.json')) {
+    if (url.startsWith(PROJECT_SOURCE) && url.endsWith('.json') && !context.importAttributes?.type) {
       const source = readFileSync(fileURLToPath(url), 'utf8');
       return { format: 'module', source: `export default ${source};`, shortCircuit: true };
     }

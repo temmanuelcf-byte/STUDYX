@@ -23,3 +23,10 @@ Achever les fondations en convergeant avec les primitives Arena et en documentan
 - Six formats de livraison versionnés, espace de réception hors build et contrôle statique sans import de code tiers. Voir [ARENA_AGENTS.md](../ARENA_AGENTS.md).
 - Cinq catégories à identifiants stables, raccourcis mobiles Accueil, Planning, Devoirs et Réviser. Les états de repli V2 initialisent leur lecture depuis les anciennes préférences et s’enregistrent séparément lors d’un changement. Les favoris et chemins historiques sont préservés.
 - Les composants et contenus reçus seront adaptés aux services existants. Aucun lot Arena n’est intégré à ce stade.
+
+## Intégration des trois branches GitHub
+
+- Sessions est accessible dans Apprentissage. Les 100 séances s’appuient sur les services de tentatives de STUDYX. La reprise d’une séance en cours après fermeture reste à implémenter.
+- Mémoire ajoute FSRS et 100 flashcards. Les anciens paquets restent accessibles. La table d’historique est créée dans les espaces existants lors de l’initialisation.
+- Studio visuel est accessible dans Outils. La route /studio reste celle du studio texte. Les documents visuels sont conservés dans le même espace et la même sauvegarde que les autres données STUDYX. Les images JSON importées sont limitées aux formats raster intégrés et les SVG des flashcards sont affichés comme images.
+- Compilation et essai de navigation/rechargement en Chromium exécutés. Aucune mise en production ni mise à jour de la branche GitHub main.

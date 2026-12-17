@@ -68,7 +68,7 @@ const QUIZ_FONT = UI_FONT;
 /** Carte de quiz autonome (styles en ligne) : écran et export partagent ce HTML.
  * `choice` = index choisi en aperçu, null en mode édition. */
 export function quizHtml(el: QuizElement, choice: number | null): string {
-  const accent = el.accent || '#43129A';
+  const accent = /^#[0-9a-f]{6}$/i.test(el.accent ?? '') ? el.accent : '#43129A';
   const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
   const scored = choice !== null && el.correct >= 0 && el.correct < el.answers.length;
   const rows = el.answers

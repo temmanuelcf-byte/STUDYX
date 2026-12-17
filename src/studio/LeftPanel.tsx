@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { useStudio } from './store.ts';
 import { SNIPPETS } from './templates.ts';
 import type { ElementKind, StudioTemplate } from './types.ts';
-import { studioStorage } from './db.ts';
+import { studioStorage } from './workspaceStorage.ts';
 import { beginPanelDrag } from './dnd.ts';
 import { Sigma, Image as ImageIcon, ListChecks, Type } from 'lucide-react';
 

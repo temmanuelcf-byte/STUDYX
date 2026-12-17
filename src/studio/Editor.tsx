@@ -10,7 +10,7 @@ import LeftPanel from './LeftPanel.tsx';
 import PropertiesPanel from './PropertiesPanel.tsx';
 import LayersPanel from './LayersPanel.tsx';
 import PagePanel from './PagePanel.tsx';
-import { studioStorage } from './db.ts';
+import { studioStorage } from './workspaceStorage.ts';
 import { inlineKatexCss } from './katexCss.ts';
 import { downloadText, exportDocPdf, exportPagePng, exportPageSvg, safeName } from './exportImage.ts';
 import { currentPage } from './model.ts';

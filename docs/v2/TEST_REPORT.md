@@ -36,3 +36,11 @@ Mesures issues des logs Vite. Le chunk WebLLM reste à 5 530,52 kB et déclenche
 - `tests/workspace-navigation-browser.mjs` : catégories, préférence IndexedDB après rechargement, reprise des anciennes préférences, rail à 1 000 px et menu mobile à 390 px, testés sur Chromium.
 - `tests/accessibility-browser.mjs` : six routes contrôlées, aucune violation axe sur les contrôles exécutés.
 - Les livraisons Arena ont été simulées avec des données de test. La validation scientifique, les essais Apple Pencil et la revue des sources réelles sont à faire à réception. Aucun déploiement.
+
+## Intégration de Sessions, Mémoire et Studio
+
+- Installation des dépendances figées avec `npm ci --ignore-scripts`. Seul ajout de dépendance, fake-indexeddb pour les tests.
+- `npm test` : 209 réussis. Vérifications du catalogue de séances, des 100 flashcards, du moteur FSRS, de l’isolation des documents Studio et de leur présence dans l’export.
+- `npm run build:sites` : réussi. Le budget WebLLM reste à traiter.
+- `tests/arena-joined-browser.mjs` : ouverture des trois modules, séance Vecteurs, chargement des 100 flashcards, création d’une fiche dans Studio visuel et ouverture de cette fiche après rechargement. Studio texte reste accessible.
+- Aucun test de reprise d’une séance en cours ni d’import PRONOTE avec un compte réel.

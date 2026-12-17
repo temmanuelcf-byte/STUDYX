@@ -27,7 +27,7 @@ import {
   uid,
 } from './model.ts';
 import { emptyHistory, recordHistory, redoHistory, shouldRecord, undoHistory, type History } from './history.ts';
-import { studioStorage } from './db.ts';
+import { studioStorage } from './workspaceStorage.ts';
 import { createDocument } from './templates.ts';
 
 export interface DragAsset {

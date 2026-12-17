@@ -274,4 +274,3 @@ export function createStudioStorage(preference: 'auto' | BackendKind = 'auto'): 
 }
 
 /** Instance partagée (un seul éditeur à la fois). */
-export const studioStorage = createStudioStorage();
