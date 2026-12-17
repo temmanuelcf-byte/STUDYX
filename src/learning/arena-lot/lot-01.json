@@ -1,0 +1,1952 @@
+[
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-abx",
+    "title": "Coordonnées et norme — abx",
+    "prompt": "A(−2 ; 3), B(4 ; −5). Quelle est l’abscisse de AB ?",
+    "answer": "6",
+    "solution": [
+      "4 − (−2) = 6."
+    ],
+    "hints": [
+      {
+        "text": "Écris xB − xA."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 6,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-aby",
+    "title": "Coordonnées et norme — aby",
+    "prompt": "A(−2 ; 3), B(4 ; −5). Quelle est l’ordonnée de AB ?",
+    "answer": "-8",
+    "solution": [
+      "−5 − 3 = −8."
+    ],
+    "hints": [
+      {
+        "text": "Soustrais l’ordonnée du point initial."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -8,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-norme-345",
+    "title": "Coordonnées et norme — norme 345",
+    "prompt": "A(1 ; −1), B(4 ; 3). Quelle est la norme de AB ?",
+    "answer": "5",
+    "solution": [
+      "AB = (3 ; 4). La norme vaut √(9 + 16) = 5."
+    ],
+    "hints": [
+      {
+        "text": "Le déplacement horizontal vaut 3."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 5,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-norme-axe",
+    "title": "Coordonnées et norme — norme axe",
+    "prompt": "P(−7 ; 4), Q(−2 ; 4). Calcule la norme de QP.",
+    "answer": "5",
+    "solution": [
+      "QP = (−5 ; 0). La norme vaut 5."
+    ],
+    "hints": [
+      {
+        "text": "Les ordonnées sont identiques."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 5,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-norme-axes",
+    "title": "Coordonnées et norme — norme axes",
+    "prompt": "u = (5 ; −12) dans un repère orthonormé. Calcule sa norme.",
+    "answer": "13",
+    "solution": [
+      "√(25 + 144) = 13."
+    ],
+    "hints": [
+      {
+        "text": "Applique Pythagore."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 13,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-point-bx",
+    "title": "Coordonnées et norme — point bx",
+    "prompt": "A(−3 ; 2) et AB = (7 ; −4). Trouve l’abscisse de B.",
+    "answer": "4",
+    "solution": [
+      "xB = −3 + 7 = 4."
+    ],
+    "hints": [
+      {
+        "text": "Écris xB − xA = 7."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 4,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-point-ay",
+    "title": "Coordonnées et norme — point ay",
+    "prompt": "B(4 ; −1) et AB = (−2 ; 5). Trouve l’ordonnée de A.",
+    "answer": "-6",
+    "solution": [
+      "yA = −1 − 5 = −6."
+    ],
+    "hints": [
+      {
+        "text": "Isole yA dans yB − yA = 5."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -6,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-oppose",
+    "title": "Coordonnées et norme — oppose",
+    "prompt": "CD a pour coordonnées (−2 ; −9). Donne l’ordonnée de DC.",
+    "answer": "9",
+    "solution": [
+      "DC = (2 ; 9) : chaque composante change de signe."
+    ],
+    "hints": [
+      {
+        "text": "DC fait le trajet inverse."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 9,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-zero",
+    "title": "Coordonnées et norme — zero",
+    "prompt": "A et B désignent le même point. Quelle est la norme de AB ?",
+    "answer": "0",
+    "solution": [
+      "La norme du vecteur nul vaut 0."
+    ],
+    "hints": [
+      {
+        "text": "Les deux écarts sont nuls."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 0,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-coord-pente",
+    "title": "Coordonnées et norme — pente",
+    "prompt": "A(2 ; 0) et B(6 ; 2). Quel est le coefficient directeur de (AB) ?",
+    "answer": "0.5",
+    "solution": [
+      "(2 − 0)/(6 − 2) = 1/2."
+    ],
+    "hints": [
+      {
+        "text": "Divise le dénivelé par le déplacement horizontal."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Inverser le point de départ et le point d’arrivée."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 0.5,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-somme-x",
+    "title": "Opérations vectorielles — somme x",
+    "prompt": "u = (3 ; −1) et v = (−5 ; 7). Calcule l’abscisse de u + v.",
+    "answer": "-2",
+    "solution": [
+      "3 − 5 = −2."
+    ],
+    "hints": [
+      {
+        "text": "Additionne les abscisses."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -2,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-difference-y",
+    "title": "Opérations vectorielles — difference y",
+    "prompt": "u = (2 ; 8) et v = (−2 ; −3). Calcule l’ordonnée de u − v.",
+    "answer": "11",
+    "solution": [
+      "8 − (−3) = 11."
+    ],
+    "hints": [
+      {
+        "text": "Soustraire un négatif revient à ajouter."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 11,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-scalaire-x",
+    "title": "Opérations vectorielles — scalaire x",
+    "prompt": "u = (−2 ; 5). Calcule l’abscisse de −3u.",
+    "answer": "6",
+    "solution": [
+      "(−3) × (−2) = 6."
+    ],
+    "hints": [
+      {
+        "text": "Multiplie la composante par −3."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 6,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-scalaire-norme",
+    "title": "Opérations vectorielles — scalaire norme",
+    "prompt": "La norme de u est 7. Calcule la norme de −2u.",
+    "answer": "14",
+    "solution": [
+      "La norme vaut la valeur absolue de −2 multipliée par 7, soit 14."
+    ],
+    "hints": [
+      {
+        "text": "Le signe inverse le sens."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 14,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-trajet",
+    "title": "Opérations vectorielles — trajet",
+    "prompt": "AB = (4 ; −2), BC = (−1 ; 5). Quelle est l’ordonnée de AC ?",
+    "answer": "3",
+    "solution": [
+      "−2 + 5 = 3."
+    ],
+    "hints": [
+      {
+        "text": "Utilise AC = AB + BC."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 3,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-retour",
+    "title": "Opérations vectorielles — retour",
+    "prompt": "U, V, W forment un trajet fermé U → V → W → U. Quelle est la norme de UV + VW + WU ?",
+    "answer": "0",
+    "solution": [
+      "La somme vaut UU, le vecteur nul."
+    ],
+    "hints": [
+      {
+        "text": "Compare le départ et l’arrivée."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 0,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-parallelogramme-x",
+    "title": "Opérations vectorielles — parallelogramme x",
+    "prompt": "A(1 ; 2), B(5 ; 3), C(7 ; 6). Quelle est l’abscisse de D pour que ABCD soit un parallélogramme ?",
+    "answer": "3",
+    "solution": [
+      "BC = (2 ; 3), donc D = (3 ; 5)."
+    ],
+    "hints": [
+      {
+        "text": "Dans l’ordre ABCD, AD = BC."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 3,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-parallelogramme-y",
+    "title": "Opérations vectorielles — parallelogramme y",
+    "prompt": "P(0 ; −3), Q(4 ; −1), R(2 ; 5). Quelle est l’ordonnée de S pour que PQRS soit un parallélogramme ?",
+    "answer": "3",
+    "solution": [
+      "QR a pour ordonnée 5 − (−1) = 6. L’ordonnée de S vaut −3 + 6 = 3."
+    ],
+    "hints": [
+      {
+        "text": "PS = QR."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 3,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-compensation",
+    "title": "Opérations vectorielles — compensation",
+    "prompt": "u = (−6 ; 7). La somme u + v est nulle. Quelle est l’abscisse de v ?",
+    "answer": "6",
+    "solution": [
+      "−6 + 6 = 0."
+    ],
+    "hints": [
+      {
+        "text": "v est le vecteur opposé de u."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 6,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-chasles-chaine",
+    "title": "Opérations vectorielles — chaine",
+    "prompt": "AB = (1 ; 2), BC = (−2 ; 0), CD = (4 ; −3). Quelle est l’abscisse de AD ?",
+    "answer": "3",
+    "solution": [
+      "1 − 2 + 4 = 3."
+    ],
+    "hints": [
+      {
+        "text": "Enchaîne les trois déplacements."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-09",
+    "conceptIds": [
+      "lesson:math-09"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-09"
+    ],
+    "commonMistakes": [
+      "Mélanger abscisses et ordonnées."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 3,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-det-positif",
+    "title": "Déterminant et alignement — det positif",
+    "prompt": "u = (3 ; 1), v = (2 ; 7). Calcule det(u, v).",
+    "answer": "19",
+    "solution": [
+      "3 × 7 − 1 × 2 = 19."
+    ],
+    "hints": [
+      {
+        "text": "Calcule xᵤ yᵥ − yᵤ xᵥ."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 19,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-det-signe",
+    "title": "Déterminant et alignement — det signe",
+    "prompt": "u = (1 ; 4), v = (3 ; 2). Calcule det(u, v).",
+    "answer": "-10",
+    "solution": [
+      "1 × 2 − 4 × 3 = −10."
+    ],
+    "hints": [
+      {
+        "text": "L’ordre des vecteurs fixe le signe."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -10,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-det-inverse",
+    "title": "Déterminant et alignement — det inverse",
+    "prompt": "On sait que det(u, v) = 8. Combien vaut det(v, u) ?",
+    "answer": "-8",
+    "solution": [
+      "det(v, u) = −det(u, v) = −8."
+    ],
+    "hints": [
+      {
+        "text": "Échanger les deux colonnes change le signe."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -8,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-det-zero",
+    "title": "Déterminant et alignement — det zero",
+    "prompt": "u = (2 ; −5), v = (−6 ; 15). Calcule det(u, v).",
+    "answer": "0",
+    "solution": [
+      "v = −3u. Le déterminant vaut 30 − 30 = 0."
+    ],
+    "hints": [
+      {
+        "text": "Identifie le multiple de u."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 0,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-multiple",
+    "title": "Déterminant et alignement — multiple",
+    "prompt": "u = (4 ; −3), v = (−12 ; 9). Quel est le réel t tel que v = tu ?",
+    "answer": "-3",
+    "solution": [
+      "−12 ÷ 4 = −3 et (−3) × (−3) = 9."
+    ],
+    "hints": [
+      {
+        "text": "Compare les abscisses, puis vérifie les ordonnées."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -3,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-parametre",
+    "title": "Déterminant et alignement — parametre",
+    "prompt": "u = (2 ; 3), v = (8 ; k). Quelle valeur de k rend les deux vecteurs colinéaires ?",
+    "answer": "12",
+    "solution": [
+      "2k − 24 = 0, donc k = 12."
+    ],
+    "hints": [
+      {
+        "text": "Annule le déterminant."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 12,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-alignement",
+    "title": "Déterminant et alignement — alignement",
+    "prompt": "A(1 ; 2), B(3 ; 5), C(5 ; 8). Calcule det(AB, AC).",
+    "answer": "0",
+    "solution": [
+      "AB = (2 ; 3), AC = (4 ; 6), d’où 2 × 6 − 3 × 4 = 0."
+    ],
+    "hints": [
+      {
+        "text": "Calcule les deux déplacements depuis A."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 0,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-alignment-param",
+    "title": "Déterminant et alignement — alignment param",
+    "prompt": "A(0 ; 1), B(2 ; 5), C(5 ; y). Donne y pour que A, B et C soient alignés.",
+    "answer": "11",
+    "solution": [
+      "2(y − 1) − 20 = 0, donc y = 11."
+    ],
+    "hints": [
+      {
+        "text": "AB = (2 ; 4) et AC = (5 ; y − 1)."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 11,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-aire",
+    "title": "Déterminant et alignement — aire",
+    "prompt": "Les côtés d’un parallélogramme issus d’un sommet sont u = (4 ; 2), v = (3 ; −1). Calcule son aire.",
+    "answer": "10",
+    "solution": [
+      "det(u, v) = −4 − 6 = −10. L’aire vaut 10."
+    ],
+    "hints": [
+      {
+        "text": "L’aire est la valeur absolue du déterminant."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 10,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-det-zero-dependance",
+    "title": "Déterminant et alignement — zero dependance",
+    "prompt": "On pose u = (0 ; 0) et v = (4 ; 8). Calcule det(u, v).",
+    "answer": "0",
+    "solution": [
+      "0 × 8 − 0 × 4 = 0."
+    ],
+    "hints": [
+      {
+        "text": "Chaque produit contient une composante nulle."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-10",
+    "conceptIds": [
+      "lesson:math-10"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-10"
+    ],
+    "commonMistakes": [
+      "Oublier la soustraction du second produit."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 0,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-image",
+    "title": "Fonctions affines — image",
+    "prompt": "Avec f(x) = 2x − 3, calcule f(5).",
+    "answer": "7",
+    "solution": [
+      "2 × 5 − 3 = 7."
+    ],
+    "hints": [
+      {
+        "text": "Remplace x par 5."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 7,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-image-neg",
+    "title": "Fonctions affines — image neg",
+    "prompt": "Avec g(x) = −3x + 4, calcule g(−2).",
+    "answer": "10",
+    "solution": [
+      "(−3) × (−2) + 4 = 10."
+    ],
+    "hints": [
+      {
+        "text": "Le produit de deux négatifs est positif."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 10,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-antecedent",
+    "title": "Fonctions affines — antecedent",
+    "prompt": "Pour f(x) = 4x − 7, trouve l’antécédent de 5.",
+    "answer": "3",
+    "solution": [
+      "4x = 12, donc x = 3."
+    ],
+    "hints": [
+      {
+        "text": "Résous 4x − 7 = 5."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 3,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-zero-f",
+    "title": "Fonctions affines — zero f",
+    "prompt": "Résous f(x) = 0 pour f(x) = 1,5x − 2. Donne la réponse exacte sous forme de fraction.",
+    "answer": "4/3",
+    "solution": [
+      "x = 2 ÷ (3/2) = 4/3."
+    ],
+    "hints": [
+      {
+        "text": "Écris 1,5 = 3/2."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "rational",
+      "numerator": 4,
+      "denominator": 3
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-intercept",
+    "title": "Fonctions affines — intercept",
+    "prompt": "La droite y = −8x + 6 coupe l’axe des ordonnées en (0 ; b). Donne b.",
+    "answer": "6",
+    "solution": [
+      "Pour x = 0, y = 6."
+    ],
+    "hints": [
+      {
+        "text": "Sur l’axe des ordonnées, x vaut zéro."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 6,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-slope",
+    "title": "Fonctions affines — slope",
+    "prompt": "Une droite passe par (−1 ; −3) et (3 ; 5). Calcule son coefficient directeur.",
+    "answer": "2",
+    "solution": [
+      "[5 − (−3)]/[3 − (−1)] = 8/4 = 2."
+    ],
+    "hints": [
+      {
+        "text": "Divise l’écart d’ordonnées par l’écart d’abscisses."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 2,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-difference",
+    "title": "Fonctions affines — difference",
+    "prompt": "Pour f(x) = −2x + 6, calcule f(7) − f(4).",
+    "answer": "-6",
+    "solution": [
+      "L’écart horizontal vaut 3. La variation vaut −2 × 3 = −6."
+    ],
+    "hints": [
+      {
+        "text": "La constante s’annule."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -6,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-intersection",
+    "title": "Fonctions affines — intersection",
+    "prompt": "Trouve l’abscisse du point d’intersection des droites y = 3x − 1 et y = x + 7.",
+    "answer": "4",
+    "solution": [
+      "3x − 1 = x + 7, soit 2x = 8, donc x = 4."
+    ],
+    "hints": [
+      {
+        "text": "Égalise les deux expressions de y."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 4,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-constante",
+    "title": "Fonctions affines — constante",
+    "prompt": "f est affine et son coefficient directeur est nul. Sachant f(3) = −2, calcule f(18).",
+    "answer": "-2",
+    "solution": [
+      "f(x) = −2 pour tout réel x."
+    ],
+    "hints": [
+      {
+        "text": "Un coefficient directeur nul correspond à une fonction constante."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -2,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-affine-forfait",
+    "title": "Fonctions affines — forfait",
+    "prompt": "Un trajet coûte 4 euros de prise en charge puis 1,5 euro par kilomètre. Calcule le prix pour 8 km, en euros.",
+    "answer": "16",
+    "solution": [
+      "4 + 1,5 × 8 = 16 €."
+    ],
+    "hints": [
+      {
+        "text": "Sépare le coût fixe du coût proportionnel."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-15",
+    "conceptIds": [
+      "lesson:math-15"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-15"
+    ],
+    "commonMistakes": [
+      "Confondre image et antécédent."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 16,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-carre-neg",
+    "title": "Fonction carré et prolongement — carre neg",
+    "prompt": "Pour f(x) = x², calcule f(−3).",
+    "answer": "9",
+    "solution": [
+      "(−3) × (−3) = 9."
+    ],
+    "hints": [
+      {
+        "text": "Multiplie −3 par lui-même."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 9,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-carre-fraction",
+    "title": "Fonction carré et prolongement — carre fraction",
+    "prompt": "Pour f(x) = x², calcule f(3/2).",
+    "answer": "2.25",
+    "solution": [
+      "(3/2)² = 9/4 = 2,25."
+    ],
+    "hints": [
+      {
+        "text": "Élève le numérateur et le dénominateur au carré."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 2.25,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-carre-antecedent",
+    "title": "Fonction carré et prolongement — carre antecedent",
+    "prompt": "Donne le plus petit réel dont le carré vaut 16.",
+    "answer": "-4",
+    "solution": [
+      "Les solutions sont −4 et 4. La plus petite est −4."
+    ],
+    "hints": [
+      {
+        "text": "Deux réels opposés ont le même carré."
+      }
+    ],
+    "difficulty": 1,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -4,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-sommet-axe",
+    "title": "Fonction carré et prolongement — sommet axe",
+    "prompt": "Pour f(x) = (x − 2)² + 3, donne l’abscisse du sommet.",
+    "answer": "2",
+    "solution": [
+      "Le minimum est atteint pour x = 2."
+    ],
+    "hints": [
+      {
+        "text": "Quand le terme carré est-il nul ?"
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 2,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 2,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-maximum",
+    "title": "Fonction carré et prolongement — maximum",
+    "prompt": "Pour f(x) = −2(x + 1)² + 7, quelle est la valeur maximale ?",
+    "answer": "7",
+    "solution": [
+      "Le maximum, atteint en x = −1, vaut 7."
+    ],
+    "hints": [
+      {
+        "text": "Le terme −2(x + 1)² est inférieur ou égal à zéro."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 7,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-racine-grande",
+    "title": "Fonction carré et prolongement — racine grande",
+    "prompt": "Pour f(x) = (x − 1)² − 4, trouve le plus grand zéro.",
+    "answer": "3",
+    "solution": [
+      "Les zéros sont −1 et 3. Le plus grand est 3."
+    ],
+    "hints": [
+      {
+        "text": "Écris x − 1 = 2 ou x − 1 = −2."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 3,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-symetrie",
+    "title": "Fonction carré et prolongement — symetrie",
+    "prompt": "Pour f(x) = (x − 3)² − 1, trouve x différent de 5 tel que f(x) = f(5).",
+    "answer": "1",
+    "solution": [
+      "5 est à droite de 3 de deux unités, donc l’autre abscisse est 1."
+    ],
+    "hints": [
+      {
+        "text": "Cherche le symétrique de 5 autour de 3."
+      }
+    ],
+    "difficulty": 2,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 1,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-sans-zero",
+    "title": "Fonction carré et prolongement — sans zero",
+    "prompt": "Combien de zéros réels possède f(x) = (x + 2)² + 1 ?",
+    "answer": "0",
+    "solution": [
+      "Le minimum vaut 1. La fonction est strictement positive."
+    ],
+    "hints": [
+      {
+        "text": "Compare le minimum à zéro."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 0,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-contact",
+    "title": "Fonction carré et prolongement — contact",
+    "prompt": "Combien de zéros réels possède g(x) = −(x − 2)² ?",
+    "answer": "1",
+    "solution": [
+      "x − 2 = 0 donne l’unique zéro x = 2."
+    ],
+    "hints": [
+      {
+        "text": "Le carré doit être nul."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": 1,
+      "tolerance": 1e-8
+    }
+  },
+  {
+    "kind": "exercise",
+    "format": "calcul",
+    "id": "arena:exercise:lot01-carre-eval-canonique",
+    "title": "Fonction carré et prolongement — eval canonique",
+    "prompt": "Pour f(x) = −2(x + 1)² + 5, calcule f(1).",
+    "answer": "-3",
+    "solution": [
+      "f(1) = −2 × 4 + 5 = −3."
+    ],
+    "hints": [
+      {
+        "text": "Calcule d’abord x + 1, puis son carré."
+      }
+    ],
+    "difficulty": 3,
+    "subjectId": "math",
+    "lessonId": "math-16",
+    "conceptIds": [
+      "lesson:math-16"
+    ],
+    "rubric": {
+      "points": 1,
+      "expected": "La valeur numérique demandée"
+    },
+    "durationMinutes": 4,
+    "prerequisites": [
+      "math-16"
+    ],
+    "commonMistakes": [
+      "Déduire le signe du carré à partir du signe de x."
+    ],
+    "variants": [],
+    "grading": {
+      "kind": "numeric",
+      "value": -3,
+      "tolerance": 1e-8
+    }
+  }
+]

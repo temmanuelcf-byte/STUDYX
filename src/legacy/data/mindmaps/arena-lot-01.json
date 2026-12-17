@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "arena-map-01-01",
+    "lessonId": "math-01",
+    "title": "Tester les bornes après une intersection",
+    "center": "Points candidats",
+    "branches": [
+      {
+        "label": "Crochet fermé",
+        "definition": "Pour [−2 ; 3], le nombre 3 appartient à l’intervalle."
+      },
+      {
+        "label": "Borne exclue",
+        "definition": "Pour ]1 ; 3[, le nombre 3 n’appartient pas à l’intervalle."
+      },
+      {
+        "label": "Intersection",
+        "definition": "Le nombre 3 échoue à un test, donc il est exclu de l’intersection."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-02",
+    "lessonId": "math-02",
+    "title": "Modéliser une tolérance de mesure",
+    "center": "Distance à une cible",
+    "branches": [
+      {
+        "label": "Cible",
+        "definition": "Une longueur de 10 cm avec une tolérance de 0,2 cm donne ∣L − 10∣ ≤ 0,2."
+      },
+      {
+        "label": "Intervalle",
+        "definition": "Toute valeur de [9,8 ; 10,2] vérifie cette condition."
+      },
+      {
+        "label": "Bornes",
+        "definition": "Les limites sont incluses quand la consigne indique « au plus 0,2 cm »."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-03",
+    "lessonId": "math-03",
+    "title": "Comparer deux puissances négatives",
+    "center": "Rôle de l’inverse",
+    "branches": [
+      {
+        "label": "Même base",
+        "definition": "Dans 10⁻³ et 10⁻⁵, la base vaut 10."
+      },
+      {
+        "label": "Dénominateurs",
+        "definition": "10⁻³ vaut 1/1000 alors que 10⁻⁵ vaut 1/100000."
+      },
+      {
+        "label": "Ordre",
+        "definition": "À numérateur positif égal, la fraction au plus grand dénominateur est la plus petite."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-04",
+    "lessonId": "math-04",
+    "title": "Encadrer √20 au dixième",
+    "center": "Comparer des carrés",
+    "branches": [
+      {
+        "label": "Borne basse",
+        "definition": "4,4² = 19,36, donc 4,4 < √20."
+      },
+      {
+        "label": "Borne haute",
+        "definition": "4,5² = 20,25, donc √20 < 4,5."
+      },
+      {
+        "label": "Justification",
+        "definition": "La fonction carré est croissante sur les nombres positifs."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-05",
+    "lessonId": "math-05",
+    "title": "Reconnaître un carré incomplet",
+    "center": "Vérifier le double produit",
+    "branches": [
+      {
+        "label": "Termes extrêmes",
+        "definition": "Dans x² + 6x + 8, x² fait penser à un carré de binôme."
+      },
+      {
+        "label": "Candidat",
+        "definition": "Pour obtenir 6x, il faudrait (x + 3)²."
+      },
+      {
+        "label": "Constante",
+        "definition": "(x + 3)² se termine par 9. L’expression vaut donc (x + 3)² − 1."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-06",
+    "lessonId": "math-06",
+    "title": "Choisir la première opération d’une équation",
+    "center": "Préserver les solutions",
+    "branches": [
+      {
+        "label": "Parenthèse",
+        "definition": "Dans 2(x − 4) = 10, une division immédiate par 2 est possible."
+      },
+      {
+        "label": "Isolement",
+        "definition": "On obtient x − 4 = 5, puis x = 9."
+      },
+      {
+        "label": "Contrôle",
+        "definition": "2(9 − 4) = 10 confirme la solution."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-07",
+    "lessonId": "math-07",
+    "title": "Contrôler le sens d’une inégalité avec un exemple",
+    "center": "Valeur test",
+    "branches": [
+      {
+        "label": "Division",
+        "definition": "Résoudre −3x ≥ 12 donne x ≤ −4."
+      },
+      {
+        "label": "Vérifier dedans",
+        "definition": "x = −5 donne 15 ≥ 12."
+      },
+      {
+        "label": "Vérifier dehors",
+        "definition": "x = −3 donne 9 ≥ 12, ce qui est faux."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-08",
+    "lessonId": "math-08",
+    "title": "Retrouver un bout de segment avec son milieu",
+    "center": "Symétrie centrale",
+    "branches": [
+      {
+        "label": "Données",
+        "definition": "A(2 ; −1) et le milieu M(5 ; 3) d’un segment AB."
+      },
+      {
+        "label": "Déplacement",
+        "definition": "Pour aller de A à M, on ajoute 3 en abscisse et 4 en ordonnée."
+      },
+      {
+        "label": "Extrémité",
+        "definition": "On répète ce même déplacement depuis M pour obtenir B(8 ; 7)."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-09",
+    "lessonId": "math-09",
+    "title": "Vérifier une boucle vectorielle fermée",
+    "center": "Déplacements successifs",
+    "branches": [
+      {
+        "label": "Deux étapes",
+        "definition": "AB + BC donne AC, le déplacement de A jusqu’à C."
+      },
+      {
+        "label": "Retour",
+        "definition": "CA est l’opposé de AC."
+      },
+      {
+        "label": "Bilan",
+        "definition": "AB + BC + CA donne le vecteur nul, même si les trajets ont des longueurs différentes."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-10",
+    "lessonId": "math-10",
+    "title": "Tester la colinéarité avec une coordonnée nulle",
+    "center": "Éviter la division par zéro",
+    "branches": [
+      {
+        "label": "Vecteurs",
+        "definition": "u(0 ; 3) et v(0 ; −8) ont la même direction verticale."
+      },
+      {
+        "label": "Déterminant",
+        "definition": "0 × (−8) − 3 × 0 = 0."
+      },
+      {
+        "label": "Sens",
+        "definition": "Ils sont colinéaires mais de sens opposés."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-11",
+    "lessonId": "math-11",
+    "title": "Distinguer droite verticale et droite horizontale",
+    "center": "Coordonnée constante",
+    "branches": [
+      {
+        "label": "Verticale",
+        "definition": "Tous les points de la droite x = 4 ont pour abscisse 4."
+      },
+      {
+        "label": "Horizontale",
+        "definition": "Tous les points de la droite y = 4 ont pour ordonnée 4."
+      },
+      {
+        "label": "Test",
+        "definition": "Le point (4 ; 0) appartient à la première droite seulement."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-12",
+    "lessonId": "math-12",
+    "title": "Choisir entre Thalès et Pythagore",
+    "center": "Identifier les hypothèses",
+    "branches": [
+      {
+        "label": "Triangle rectangle",
+        "definition": "Pythagore relie les trois longueurs d’un même triangle rectangle."
+      },
+      {
+        "label": "Parallèles",
+        "definition": "Thalès compare des longueurs dans une configuration avec deux parallèles et deux sécantes."
+      },
+      {
+        "label": "Décision",
+        "definition": "Repérer l’angle droit ou les parallèles avant de remplacer les longueurs."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-13",
+    "lessonId": "math-13",
+    "title": "Tracer le triangle avant de choisir un rapport",
+    "center": "Côtés par rapport à l’angle",
+    "branches": [
+      {
+        "label": "Hypoténuse",
+        "definition": "C’est le côté situé en face de l’angle droit."
+      },
+      {
+        "label": "Repère",
+        "definition": "L’opposé est en face de l’angle étudié, l’adjacent touche cet angle."
+      },
+      {
+        "label": "Choix",
+        "definition": "Avec l’opposé et l’adjacent, employer la tangente."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-14",
+    "lessonId": "math-14",
+    "title": "Lire l’intervalle de validité d’un modèle",
+    "center": "Domaine concret",
+    "branches": [
+      {
+        "label": "Situation",
+        "definition": "Une recette r(n) = 4n correspond à n places vendues."
+      },
+      {
+        "label": "Domaine",
+        "definition": "Pour une salle de 30 places, n est un entier compris entre 0 et 30."
+      },
+      {
+        "label": "Conséquence",
+        "definition": "Le calcul r(35) est possible algébriquement, mais dépasse la capacité de la salle."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-15",
+    "lessonId": "math-15",
+    "title": "Comparer deux tarifs à partir de leur pente",
+    "center": "Coût marginal",
+    "branches": [
+      {
+        "label": "Tarifs",
+        "definition": "A(x) = 5 + 2x et B(x) = 11 + x pour x unités achetées."
+      },
+      {
+        "label": "Égalité",
+        "definition": "Pour x = 6, les tarifs s’élèvent chacun à 17."
+      },
+      {
+        "label": "Au-delà",
+        "definition": "Pour x > 6, le tarif B est inférieur, car chaque unité supplémentaire coûte moins cher."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-16",
+    "lessonId": "math-16",
+    "title": "Distinguer maximum local et maximum sur un intervalle",
+    "center": "Choisir le domaine",
+    "branches": [
+      {
+        "label": "Fonction",
+        "definition": "Pour f(x) = x² sur [−3 ; 1], tester les deux extrémités."
+      },
+      {
+        "label": "Valeurs",
+        "definition": "f(−3) = 9, f(0) = 0 et f(1) = 1."
+      },
+      {
+        "label": "Conclusion",
+        "definition": "Le minimum vaut 0 et le maximum vaut 9 sur ce domaine."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-17",
+    "lessonId": "math-17",
+    "title": "Comprendre l’effet d’une valeur extrême",
+    "center": "Moyenne et médiane",
+    "branches": [
+      {
+        "label": "Série initiale",
+        "definition": "Avec 2, 3, 4, la moyenne et la médiane valent 3."
+      },
+      {
+        "label": "Valeur extrême",
+        "definition": "Remplacer 4 par 40 donne une moyenne de 15."
+      },
+      {
+        "label": "Résistance",
+        "definition": "La médiane reste 3, car le classement autour de la valeur centrale est inchangé."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-18",
+    "lessonId": "math-18",
+    "title": "Retrouver le prix avant une remise",
+    "center": "Calcul inverse",
+    "branches": [
+      {
+        "label": "Coefficient",
+        "definition": "Une baisse de 20 % multiplie le prix initial par 0,8."
+      },
+      {
+        "label": "Remonter",
+        "definition": "Un prix final de 48 € correspond à un prix initial de 48 ÷ 0,8 = 60 €."
+      },
+      {
+        "label": "Contrôle",
+        "definition": "20 % de 60 € vaut 12 €, ce qui donne bien 48 € après réduction."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-19",
+    "lessonId": "pc-01",
+    "title": "Choisir comment séparer sable et sel",
+    "center": "Propriétés différentes",
+    "branches": [
+      {
+        "label": "Dissolution",
+        "definition": "Dans l’eau, le sel se dissout et les grains de sable restent visibles."
+      },
+      {
+        "label": "Filtration",
+        "definition": "Le filtre retient le sable. Le sel dissous traverse avec l’eau."
+      },
+      {
+        "label": "Récupération",
+        "definition": "L’évaporation de l’eau permet de récupérer le sel dissous."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-20",
+    "lessonId": "pc-02",
+    "title": "Reconnaître la grandeur cachée dans une unité en g/L",
+    "center": "Identifier la masse utilisée",
+    "branches": [
+      {
+        "label": "Masse volumique",
+        "definition": "Elle utilise la masse de tout l’échantillon et son volume."
+      },
+      {
+        "label": "Concentration massique",
+        "definition": "Elle utilise la masse du seul soluté par litre de solution."
+      },
+      {
+        "label": "Comparaison",
+        "definition": "Deux grandeurs peuvent avoir la même unité sans mesurer la même chose."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-21",
+    "lessonId": "pc-03",
+    "title": "Contrôler un facteur de dilution",
+    "center": "Conservation du soluté",
+    "branches": [
+      {
+        "label": "Prélèvement",
+        "definition": "Prélever 10 mL de solution mère."
+      },
+      {
+        "label": "Volume final",
+        "definition": "Compléter à 50 mL signifie atteindre 50 mL au total."
+      },
+      {
+        "label": "Facteur",
+        "definition": "La concentration est divisée par 5 si le prélèvement complet a été transféré."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-22",
+    "lessonId": "pc-04",
+    "title": "Lire une charge ionique sans changer le noyau",
+    "center": "Électrons et protons",
+    "branches": [
+      {
+        "label": "Exemple",
+        "definition": "Na⁺ possède 11 protons, comme l’atome de sodium."
+      },
+      {
+        "label": "Charge",
+        "definition": "L’ion positif a perdu un électron et n’en compte plus que 10."
+      },
+      {
+        "label": "Identité",
+        "definition": "Le nombre de protons fixe l’élément chimique."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-23",
+    "lessonId": "pc-05",
+    "title": "Lire les indices d’une formule moléculaire",
+    "center": "Compter les atomes",
+    "branches": [
+      {
+        "label": "Indice omis",
+        "definition": "Dans CO₂, le C sans indice représente un seul atome de carbone."
+      },
+      {
+        "label": "Indice écrit",
+        "definition": "Le ₂ se rapporte à O et indique deux atomes d’oxygène."
+      },
+      {
+        "label": "Coefficient",
+        "definition": "2 CO₂ représente deux molécules, donc quatre atomes d’oxygène au total."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-24",
+    "lessonId": "pc-06",
+    "title": "Distinguer les indices et les coefficients d’une équation",
+    "center": "Conserver les atomes",
+    "branches": [
+      {
+        "label": "Identité",
+        "definition": "Modifier l’indice d’une formule changerait l’espèce chimique."
+      },
+      {
+        "label": "Ajustement",
+        "definition": "On équilibre en changeant les coefficients devant les formules."
+      },
+      {
+        "label": "Contrôle",
+        "definition": "Dans 2 H₂ + O₂ → 2 H₂O, on compte quatre H et deux O de chaque côté."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-25",
+    "lessonId": "pc-08",
+    "title": "Comparer deux moyennes au cours d’un trajet",
+    "center": "Temps total",
+    "branches": [
+      {
+        "label": "Aller",
+        "definition": "Parcourir 60 km à 60 km/h prend une heure."
+      },
+      {
+        "label": "Retour",
+        "definition": "Parcourir les mêmes 60 km à 30 km/h prend deux heures."
+      },
+      {
+        "label": "Bilan",
+        "definition": "120 km en trois heures donnent une vitesse moyenne de 40 km/h."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-26",
+    "lessonId": "pc-09",
+    "title": "Expliquer pourquoi le poids change sur la Lune",
+    "center": "Masse et pesanteur",
+    "branches": [
+      {
+        "label": "Masse",
+        "definition": "La masse du même objet reste identique sur Terre et sur la Lune."
+      },
+      {
+        "label": "Poids",
+        "definition": "La force de pesanteur a pour valeur P = m g."
+      },
+      {
+        "label": "Prévision",
+        "definition": "Sur la Lune, g est plus faible, donc le poids est plus faible à masse égale."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-27",
+    "lessonId": "pc-10",
+    "title": "Une vitesse constante en virage suffit-elle pour l’inertie ?",
+    "center": "Direction du mouvement",
+    "branches": [
+      {
+        "label": "Valeur",
+        "definition": "Le compteur peut indiquer la même vitesse tout au long du virage."
+      },
+      {
+        "label": "Direction",
+        "definition": "Le vecteur vitesse tourne avec la trajectoire."
+      },
+      {
+        "label": "Bilan",
+        "definition": "Le mouvement n’est pas rectiligne uniforme, donc la somme des forces n’est pas nulle dans un référentiel galiléen."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-28",
+    "lessonId": "pc-11",
+    "title": "Lire une période sur plusieurs oscillations",
+    "center": "Réduire l’erreur de lecture",
+    "branches": [
+      {
+        "label": "Motif",
+        "definition": "Repérer deux sommets séparés par plusieurs cycles complets."
+      },
+      {
+        "label": "Mesure",
+        "definition": "Si cinq cycles durent 20 ms, un cycle dure 4 ms."
+      },
+      {
+        "label": "Fréquence",
+        "definition": "4 ms valent 0,004 s, soit une fréquence de 250 Hz."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-29",
+    "lessonId": "fr-01",
+    "title": "Décrire un lieu par des indices sociaux",
+    "center": "Lecture réaliste",
+    "branches": [
+      {
+        "label": "Détail",
+        "definition": "Un logement étroit et un chantier voisin peuvent situer le cadre de vie d’un personnage."
+      },
+      {
+        "label": "Réseau",
+        "definition": "Chercher plusieurs détails convergents avant d’interpréter."
+      },
+      {
+        "label": "Effet",
+        "definition": "La description rend le milieu concret et peut orienter la compréhension du récit."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-30",
+    "lessonId": "fr-02",
+    "title": "Éviter de confondre « je » et point de vue interne",
+    "center": "Voix et perception",
+    "branches": [
+      {
+        "label": "Voix",
+        "definition": "Le pronom « je » indique qui parle."
+      },
+      {
+        "label": "Accès",
+        "definition": "La focalisation dépend des informations auxquelles le lecteur a accès."
+      },
+      {
+        "label": "Indice",
+        "definition": "Le récit de pensées précises est un indice plus utile que le seul choix du pronom."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-31",
+    "lessonId": "fr-03",
+    "title": "Identifier une scène de reconnaissance au théâtre",
+    "center": "Révélation dramatique",
+    "branches": [
+      {
+        "label": "Avant",
+        "definition": "Un personnage ignore une identité ou un lien de parenté."
+      },
+      {
+        "label": "Bascule",
+        "definition": "Un signe, un récit ou un témoignage fait apparaître la relation."
+      },
+      {
+        "label": "Effet",
+        "definition": "Les rapports changent après la reconnaissance et peuvent déclencher le dénouement."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-32",
+    "lessonId": "fr-04",
+    "title": "Lire une réplique avec son destinataire indirect",
+    "center": "Double énonciation",
+    "branches": [
+      {
+        "label": "Sur scène",
+        "definition": "La réplique s’adresse à un autre personnage."
+      },
+      {
+        "label": "Dans la salle",
+        "definition": "Le public reçoit aussi l’information et en comprend parfois davantage."
+      },
+      {
+        "label": "Exemple",
+        "definition": "Un aveu peut informer un personnage et annoncer un conflit au public."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-33",
+    "lessonId": "fr-05",
+    "title": "Distinguer le tragique du pathétique dans une scène",
+    "center": "Effets distincts",
+    "branches": [
+      {
+        "label": "Pathétique",
+        "definition": "La scène cherche à émouvoir par la souffrance d’un personnage."
+      },
+      {
+        "label": "Tragique",
+        "definition": "Le conflit semble sans issue et confronte à une puissance qui dépasse le personnage."
+      },
+      {
+        "label": "Cumul",
+        "definition": "Une même scène peut mêler les deux, si le texte fournit des indices pour chacun."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-34",
+    "lessonId": "fr-06",
+    "title": "Tester le sens d’une image au-delà du repérage",
+    "center": "Interprétation d’une métaphore",
+    "branches": [
+      {
+        "label": "Image",
+        "definition": "Dans « cette ville est une fourmilière », deux univers se rencontrent."
+      },
+      {
+        "label": "Correspondance",
+        "definition": "L’image évoque la densité et l’activité collective."
+      },
+      {
+        "label": "Lecture",
+        "definition": "Le contexte permet de préciser si le regard porté sur cette agitation est critique ou admiratif."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-35",
+    "lessonId": "fr-07",
+    "title": "Entendre un mot rejeté au vers suivant",
+    "center": "Syntaxe et rythme",
+    "branches": [
+      {
+        "label": "Rupture",
+        "definition": "Le vers se termine avant la fin d’un groupe syntaxique."
+      },
+      {
+        "label": "Rejet",
+        "definition": "Un élément bref de ce groupe est placé au début du vers suivant."
+      },
+      {
+        "label": "Effet",
+        "definition": "Le décalage isole cet élément et peut renforcer l’ambiguïté ou l’insistance."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-36",
+    "lessonId": "fr-08",
+    "title": "Analyser la portée d’un contre-exemple",
+    "center": "Argumentation",
+    "branches": [
+      {
+        "label": "Thèse",
+        "definition": "Un raisonnement affirme qu’une règle s’applique toujours."
+      },
+      {
+        "label": "Cas adverse",
+        "definition": "Un exemple valide où la règle échoue suffit à réfuter cette formulation universelle."
+      },
+      {
+        "label": "Révision",
+        "definition": "On peut défendre une version plus précise, assortie de conditions."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-37",
+    "lessonId": "fr-09",
+    "title": "Trouver le sujet lorsque l’ordre habituel change",
+    "center": "Accord avec le verbe",
+    "branches": [
+      {
+        "label": "Exemple",
+        "definition": "Dans « Au loin apparaissent des voiles », le sujet suit le verbe."
+      },
+      {
+        "label": "Question",
+        "definition": "Qu’est-ce qui apparaît ? Des voiles."
+      },
+      {
+        "label": "Accord",
+        "definition": "Le pluriel du sujet impose « apparaissent »."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-38",
+    "lessonId": "fr-10",
+    "title": "Passer de la citation à l’interprétation",
+    "center": "Construire un paragraphe",
+    "branches": [
+      {
+        "label": "Preuve",
+        "definition": "Choisir une courte citation éclairant l’idée du paragraphe."
+      },
+      {
+        "label": "Analyse",
+        "definition": "Nommer un procédé observable et décrire son fonctionnement."
+      },
+      {
+        "label": "Retour",
+        "definition": "Expliquer comment cet effet apporte un élément de réponse à la problématique."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-39",
+    "lessonId": "hg-02",
+    "title": "Mesurer les limites de la participation à Athènes",
+    "center": "Citoyenneté et population",
+    "branches": [
+      {
+        "label": "Assemblée",
+        "definition": "Les citoyens athéniens peuvent participer à l’Ecclésia."
+      },
+      {
+        "label": "Exclusion",
+        "definition": "Femmes, métèques et personnes esclavisées n’ont pas ce droit politique."
+      },
+      {
+        "label": "Dénominateur",
+        "definition": "Un taux rapporté aux citoyens est différent d’un taux rapporté à tous les habitants."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-40",
+    "lessonId": "hg-04",
+    "title": "Cartographier un échange en Méditerranée médiévale",
+    "center": "Réseau de ports",
+    "branches": [
+      {
+        "label": "Départ",
+        "definition": "Identifier le port ou la région d’origine d’un produit."
+      },
+      {
+        "label": "Circulation",
+        "definition": "Représenter un trajet documenté par une flèche orientée."
+      },
+      {
+        "label": "Limite",
+        "definition": "Une route commerciale peut coexister avec des rivalités politiques ou militaires."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-41",
+    "lessonId": "hg-05",
+    "title": "Différencier humanisme et Renaissance dans un exemple",
+    "center": "Idées et période",
+    "branches": [
+      {
+        "label": "Humanisme",
+        "definition": "Étudier les textes, les langues et les savoirs antiques avec un regard critique."
+      },
+      {
+        "label": "Renaissance",
+        "definition": "Désigner une période de transformations culturelles et artistiques en Europe."
+      },
+      {
+        "label": "Cas",
+        "definition": "Une édition critique d’un texte ancien peut relever de l’humanisme durant la Renaissance."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-42",
+    "lessonId": "hg-09",
+    "title": "Comparer deux quartiers face à une même crue",
+    "center": "Aléa exposition vulnérabilité",
+    "branches": [
+      {
+        "label": "Aléa",
+        "definition": "Une hauteur d’eau donnée indique un phénomène physique possible."
+      },
+      {
+        "label": "Exposition",
+        "definition": "Les habitants et équipements situés en zone inondable sont exposés."
+      },
+      {
+        "label": "Vulnérabilité",
+        "definition": "Des bâtiments surélevés ou un plan d’évacuation modifient les conséquences possibles."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-43",
+    "lessonId": "hg-complement-09",
+    "title": "Construire la légende d’un croquis de mobilités",
+    "center": "Coder l’information",
+    "branches": [
+      {
+        "label": "Points",
+        "definition": "Les gares ou aéroports se représentent par des figurés ponctuels."
+      },
+      {
+        "label": "Flèches",
+        "definition": "Les déplacements se figurent par des flèches dont le sens doit être explicite."
+      },
+      {
+        "label": "Surfaces",
+        "definition": "Les grands bassins d’emploi se représentent par des aplats dans la légende."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-44",
+    "lessonId": "snt-01",
+    "title": "Suivre les étapes d’une consultation de page",
+    "center": "Adresse puis échange",
+    "branches": [
+      {
+        "label": "Nom",
+        "definition": "Le navigateur extrait le nom de domaine de l’adresse saisie."
+      },
+      {
+        "label": "Résolution",
+        "definition": "Le DNS permet de retrouver une adresse IP associée au nom."
+      },
+      {
+        "label": "Échange",
+        "definition": "HTTP ou HTTPS définit les messages utilisés pour demander une ressource au serveur."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-45",
+    "lessonId": "snt-02",
+    "title": "Diagnostiquer une erreur d’affichage dans une page",
+    "center": "Séparer structure et présentation",
+    "branches": [
+      {
+        "label": "Structure",
+        "definition": "Examiner le HTML pour vérifier la présence du texte attendu."
+      },
+      {
+        "label": "Style",
+        "definition": "Si le texte existe, inspecter les règles CSS qui pourraient le masquer."
+      },
+      {
+        "label": "Essai",
+        "definition": "Désactiver temporairement une règle dans les outils du navigateur pour vérifier l’hypothèse."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-46",
+    "lessonId": "snt-03",
+    "title": "Calculer le degré d’un sommet à partir d’amitiés",
+    "center": "Graphe non orienté",
+    "branches": [
+      {
+        "label": "Sommet",
+        "definition": "Représenter chaque personne par un point."
+      },
+      {
+        "label": "Lien",
+        "definition": "Représenter chaque relation réciproque par une arête."
+      },
+      {
+        "label": "Mesure",
+        "definition": "Si Léa est liée à trois personnes, son sommet a un degré de trois."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-47",
+    "lessonId": "snt-complement-04",
+    "title": "Comparer résolution et compression d’une photo",
+    "center": "Fichier et pixels",
+    "branches": [
+      {
+        "label": "Résolution",
+        "definition": "Une image de 2000 × 1000 pixels contient deux millions de pixels."
+      },
+      {
+        "label": "Compression",
+        "definition": "Le format et la qualité d’encodage influencent la taille du fichier."
+      },
+      {
+        "label": "Conséquence",
+        "definition": "À résolution identique, deux fichiers peuvent avoir des tailles différentes."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-48",
+    "lessonId": "ses-02",
+    "title": "Déduire la valeur ajoutée d’un atelier",
+    "center": "Richesse créée",
+    "branches": [
+      {
+        "label": "Production",
+        "definition": "Un atelier produit 9 000 € de biens sur une période."
+      },
+      {
+        "label": "Consommations",
+        "definition": "Les matières et services consommés coûtent 3 000 €."
+      },
+      {
+        "label": "Calcul",
+        "definition": "La valeur ajoutée vaut 6 000 € avant sa répartition."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-49",
+    "lessonId": "ses-05",
+    "title": "Distinguer instance et mécanisme de socialisation",
+    "center": "Où et comment",
+    "branches": [
+      {
+        "label": "Instance",
+        "definition": "L’équipe sportive constitue un groupe où des règles sont apprises."
+      },
+      {
+        "label": "Mécanisme",
+        "definition": "Observer les coéquipiers relève de l’imitation."
+      },
+      {
+        "label": "Exemple",
+        "definition": "Un entraîneur peut aussi transmettre explicitement une règle."
+      }
+    ]
+  },
+  {
+    "id": "arena-map-01-50",
+    "lessonId": "emc-complement-03",
+    "title": "Vérifier si une image prouve le récit qui l’accompagne",
+    "center": "Contexte de publication",
+    "branches": [
+      {
+        "label": "Origine",
+        "definition": "Rechercher la première publication accessible et son auteur."
+      },
+      {
+        "label": "Contextualisation",
+        "definition": "Comparer la date et le lieu à ceux revendiqués dans le message."
+      },
+      {
+        "label": "Conclusion",
+        "definition": "Une image authentique peut être utilisée hors contexte et ne pas démontrer le récit."
+      }
+    ]
+  }
+]

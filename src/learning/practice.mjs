@@ -1,3 +1,5 @@
+import exactExercises from './arena-lot/lot-01.json' with {type:'json'};
+import {grade} from './arena-lot/grade.mjs';
 import {INTERACTIVE} from './interactive-data.mjs';
 // Exercices originaux à réponses courtes : correction déterministe, aucune note de rédaction automatique.
 export const PRACTICE = {
@@ -20,6 +22,10 @@ export const PRACTICE = {
  ]
 };
 for(const [lessonId,questions] of Object.entries(INTERACTIVE))PRACTICE[lessonId]=[...(PRACTICE[lessonId]||[]),...questions];
+for (const exercise of exactExercises) {
+ const questions=PRACTICE[exercise.lessonId]||=[];
+ questions.push({...exercise,type:'short',answers:[exercise.answer],explain:exercise.solution.join(' ')});
+}
 export function normalizeAnswer(text){return String(text).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase().replace(/\s+/g,' ')}
 export function numericValue(text){
  const raw=String(text).trim().replace(/−/g,'-').replace(/,/g,'.').replace(/\s+/g,'');
@@ -28,6 +34,7 @@ export function numericValue(text){
  const value=parts.length===2?Number(parts[0])/Number(parts[1]):Number(parts[0]);return Number.isFinite(value)?value:null;
 }
 export function correctAnswer(question,answer){
+ if(question.grading)return grade(question.grading,String(answer))==='correct';
  if(question.type==='match')return Array.isArray(answer)&&answer.length===question.solution.length&&answer.every((v,i)=>(typeof v==='number'&&Number.isInteger(v)||typeof v==='string'&&/^\d+$/.test(v))&&Number(v)===question.solution[i]);
  if(question.type==='order')return Array.isArray(answer)&&answer.length===question.items.length&&answer.every((v,i)=>v===i);
  if(question.type==='steps')return Array.isArray(answer)&&answer.length===question.steps.length&&answer.every((v,i)=>correctAnswer(question.steps[i],v));
@@ -35,6 +42,7 @@ export function correctAnswer(question,answer){
  return (question.answers||[]).some(a=>normalizeAnswer(a)===normalizeAnswer(answer));
 }
 export function answerComplete(q,answer){
+ if(q.grading)return typeof answer==='string'&&grade(q.grading,answer)!=='invalid';
  if(q.type==='match'||q.type==='steps')return Array.isArray(answer)&&answer.length===(q.left||q.steps).length&&answer.every(x=>x!=null&&String(x).trim()!=='');
  if(q.type==='order')return Array.isArray(answer)&&answer.length===q.items.length;
  return typeof answer==='string'&&answer.trim()!=='';

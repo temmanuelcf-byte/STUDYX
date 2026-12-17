@@ -1,3 +1,4 @@
+import { mapsOfLesson } from '../../../legacy/data/index.js';
 import '@xyflow/react/dist/style.css';
 import {
   Background,
@@ -606,6 +607,13 @@ function BrainCanvas() {
               </div>
               <MasteryBadge score={scoreByConcept.get(selectedConcept.id) ?? null} />
               <p className="mt-2 text-[12.5px] leading-relaxed text-ink-2">{selectedConcept.description}</p>{selectedConcept.id.startsWith('lesson:')&&<div className="mt-3 flex flex-wrap gap-2"><a className="btn btn-soft" href={'#/lecon/'+encodeURIComponent(selectedConcept.chapterId)}>Ouvrir le cours</a><a className="btn btn-outline" href={'#/entrainement?lesson='+encodeURIComponent(selectedConcept.chapterId)}>M’entraîner</a></div>}
+              {selectedConcept.id.startsWith('lesson:') && mapsOfLesson(selectedConcept.chapterId).length > 0 && (
+                <ul className="mt-2 flex flex-wrap gap-2" aria-label="Cartes mentales du chapitre">
+                  {mapsOfLesson(selectedConcept.chapterId).map(map => (
+                    <li key={map.id}><a className="btn btn-outline" href={`#/carte/${map.id}`}>{map.title}</a></li>
+                  ))}
+                </ul>
+              )}
 
               <div className="mt-3">
                 <p className="section-title mb-1">Prérequis</p>

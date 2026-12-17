@@ -5,7 +5,7 @@ import {recomputeConceptMastery} from './core/services/masteryService';
 /** Reconcile recorded answers, not inferred scores. Stable ids make replay idempotent. */
 export async function reconcileLearning(){
  const db=getDB(),tables=store.state.studentOS?.tables;if(!tables)return;
- const attempts=(store.state.learning?.answers||[]).filter(a=>a.kind!=='arena'&&a.lessonId&&LESSON_MAP[a.lessonId]).map(a=>({id:`host-answer:${a.qid}:${a.at}`,exerciseId:a.qid,conceptId:'lesson:'+a.lessonId,subjectId:LESSON_MAP[a.lessonId].sub,at:a.at,correct:!!a.ok,givenAnswer:String(a.given??''),hintsUsed:0,durationMs:0,difficulty:2,source:'brain' as const}));
+ const attempts=(store.state.learning?.answers||[]).filter(a=>a.kind!=='arena'&&a.lessonId&&LESSON_MAP[a.lessonId]).map(a=>({id:`host-answer:${a.qid}:${a.at}`,exerciseId:a.qid,conceptId:'lesson:'+a.lessonId,subjectId:LESSON_MAP[a.lessonId].sub,at:a.at,correct:!!a.ok,givenAnswer:String(a.given??''),hintsUsed:typeof a.hintsUsed==='number'?a.hintsUsed:0,durationMs:0,difficulty:([1,2,3,4,5].includes(a.difficulty)?a.difficulty:2),source:'brain' as const}));
  const known=new Set(tables.attempts.map(a=>a.id)),fresh=attempts.filter(a=>!known.has(a.id));
  if(fresh.length){await db.attempts.bulkPut(fresh);for(const id of new Set(fresh.map(a=>a.conceptId)))await recomputeConceptMastery(String(id));await db.timeline.bulkPut(fresh.map(a=>({id:'timeline:'+a.id,at:a.at,module:'brain',kind:'exercice',title:LESSON_MAP[a.conceptId.slice(7)].title,detail:a.correct?'Réussi dans les exercices STUDYX':'Erreur à retravailler',subjectId:a.subjectId,conceptIds:[a.conceptId]})));}
  const errors=(store.state.errors||[]).filter(e=>e.source!=='arena');

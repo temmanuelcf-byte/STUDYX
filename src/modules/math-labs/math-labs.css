@@ -1,0 +1,33 @@
+.math-labs {
+  --surface: var(--card);
+  --line: var(--border-strong);
+  --ink: var(--text);
+  --muted: var(--text-2);
+  --radius: 12px;
+  --vector: light-dark(#43129a, #c6a9ff);
+  --second-vector: light-dark(#00677b, #5fdaed);
+  --grid: var(--border);
+  --axis: var(--text-2);
+}
+.math-labs .contrib-lab {
+  margin-block: 1rem;
+  padding: clamp(.85rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.math-labs .contrib-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.math-labs .contrib-actions button { padding: .6rem .8rem; min-height: 44px; border: 1px solid var(--line); border-radius: 8px; }
+.math-labs .contrib-actions button:focus-visible { outline: 2px solid var(--vector); outline-offset: 3px; }
+.math-labs summary { cursor: pointer; min-height: 44px; padding-block: .6rem; }
+.math-labs .lab-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 1.4rem; margin: 1rem 0; }
+.math-labs .lab-grid figure { margin: 0; min-width: 0; }
+.math-labs .lab-plot { display: block; width: min(100%, 29rem); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.math-labs .lab-handle { cursor: grab; touch-action: none; user-select: none; }
+.math-labs .lab-range { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 .5rem; font-size: .95rem; }
+.math-labs .lab-range input { grid-column: 1 / -1; width: 100%; margin: 0; min-height: 44px; accent-color: var(--vector); }
+.math-labs .lab-range output, .math-labs .lab-measures dd { font-variant-numeric: tabular-nums; }
+.math-labs .lab-measures div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; padding: .4rem 0; border-top: 1px solid var(--line); }
+.math-labs .lab-measures dd { margin: 0; font-weight: 650; max-width: 14rem; text-align: end; }
+.math-labs .lab-challenge { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .5rem; }
+@media (max-width: 720px) { .math-labs .lab-grid { grid-template-columns: minmax(0, 1fr); } }

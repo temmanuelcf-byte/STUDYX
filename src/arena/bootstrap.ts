@@ -1,6 +1,6 @@
 /** Installation additive; the existing private workspace remains the sole store. */
 import {store,blobStore} from '../legacy/core/store.js';
-import {SUBJECTS,LESSONS} from '../legacy/data/index.js';
+import {SUBJECTS,LESSONS,getMaps} from '../legacy/data/index.js';
 import {getDB,TABLE_NAMES} from './core/database/db';
 import {CHAPTERS,CONCEPTS,CONCEPT_LINKS,EXERCISES,DECKS,VOCAB_LISTS,HISTORY_EVENTS,HISTORY_PERIODS} from './core/database/seedData';
 import {usePrefs} from './core/store';
@@ -46,7 +46,7 @@ export function initializeArena():Promise<void>{
   if(!listeners){installDemoEventListeners();listeners=true;}
   const db=getDB();
   // The same course and library index feeds both Command and existing search.
-  const index=resourceIndex(store.state,LESSONS,[]).map(x=>({id:x.key,module:'brain' as const,type:x.kind,title:x.title,subtitle:'STUDYX',body:x.text,route:x.path,updatedAt:0}));
+  const index=resourceIndex(store.state,LESSONS,getMaps()).map(x=>({id:x.key,module:'brain' as const,type:x.kind,title:x.title,subtitle:'STUDYX',body:x.text,route:x.path,updatedAt:0}));
   await db.searchIndex.bulkPut(index);
  })();
  pending.catch(()=>{if(owner===workspace)pending=null;});

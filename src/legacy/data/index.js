@@ -12,6 +12,7 @@ import { MM_MATH } from './mindmaps/math.js';
 import { MM_SCIENCES } from './mindmaps/sciences.js';
 import { MM_LETTRES } from './mindmaps/lettres.js';
 import { MM_DIVERS } from './mindmaps/divers.js';
+import ARENA_MAPS_01 from './mindmaps/arena-lot-01.json' with {type:'json'};
 
 export { SUBJECTS, SUBJECT_MAP, subName, subShort, subColor, subIcon };
 
@@ -67,13 +68,17 @@ export function getMaps() {
   MAP_CACHE.push({id,sub:l.sub,title:l.title,center:l.title,branches,nBranches:branches.length,nNodes:branches.length+1});l.map=[id];
  }
 }
-  for (const l of LESSONS) {
-    const refs=Array.isArray(l.map)?l.map:l.map?[l.map]:[];
-    if (!refs.some(id=>MAP_CACHE.some(m=>m.id===id))) {
-      const id=`derived-${l.id}`;
-      const branches=l.notions.map((n,i)=>({id:`b${i}`,name:n.t,def:n.d,children:[]}));
-      MAP_CACHE.push({id,sub:l.sub,title:l.title,center:l.title,branches,nBranches:branches.length,nNodes:branches.length+1});l.map=[id];
-    }
+  for (const entry of ARENA_MAPS_01) {
+    const lesson = LESSON_MAP[entry.lessonId];
+    const branches = entry.branches.map(({label, definition}, i) => ({
+      id: `b${i}`, name: label, def: definition, children: [],
+    }));
+    MAP_CACHE.push({
+      id: entry.id, sub: lesson.sub, title: entry.title, center: entry.center,
+      branches, nBranches: branches.length, nNodes: branches.length + 1,
+    });
+    const mapIds = Array.isArray(lesson.map) ? lesson.map : lesson.map ? [lesson.map] : [];
+    lesson.map = [...mapIds, entry.id];
   }
   return MAP_CACHE;
 }

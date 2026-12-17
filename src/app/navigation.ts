@@ -37,6 +37,7 @@ export const navigationGroups: NavigationGroup[] = [
     ['/exam', 'Contrôle blanc', GraduationCap],
     ['/echeances', 'Mes contrôles', CalendarDays],
     ['/laboratoires', 'Laboratoires', FlaskConical],
+    ['/laboratoires/maths', 'Laboratoires de mathématiques', FlaskConical],
     ['/languages', 'Langues', Globe2],
     ['/duo', 'Réviser à deux', Users],
   ] },
