@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { ArrowDown, ArrowUp, Bell, ChevronRight, LayoutGrid, PanelLeftClose, PanelLeftOpen, Pin, Search, Settings, ShieldCheck, Star, X } from 'lucide-react';
+import { GraduationCap, ArrowDown, ArrowUp, Bell, ChevronRight, LayoutGrid, PanelLeftClose, PanelLeftOpen, Pin, Search, Settings, ShieldCheck, Star, X } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import BrandMark, {BrandWordmark} from '../branding/BrandMark';
 import InstallApp from '../pwa/InstallApp';
@@ -52,7 +52,7 @@ export function NexusShell({children,onSearch,updateBanner,connected}: {children
   const [mobile,setMobile]=useState(false);
   const [online,setOnline]=useState(navigator.onLine);
   const [phone,setPhone]=useState(()=>matchMedia('(max-width:760px)').matches);
-  const route=loc.pathname+loc.search;
+  const route=loc.pathname==='/learn'?loc.pathname:loc.pathname+loc.search;
   const activeSpace=routeSpace(loc.pathname);
   const labelFor=(path:string)=>pref.workspaces.find(item=>path==='/nexus/workspaces/'+item.id)?.name??routeLabel(path);
   const name=labelFor(route);
@@ -99,7 +99,8 @@ export function NexusShell({children,onSearch,updateBanner,connected}: {children
     {visibleSide&&<aside className="nx-sidebar" id="workspace-navigation">
       <Link to="/" className="nx-brand" aria-label="STUDYX Nexus · Accueil"><BrandMark/><span><BrandWordmark/><small>Nexus</small></span></Link>
       <nav aria-label="Navigation principale" className="nx-spaces">
-        {spaces.map(id=>{const {label,icon:Icon}=spaceInfo[id];return <Link key={id} to={spacePath(id)} title={label} aria-label={label} aria-current={activeSpace===id?'page':undefined}><Icon size={19}/><span>{label}</span></Link>;})}
+        <Link to="/learn" title="STUDYX Learn" aria-label="STUDYX Learn" aria-current={loc.pathname==='/learn'?'page':undefined}><GraduationCap size={19}/><span>STUDYX Learn</span></Link>
+        {spaces.map(id=>{const {label,icon:Icon}=spaceInfo[id];return <Link key={id} to={spacePath(id)} title={label} aria-label={label} aria-current={loc.pathname!=='/learn'&&activeSpace===id?'page':undefined}><Icon size={19}/><span>{label}</span></Link>;})}
       </nav>
       <div className="nx-side-group"><p>Épinglés</p>{pref.dock.filter(p=>p!=='/').slice(0,5).map(path=>{
         const item=byRoute.get(path);
