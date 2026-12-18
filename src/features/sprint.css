@@ -1,0 +1,22 @@
+.sxSprint{position:relative;isolation:isolate;overflow:hidden;padding:clamp(18px,3vw,34px);border-radius:24px;color:white;background:radial-gradient(ellipse at 93% 0%,#6464e7,transparent 58%),linear-gradient(120deg,#151b40,#303477);margin-bottom:20px;overflow-wrap:anywhere}
+.sxSprint small{font-weight:750;color:#cfd3ff;letter-spacing:2px;font-size:11px}
+.sxSprint h2{color:white;font-size:clamp(22px,3vw,30px);margin:10px 0;letter-spacing:-.03em;line-height:1.24;white-space:pre-wrap}
+.sxSprint p{color:#e5e8ff;margin:10px 0 18px;white-space:pre-wrap}
+.sxSprint :is(select,button,textarea){display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;background:#ffffff13;border:1px solid #ffffff42;color:white;padding:10px 14px;border-radius:13px;font:inherit;font-weight:550;font-size:14px;cursor:pointer;max-width:100%;min-width:0}
+.sxSprint option{color:#151b40;background:white}
+.sxSprint button:is(:hover,[aria-pressed=true]){background:white;color:#242459}
+.sxSprint button.sxGo,.sxSprint button[data-state=yes]{background:#aff5df;color:#103a38}
+.sxSprint button[data-state=no]{background:#ffccd5;color:#71132b}
+.sxSprint button:disabled{opacity:1;cursor:default}
+.sxSprint textarea,.sxSprint .sxBack{width:100%;display:block;background:white;color:#181e44;padding:18px;border-radius:14px;margin:16px 0;cursor:text;font-size:17px}
+.sxRow,.sxLine{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:12px}
+.sxLine{justify-content:space-between;margin:0}
+.sxRow select{flex:1 1 144px;max-width:275px;background:#242956}
+.sxSprint progress{width:100%;height:7px;accent-color:#aff5df;margin:14px 0}
+.sxAnswers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;margin:20px 0}
+.sxAnswers button{text-align:left;justify-content:flex-start;padding:18px;font-size:16px;white-space:pre-wrap}
+.sxArt{position:absolute;right:9%;top:29px;transform:rotate(13deg);width:116px;height:83px;z-index:-1}
+.sxArt i{display:grid;place-items:center;position:absolute;inset:0;background:#b8aeff;border:2px solid #fff9;border-radius:14px;transform:rotate(-30deg) translateX(-34px);box-shadow:0 10px 20px #11134a36}
+.sxArt i+i{background:#aaf6de;transform:rotate(-15deg) translateX(-17px)}
+.sxArt i:last-child{background:#fafaff;transform:none;font:46px serif;color:#6457e9}
+@media(max-width:760px){.sxArt{display:none}.sxRow select{max-width:100%}.sxRow button{flex:auto;padding-inline:8px}}

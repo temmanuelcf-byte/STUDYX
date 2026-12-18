@@ -34,6 +34,7 @@ import '../school/revision-workbook.css';
 import '../styles/ui-refresh.css';
 import '../branding/theme.css';
 import '../nexus/nexus.css';
+import '../styles/alignment.css';
 import Landing from '../public/Landing';
 import AuthPages,{AccountInformation} from '../account/AuthPages';
 import {AuthProvider,useAccount} from '../account/AuthContext';
