@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState, type FormEvent, type ReactNode } from 'react';
+import { lazy, Suspense, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { ArrowDown, ArrowRight, ArrowUp, BookOpen, CalendarDays, Compass, LayoutGrid, Network, Plus, Target, X } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { store } from '../legacy/core/store.js';
@@ -134,6 +134,8 @@ export function NexusWorkspaces({id}: {id?:string}){
   const [name,setName]=useState('');
   const [single,setSingle]=useState(0);
   const [creating,setCreating]=useState(false);
+  const [saveMessage,setSaveMessage]=useState('');
+  const saveAttempt=useRef(0);
   const nav=useNavigate();
   const active=prefs.workspaces.find(item=>item.id===id);
   async function create(event:FormEvent<HTMLFormElement>){
@@ -148,11 +150,16 @@ export function NexusWorkspaces({id}: {id?:string}){
       updateNexus(p=>({...p,workspaces:p.workspaces.filter(item=>item.id!==uid)}));
       return;
     }
-    setName('');nav('/nexus/workspaces/'+uid);
+    setName('');
+    setSaveMessage('Espace enregistré.');
+    nav('/nexus/workspaces/'+uid);
   }
-  function change(update:Partial<Pick<Workspace,'name'|'panels'|'split'|'divider'>>){
+  async function change(update:Partial<Pick<Workspace,'name'|'panels'|'split'|'divider'>>){
     if(!active)return;
-    updateNexus(p=>({...p,workspaces:p.workspaces.map(item=>item.id===id?{...item,...update}:item)}));
+    const attempt=++saveAttempt.current;
+    setSaveMessage('Enregistrement…');
+    const saved=await updateNexus(p=>({...p,workspaces:p.workspaces.map(item=>item.id===id?{...item,...update}:item)}));
+    if(attempt===saveAttempt.current)setSaveMessage(saved===false?'Échec de l’enregistrement.':'Disposition enregistrée.');
   }
   return <div className="nx-page nx-workspaces">
     <h1>Espaces de travail</h1>
@@ -169,6 +176,7 @@ export function NexusWorkspaces({id}: {id?:string}){
         <label>Disposition<select aria-label="Disposition de l’espace" value={active.split?'split':'single'} onChange={event=>change({split:event.target.value==='split'})}><option value="split">Deux panneaux</option><option value="single">Un panneau</option></select></label>
         <label className="nx-divider">Largeur du premier panneau<input aria-label="Largeur du premier panneau" type="range" min={30} max={70} value={active.divider} disabled={!active.split} onChange={event=>change({divider:Number(event.target.value)})}/></label>
       </div>
+      <p className="nx-layout-status" role="status">{saveMessage}</p>
       <div className="nx-panel-switch"><button type="button" className="nx-button" aria-pressed={single===0} onClick={()=>setSingle(0)}>Panneau 1</button>
         <button type="button" className="nx-button" aria-pressed={single===1} onClick={()=>setSingle(1)}>Panneau 2</button></div>
       <div className="nx-split" data-split={active.split} style={{'--nx-left':active.divider+'%'} as React.CSSProperties}>

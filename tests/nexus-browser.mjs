@@ -75,6 +75,7 @@ try{
   await page.getByRole('region',{name:'Panneau 2'}).getByRole('heading',{name:'Et si j’obtenais cette note ?'}).waitFor();
   const divider=page.getByRole('slider',{name:'Largeur du premier panneau'});
   await divider.press('ArrowRight');
+  await page.getByRole('status').filter({hasText:'Disposition enregistrée.'}).waitFor();
   await page.reload();
   assert.equal(await divider.inputValue(),'51');
   assert.equal(page.url(),workspaceRoute);

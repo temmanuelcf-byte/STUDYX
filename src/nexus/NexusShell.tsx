@@ -141,11 +141,11 @@ export function NexusShell({children,onSearch,updateBanner,connected}: {children
       <main id="main-content" tabIndex={-1} className="workspace-main nx-main">{children}
         <footer className="nx-footer"><span>STUDYX</span><Link to="/sauvegardes"><ShieldCheck size={14}/> Sauvegarder mes données</Link></footer>
       </main>
-      {!focusRoute&&<nav className="nx-dock" aria-label="Dock Nexus">
+      {!focusRoute&&<div className="nx-dock-bar"><nav className="nx-dock" aria-label="Dock Nexus">
         <button type="button" className="nx-dock-launch" onClick={()=>setLauncher(true)} aria-label="Ouvrir le lanceur" title="Lanceur"><LayoutGrid size={22}/></button>
         {standard.map(path=>{const item=byRoute.get(path);if(!item)return null;const Icon=item.icon;return <Link key={path} to={path} aria-label={item.label} title={item.label} aria-current={loc.pathname===path?'page':undefined}><Icon size={22}/><span>{path==='/'?'Accueil':item.label.split(' · ')[0]}</span></Link>;})}
         <button type="button" onClick={onSearch} aria-label="Ouvrir la recherche" title="Recherche"><Search size={20}/></button>
-      </nav>}
+      </nav></div>}
     </div>
     {launcher&&<Launcher close={()=>setLauncher(false)}/>}
   </div>;
