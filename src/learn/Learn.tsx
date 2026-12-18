@@ -177,7 +177,7 @@ export default function Learn() {
     R(null);
     document.querySelector(".workspace-main")?.scrollTo(0, 0);
   }
-  function add(title, rows, stay = false) {
+  function add(title, rows, stay = false, sourceSubject = "") {
     const key = crypto.randomUUID();
     const add = rows.map((c) => ({
       ...c,
@@ -186,7 +186,7 @@ export default function Learn() {
       learnTitle: title.slice(0, 120),
       learnSet: key,
       id: crypto.randomUUID(),
-      sub: subject || "autre",
+      sub: subject || sourceSubject || "autre",
       type: "Learn",
       lessonId: null,
     }));
@@ -205,6 +205,8 @@ export default function Learn() {
       items = items.filter((c) =>
         level === "Fragile" ? weak.includes(c) : !srs[c.id],
       );
+    if (items.length && items.every((c) => c.picture) && mode === "Cartes")
+      mode = "Schéma";
     if (mode === "Schéma") items = items.filter((c) => c.picture);
     else items = items.filter((c) => !c.picture);
     if (mode === "Match" || mode === "Memory") {
@@ -219,7 +221,8 @@ export default function Learn() {
       n = 100;
     }
     if (mode === "Tower") n = 100;
-    if (mode === "Boss Fight") n = items.length;
+    if (mode === "Boss Fight")
+      n = lesson ? items.length : Math.min(items.length, 20);
     if (mode === "Daily") n = 10;
     if (mode === "Conquest") n = 12;
     const round = questions(items, n, srs, mode, seed);

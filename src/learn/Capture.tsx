@@ -33,6 +33,7 @@ export default function Capture({ save, subject }) {
     [busy, B] = useState(false),
     [msg, M] = useState(""),
     [view, V] = useState("Fiche");
+  const [sourceSubject, sourceFor] = useState("");
   const docs = store.state.ai?.documents || [];
   async function read(file) {
     if (!file) return;
@@ -59,17 +60,57 @@ export default function Capture({ save, subject }) {
       } else {
         const { importFile, documentText } =
           await import("../legacy/ai/documents.js");
-        const res: any = await importFile(file, {
-          ocr: true,
-          subject: subject || null,
-          onProgress: (_, t?) => M(String(t || "Lecture…")),
-        });
-        s = documentText(res.doc, 60000);
+        try {
+          const res: any = await importFile(file, {
+            ocr: true,
+            subject: subject || null,
+            onProgress: (_, t?) => M(String(t || "Lecture…")),
+          });
+          s = documentText(res.doc, 60000);
+        } catch (error) {
+          if (!file.name.toLowerCase().endsWith(".pdf")) throw error;
+          const { openPdf } = await import("../library/pdf");
+          const { recognizeScan } = await import("../modules/scan-service");
+          const doc = await openPdf(file);
+          try {
+            if (doc.numPages > 12)
+              throw Error(
+                "Pour un PDF scanné, importe au maximum 12 pages par envoi.",
+              );
+            for (let i = 1; i <= doc.numPages; i++) {
+              const page = await doc.getPage(i),
+                size = page.getViewport({ scale: 1 }),
+                viewport = page.getViewport({
+                  scale: 1800 / Math.max(size.width, size.height),
+                });
+              const canvas = document.createElement("canvas");
+              canvas.width = viewport.width;
+              canvas.height = viewport.height;
+              await page.render({ canvas, viewport }).promise;
+              const img = await new Promise<Blob>((ok, no) =>
+                canvas.toBlob((b) => (b ? ok(b) : no(Error("Page illisible")))),
+              );
+              s +=
+                (
+                  await recognizeScan(
+                    img,
+                    "fra",
+                    (t) => M("Page " + i + " / " + doc.numPages + " · " + t),
+                    () => true,
+                    () => {},
+                  )
+                ).text + "\n";
+            }
+          } finally {
+            await doc.destroy();
+          }
+        }
       }
       if (!s.trim())
         throw Error(
           "Aucun texte détecté. Essaie une photo nette ou colle le texte.",
         );
+      sourceFor("");
       T(file.name.replace(/\.[^.]+$/, ""));
       S(s.slice(0, 60000));
       R([]);
@@ -117,6 +158,7 @@ export default function Capture({ save, subject }) {
             const d = docs.find((d) => d.id === e.target.value),
               l = LESSONS.find((l) => l.id === e.target.value);
             if (!d && !l) return;
+            sourceFor(l?.sub || d?.subject || "");
             T(d?.title || l?.title || "Mon cours");
             S(
               d
@@ -260,7 +302,9 @@ export default function Capture({ save, subject }) {
           <button
             className="lrPri"
             disabled={!valid.length}
-            onClick={() => save(title || "Ma fiche", valid)}
+            onClick={() =>
+              save(title || "Ma fiche", valid, false, sourceSubject)
+            }
           >
             Enregistrer et réviser · {valid.length}
           </button>

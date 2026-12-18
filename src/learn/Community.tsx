@@ -65,6 +65,7 @@ function Code({ url }) {
   );
 }
 export default function Community({ pool, save, params }) {
+  const [num, setNum] = useState(2);
   const [url, U] = useState(""),
     [incoming, G] = useState(() => unpack(params.get("set"))),
     [code, C] = useState(params.get("room") || ""),
@@ -77,6 +78,21 @@ export default function Community({ pool, save, params }) {
     [draft, F] = useState(""),
     [ans, A] = useState(""),
     [agree, Y] = useState(false);
+  function offline() {
+    if (hub.current) return;
+    host.current = true;
+    data.current = {
+      players: Array.from({ length: num }, (_, i) => ({
+        id: i ? "local-" + i : "host",
+        name: "Joueur " + (i + 1),
+      })),
+      cards: clean(pool.slice(0, 10)),
+      game: null,
+    };
+    M("Passez l’appareil au joueur indiqué.");
+    L("offline");
+    publish();
+  }
   const hub = useRef<any>(null),
     connections = useRef(new Map()),
     data = useRef<any>({ players: [], cards: [], game: null }),
@@ -138,8 +154,16 @@ export default function Community({ pool, save, params }) {
         ? crypto.randomUUID()
         : code.trim().split("room=").pop();
       if (!/^[a-f0-9-]{36}$/.test(room)) return M("Code invalide.");
+      if (hub.current) return;
       const peer = make ? new Peer("sx-" + room) : new Peer();
       hub.current = peer;
+      const timeout = setTimeout(() => {
+        if (hub.current === peer) {
+          leave();
+          M("Connexion trop longue. Réessaie ou joue sur cet appareil.");
+        }
+      }, 18000);
+      peer.on("close", () => clearTimeout(timeout));
       host.current = make;
       peer.on("error", () => {
         if (peer === hub.current) {
@@ -149,6 +173,7 @@ export default function Community({ pool, save, params }) {
       });
       peer.on("open", () => {
         if (make) {
+          clearTimeout(timeout);
           data.current.players = [{ id: "host", name: name || "Hôte" }];
           publish();
           L(room);
@@ -160,6 +185,7 @@ export default function Community({ pool, save, params }) {
           });
           connections.current.set("host", c);
           c.on("open", () => {
+            clearTimeout(timeout);
             M("");
             L(room);
           });
@@ -176,7 +202,12 @@ export default function Community({ pool, save, params }) {
               x.game
                 ? {
                     ...x.game,
-                    options: x.game.options.map(String),
+                    options: (Array.isArray(x.game.options)
+                      ? x.game.options
+                      : []
+                    )
+                      .slice(0, 4)
+                      .map(String),
                     prompt: String(x.game.prompt),
                   }
                 : null,
@@ -259,9 +290,10 @@ export default function Community({ pool, save, params }) {
     }
     publish();
   }
-  const me = members.find(
-    (p) => p.id === (host.current ? "host" : hub.current?.id),
-  );
+  const local = live === "offline";
+  const me = local
+    ? members.find((p) => p.in && p.pick == null)
+    : members.find((p) => p.id === (host.current ? "host" : hub.current?.id));
   return (
     <>
       <div className="lrBox">
@@ -306,7 +338,28 @@ export default function Community({ pool, save, params }) {
         )}
       </div>
       <div className="lrBox">
-        <h2>Salon privé · 2 à 12 élèves</h2>
+        {!live && (
+          <>
+            <h2>Sur le même appareil</h2>
+            <div className="lrRow">
+              <select
+                aria-label="Nombre de joueurs"
+                value={num}
+                onChange={(e) => setNum(+e.target.value)}
+              >
+                {[2, 3, 4, 5, 6].map((n) => (
+                  <option key={n} value={n}>
+                    {n} joueurs
+                  </option>
+                ))}
+              </select>
+              <button className="lrPri" onClick={offline}>
+                Jouer ici
+              </button>
+            </div>
+          </>
+        )}
+        <h2>{local ? "Partie locale" : "Salon privé · 2 à 12 élèves"}</h2>
         <p>
           Salon temporaire sur invitation. L’hôte doit garder la page ouverte.
           PeerJS met les appareils en relation. Les participants peuvent voir
@@ -345,14 +398,16 @@ export default function Community({ pool, save, params }) {
           </>
         ) : (
           <>
-            {host.current && !game && <Code url={invite("room", live)} />}
+            {host.current && !local && !game && (
+              <Code url={invite("room", live)} />
+            )}
             <p>
               {members
                 .map(
                   (p) =>
-                    p.name +
+                    String(p.name) +
                     " · " +
-                    (p.score || 0) +
+                    (Number(p.score) || 0) +
                     (p.in === false ? " éliminé" : p.pick != null ? " ✓" : ""),
                 )
                 .join("   /   ")}
@@ -435,18 +490,34 @@ export default function Community({ pool, save, params }) {
               </>
             ) : (
               <>
+                {local && (
+                  <b>
+                    {me
+                      ? "Au tour de " + me.name
+                      : "Tous les votes sont enregistrés."}
+                  </b>
+                )}
                 <h3>{game.prompt}</h3>
                 {game.options.map((o, i) => (
                   <button
                     key={i}
                     disabled={!me?.in || me.pick != null}
-                    onClick={() => send({ vote: i, index: game.i })}
+                    onClick={() =>
+                      local
+                        ? receive(me.id, { vote: i, index: game.i })
+                        : send({ vote: i, index: game.i })
+                    }
                   >
                     {o}
                   </button>
                 ))}
                 {host.current && (
-                  <button onClick={() => next(game.type)}>Clore le tour</button>
+                  <button
+                    disabled={local && !!me}
+                    onClick={() => next(game.type)}
+                  >
+                    Clore le tour
+                  </button>
                 )}
               </>
             )}

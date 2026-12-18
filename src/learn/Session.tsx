@@ -195,7 +195,9 @@ export default function Session({ config, finish, exit }) {
           </b>
         )}
         {limit < Infinity && <b>{limit - bad} vie(s)</b>}
-        <button onClick={exit}>Quitter</button>
+        <button onClick={() => (!exam && rows.length ? end(rows) : exit())}>
+          {!exam && rows.length ? "Terminer" : "Quitter"}
+        </button>
       </div>
       <progress max={round.length} value={i} />
       {mode === "Conquest" && (

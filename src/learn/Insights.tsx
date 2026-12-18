@@ -26,10 +26,12 @@ export function Analytics({ db, pool, srs }) {
   const cells = Array.from({ length: days }, (_, i) =>
     tahitiDate(new Date(now - (days - 1 - i) * day)),
   );
-  const groups = SUBJECTS.map((s) => ({
-    ...s,
-    results: rows.filter((r) => r.sub === s.id),
-  })).filter((s) => s.results.length);
+  const groups = [...SUBJECTS, { id: "autre", name: "Autre" }]
+    .map((s) => ({
+      ...s,
+      results: rows.filter((r) => r.sub === s.id),
+    }))
+    .filter((s) => s.results.length);
   const tracked = pool.filter((c) => srs[c.id]?.fsrs);
   const curve = [0, 1, 3, 7, 14, 30].map((n) =>
     Math.round(
@@ -201,27 +203,29 @@ export function Auto({ db, pool, srs, go, save }) {
     const t = clockMinute(e.time);
     if (Number.isFinite(t)) busy.push([t, t + (Number(e.duration) || 30)]);
   }
-  const subjects = SUBJECTS.map((s) => {
-    const cards = pool.filter((c) => c.sub === s.id),
-      urgent = tasks.find(
-        (e) => e.subject === s.id || e.sub === s.id || e.subject === s.name,
-      ),
-      weak = cards.filter(
-        (c) => srs[c.id]?.due <= Date.now() || srs[c.id]?.lapses,
-      ).length;
-    return {
-      sub: s.id,
-      title: s.name,
-      reason: urgent
-        ? urgent.title + " · " + urgent.date
-        : weak
-          ? weak + " notions à reprendre"
-          : "Découverte",
-      due: urgent?.date || "9999",
-      weak,
-      cards,
-    };
-  })
+  const subjects = [...SUBJECTS, { id: "autre", name: "Autre" }]
+    .map((s) => {
+      const cards = pool.filter((c) => c.sub === s.id),
+        urgent = tasks.find(
+          (e) => e.subject === s.id || e.sub === s.id || e.subject === s.name,
+        ),
+        weak = cards.filter(
+          (c) => srs[c.id]?.due <= Date.now() || srs[c.id]?.lapses,
+        ).length;
+      return {
+        sub: s.id,
+        title: s.name,
+        reason: urgent
+          ? urgent.title + " · " + urgent.date
+          : weak
+            ? weak +
+              (weak === 1 ? " notion à reprendre" : " notions à reprendre")
+            : "Découverte",
+        due: urgent?.date || "9999",
+        weak,
+        cards,
+      };
+    })
     .filter((s) => s.cards.length)
     .sort((a, b) => a.due.localeCompare(b.due) || b.weak - a.weak);
   const minutes = { Léger: 10, Normal: 30, Intensif: 60, Urgence: 15 }[mode];
