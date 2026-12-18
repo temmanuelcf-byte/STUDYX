@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { GraduationCap, ArrowDown, ArrowUp, Bell, ChevronRight, LayoutGrid, PanelLeftClose, PanelLeftOpen, Pin, Search, Settings, ShieldCheck, Star, X } from 'lucide-react';
+import { Presentation, GraduationCap, ArrowDown, ArrowUp, Bell, ChevronRight, LayoutGrid, PanelLeftClose, PanelLeftOpen, Pin, Search, Settings, ShieldCheck, Star, X } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import BrandMark, {BrandWordmark} from '../branding/BrandMark';
 import InstallApp from '../pwa/InstallApp';
@@ -99,8 +99,9 @@ export function NexusShell({children,onSearch,updateBanner,connected}: {children
     {visibleSide&&<aside className="nx-sidebar" id="workspace-navigation">
       <Link to="/" className="nx-brand" aria-label="STUDYX Nexus · Accueil"><BrandMark/><span><BrandWordmark/><small>Nexus</small></span></Link>
       <nav aria-label="Navigation principale" className="nx-spaces">
+        <Link to="/professor" title="Professor" aria-label="Professor" aria-current={loc.pathname==='/professor'?'page':undefined}><Presentation size={19}/><span>Professor</span></Link>
         <Link to="/learn" title="STUDYX Learn" aria-label="STUDYX Learn" aria-current={loc.pathname==='/learn'?'page':undefined}><GraduationCap size={19}/><span>STUDYX Learn</span></Link>
-        {spaces.map(id=>{const {label,icon:Icon}=spaceInfo[id];return <Link key={id} to={spacePath(id)} title={label} aria-label={label} aria-current={loc.pathname!=='/learn'&&activeSpace===id?'page':undefined}><Icon size={19}/><span>{label}</span></Link>;})}
+        {spaces.map(id=>{const {label,icon:Icon}=spaceInfo[id];return <Link key={id} to={spacePath(id)} title={label} aria-label={label} aria-current={loc.pathname!=='/professor'&&loc.pathname!=='/learn'&&activeSpace===id?'page':undefined}><Icon size={19}/><span>{label}</span></Link>;})}
       </nav>
       <div className="nx-side-group"><p>Épinglés</p>{pref.dock.filter(p=>p!=='/').slice(0,5).map(path=>{
         const item=byRoute.get(path);

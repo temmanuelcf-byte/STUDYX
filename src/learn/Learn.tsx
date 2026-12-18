@@ -125,9 +125,9 @@ function Mask({ save }) {
 }
 export default function Learn() {
   const [params] = useSearchParams(),
-    [tab, T] = useState(params.has("room") || params.has("set") ? 7 : 0),
+    [tab, T] = useState(params.has("room") || params.has("set") ? 7 : params.has("pack") ? 2 : params.has("capture") ? 1 : 0),
     [subject, S] = useState(""),
-    [lesson, L] = useState(""),
+    [lesson, L] = useState(params.get("pack") || ""),
     [mins, M] = useState(10),
     [count, N] = useState(10),
     [cfg, C] = useState<any>(null),
@@ -313,7 +313,7 @@ export default function Learn() {
             Learn<span>.</span>
           </h1>
         </div>
-        <Link to="/brain/universe">
+        <Link to={lesson && LESSONS.some(l=>l.id===lesson)?"/professor?lesson="+lesson:"/professor"}>Professor</Link><Link to="/brain/universe">
           <Brain size={18} /> Brain 3D
         </Link>
       </header>

@@ -1,17 +1,18 @@
-import { BookOpen, Box, FlaskConical, GitBranch, Globe2, Home, Library, Orbit, PenTool, UserRound, Wind, type LucideIcon } from 'lucide-react';
+import { Presentation, BookOpen, Box, FlaskConical, GitBranch, Globe2, Home, Library, Orbit, PenTool, UserRound, Wind, type LucideIcon } from 'lucide-react';
 import { allRoutes } from '../app/navigation';
 import { LESSON_MAP } from '../legacy/data/index.js';
 import { spaces, spacePath, type Space } from './model';
 
 export interface ModuleDefinition { route:string;label:string;icon:LucideIcon;space:Space;status:'available';version:1;split?:true }
 const categories: Record<Exclude<Space,'home'>, string[]> = {
-  learn: ['/learn','/matieres','/cours','/brain','/brain/universe','/ia','/mastery','/mistakes','/erreurs','/sessions','/memoire','/qcm','/parcours','/flashcards','/preparer','/mes-revisions','/exam','/entrainement','/diagnostic','/languages','/duo','/associations','/atlas'],
+  learn: ['/professor','/learn','/matieres','/cours','/brain','/brain/universe','/ia','/mastery','/mistakes','/erreurs','/sessions','/memoire','/qcm','/parcours','/flashcards','/preparer','/mes-revisions','/exam','/entrainement','/diagnostic','/languages','/duo','/associations','/atlas'],
   explore: ['/atlas-monde','/space','/infinity','/infinity/anatomy','/infinity/quantum','/infinity/genesis','/infinity/chronos'],
   create: ['/studio-visuel','/studio','/canvas','/math','/code','/outils','/laboratoires','/laboratoires/maths','/arcade','/infinity/dimension','/infinity/sandbox','/infinity/flow','/formules','/style'],
   library: ['/bibliotheque','/infinity/library','/cahiers','/documents','/scanner','/cartes','/creer-cartes','/favoris'],
   personal: ['/compte','/parametres','/notes','/simuler-notes','/focus','/objectifs','/statistiques','/recompenses','/pronote','/sauvegardes','/corbeille','/historique'],
 };
 const additions: ReadonlyArray<readonly [string,string,LucideIcon]> = [
+  ['/professor','Professor',Presentation],
   ['/learn','STUDYX Learn',BookOpen],
   ['/infinity/anatomy','Anatomy',Wind],['/infinity/quantum','Quantum',Orbit],['/infinity/genesis','Genesis',FlaskConical],
   ['/infinity/chronos','Chronos',Globe2],['/infinity/dimension','Dimension',Box],['/infinity/sandbox','Sandbox',FlaskConical],

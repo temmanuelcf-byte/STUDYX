@@ -1,0 +1,35 @@
+import {chromium} from 'playwright'
+import assert from 'node:assert/strict'
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'/usr/bin/chromium',headless:true})
+const p=await browser.newPage({viewport:{width:1180,height:820},serviceWorkers:'block'})
+p.setDefaultTimeout(6000)
+p.on('pageerror',e=>console.log('error',e.message))
+const click=name=>p.getByRole('button',{name,exact:true}).click()
+try{
+ await p.goto((process.env.STUDYX_TEST_URL||'http://127.0.0.1:4173')+'/#/professor')
+ await p.locator('.pfSheet').waitFor()
+ await p.evaluate(()=>document.fonts.ready)
+ await p.waitForTimeout(900)
+ if(process.env.PF_SHOT)await p.screenshot({path:'/tmp/pf.png'})
+ for(const w of [390,820,1180]){
+ await p.setViewportSize({width:w,height:w===820?1180:820})
+ const dims=await p.locator('.pf,.pfTop,.pfStage,.pfStage footer,.pfChat').evaluateAll(nodes=>nodes.map(el=>[el.className,el.clientWidth,el.scrollWidth]))
+ console.log(w,dims)
+ assert.ok(dims.every(([_,w,sw])=>sw<=w+1))
+ }
+ const box=await p.locator('.pfSheet>svg').boundingBox()
+ await p.mouse.move(box.x+85,box.y+55);await p.mouse.down();await p.mouse.move(box.x+180,box.y+140,{steps:10});await p.mouse.up()
+ await click('Annuler le trait');await click('Rétablir')
+ await click('Exporter')
+ const [file]=await Promise.all([p.waitForEvent('download'),click('Télécharger en PDF')]);assert.ok(file.suggestedFilename().endsWith('.pdf'))
+ await click('Suivant')
+ const answer=p.getByLabel('Réponse',{exact:true})
+ await answer.fill('(-4 ; -3)');await click('Vérifier');await p.getByText(/Tu as calculé BA/).waitFor()
+ await answer.fill('(4 ; 3)');await click('Vérifier');await p.getByText(/deux déplacements sont exacts/).waitFor()
+ await click('Créer des flashcards');await p.locator('.lr').waitFor()
+ assert.match(p.url(),/learn\?pack=prof-math-09/)
+ await p.goBack();await p.locator('.pf').waitFor()
+ await click('Choisir un cours');await p.getByRole('button',{name:/Atomes, ions et isotopes/}).click()
+ await p.locator('.pfSheet').getByText(/carbone 12/).waitFor()
+ console.log('OK')
+}catch(e){console.error((await p.locator('body').innerText()).slice(-400));throw e}finally{await browser.close()}
