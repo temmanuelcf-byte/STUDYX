@@ -1,5 +1,6 @@
+import {back} from "../nexus/sections";
 import { Pad, Drill, useVoice } from "./Extras";
-import { FileText } from "lucide-react";
+import { FileText, ChevronLeft as ReturnIcon, Search as FindIcon } from "lucide-react";
 import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link, useSearchParams, useNavigate } from "react-router-dom";
@@ -400,7 +401,7 @@ export default function Professor() {
       if (t === "storage-error") Status("Échec de sauvegarde");
     });
     function keyboard(e) {
-      if (e.key === "Escape") {
+      if (e.key === "Escape"&&!document.querySelector(".palette-scrim")) {
         setPanel("");
         Full(false);
         if (innerWidth < 800) Side(false);
@@ -615,6 +616,7 @@ export default function Professor() {
       }
     >
       <header className="pfTop">
+        <Btn label="Retour" onClick={()=>back(nav)}><ReturnIcon/></Btn>
         <Link to="/" title="Retour à Nexus" aria-label="Retour à Nexus">
           <img src="/icons/01b/icon-standard.svg" alt="" width="34" />
           <b>
@@ -624,6 +626,7 @@ export default function Professor() {
         <strong>
           Professor <em>V3</em>
         </strong>
+        <Btn className="pfFind" label="Rechercher dans STUDYX" onClick={()=>{PlayOn(false);voice.stop();window.dispatchEvent(new Event('studyx:open-search'))}}><FindIcon/></Btn>
         <small>
           <Save size={17} />
           {status}

@@ -1,3 +1,5 @@
+import {createPortal} from 'react-dom';
+import {sections,names} from '../nexus/sections';
 import { allRoutes } from './navigation';
 import { NexusShell } from '../nexus/NexusShell';
 import { registry } from '../nexus/registry';
@@ -85,7 +87,7 @@ export function useStore(){const[,set]=useState(0);useEffect(()=>{const off=stor
 function Loading(){return <Skeleton/>}
 class Boundary extends Component<any,any>{state={error:null};static getDerivedStateFromError(error:any){return{error}};render(){return this.state.error?<Feedback kind="error" title="Cette vue n’a pas pu s’ouvrir" detail="Recharge STUDYX pour réessayer." action={<Button onClick={()=>location.reload()}>Recharger</Button>}/>:this.props.children;}}
 const NexusPage = React.lazy(() => import('../nexus/NexusPages').then(module => ({default: module.NexusPage})));
-const commandRoutes: typeof allRoutes = registry.map(({route,label,icon}) => [route,label,icon]);
+const commandRoutes: typeof allRoutes = [...sections.slice(1).map(({path,label,icon})=>[path,label,icon] as typeof allRoutes[number]),...registry.map(({route,label,icon}) => [route,names[route]||label,icon] as typeof allRoutes[number])];
 
 function App(){
  const {session}=useAccount();
@@ -121,7 +123,7 @@ function App(){
    </div>}>
     <Boundary key={loc.pathname}><Suspense fallback={<Loading/>}><Content path={loc.pathname}/></Suspense></Boundary>
    </NexusShell>
-   {palette&&<SearchPalette close={()=>setPalette(false)} routes={commandRoutes}/>}
+   {palette&&createPortal(<SearchPalette close={()=>setPalette(false)} routes={commandRoutes}/>,document.body)}
   </MotionConfig>
  </PronoteProvider>;
 }
@@ -146,9 +148,10 @@ function DashboardLegacy(){const st=useStore();const[edit,setEdit]=useState(fals
  <section className="intelligence-callout"><span className="intel-mark"><Sparkles size={25}/></span><div><h2>Une question sur ton cours ?</h2><p>Ouvre tes sources et les outils pédagogiques de STUDYX.</p></div><Link to="/ia" className="secondary">Ouvrir Intelligence<ArrowUpRight size={16}/></Link></section></div>}
 
 function ToolHub(){const items=[['/outils/calc','Calculatrice & fonctions','Calculs, équations, courbes et statistiques.',Wrench],['/outils/periodique','Tableau périodique','Explore les éléments et leurs propriétés.',FlaskConical],['/outils/dico','Dictionnaire de notions','Définitions du programme et formules.',BookOpen],['/outils/conj','Conjugaison','Retrouve des conjugaisons françaises.',PenTool],['/outils/lexiques','Lexiques','Vocabulaire anglais et chinois.',Globe2],['/documents','Atelier PDF','Fusionner, extraire et tourner des pages.',FileText],['/studio','Studio visuel','Fiches, infographies, schémas, présentations et quiz.',PenTool],['/studio-texte','Documents texte & code','Sections éditables, Markdown, impression PDF et atelier de code.',Command],['/focus','Concentration','Sessions Pomodoro et temps réellement travaillé.',Timer]];return <div className="feature-page"><div className="eyebrow">LA BOÎTE À OUTILS</div><h1>Les bons outils, à portée de main.</h1><p>Calculer, expérimenter, transformer. Tout commence ici.</p><div className="tool-grid">{items.map(([path,title,desc,Icon]:any)=><Link key={path} to={path} className="panel"><Icon size={26}/><h2>{title}</h2><p>{desc}</p><ArrowUpRight size={17}/></Link>)}</div></div>}
-function Entry(){const loc=useLocation(),{session}=useAccount(),st=useStore();const[,refresh]=useState(0);useEffect(()=>{const fn=()=>refresh(n=>n+1);window.addEventListener('studyx:guest',fn);return()=>window.removeEventListener('studyx:guest',fn)},[]);
- const publicPage=loc.pathname==='/bienvenue';const hasExisting=st.history.length>0||st.notes.length>0||st.notebooks.length>0||st.xp.points>0||st.profile.name!=='Élève';
- if(publicPage||(loc.pathname==='/'&&!session&&!localStorage.getItem('studyx.guest')&&!hasExisting))return <Landing/>;
+function Entry(){const loc=useLocation(),entered=useRef(false),{session}=useAccount(),st=useStore();const[,refresh]=useState(0);useEffect(()=>{const fn=()=>refresh(n=>n+1);window.addEventListener('studyx:guest',fn);return()=>window.removeEventListener('studyx:guest',fn)},[]);
+ if(!['/','/bienvenue','/connexion','/inscription','/confidentialite','/mot-de-passe-oublie','/nouveau-mot-de-passe','/configuration-comptes'].includes(loc.pathname))entered.current=true;
+ const publicPage=loc.pathname==='/bienvenue';const hasExisting=Boolean((st.prefs as any).nexus?.tabs?.length)||st.history.length>0||st.notes.length>0||st.notebooks.length>0||st.xp.points>0||st.profile.name!=='Élève';
+ if(publicPage||(loc.pathname==='/'&&!entered.current&&!session&&!localStorage.getItem('studyx.guest')&&!hasExisting))return <Landing/>;
  if(['/connexion','/inscription','/mot-de-passe-oublie','/nouveau-mot-de-passe'].includes(loc.pathname))return <AuthPages/>;
  if(loc.pathname==='/confidentialite'||loc.pathname==='/configuration-comptes')return <AccountInformation setup={loc.pathname==='/configuration-comptes'}/>;
  return <App key={session?.user.id||'guest'}/>;

@@ -124,10 +124,10 @@ function Mask({ save }) {
   );
 }
 export default function Learn() {
-  const [params] = useSearchParams(),
-    [tab, T] = useState(params.has("room") || params.has("set") ? 7 : params.has("pack") ? 2 : params.has("capture") ? 1 : 0),
-    [subject, S] = useState(""),
-    [lesson, L] = useState(params.get("pack") || ""),
+  const [params,setParams]=useSearchParams(),
+    tab=/^[0-7]$/.test(params.get("tab")||"")?Number(params.get("tab")):params.has("room")||params.has("set")?7:params.has("pack")?2:params.has("capture")?1:0,
+    subject=params.get("subject")||"",
+    lesson=params.get("pack")||"",
     [mins, M] = useState(10),
     [count, N] = useState(10),
     [cfg, C] = useState<any>(null),
@@ -170,8 +170,15 @@ export default function Learn() {
     store.save();
     tick((v) => v + 1);
   };
+  function setView(i,pack=lesson,sub=subject,replace=false){
+    const next=new URLSearchParams()
+    if(i||pack)next.set("tab",String(i))
+    if(pack)next.set("pack",pack)
+    if(sub)next.set("subject",sub)
+    setParams(next,{replace})
+  }
   function nav(i) {
-    T(i);
+    if(i!==tab)setView(i);
     B("");
     C(null);
     R(null);
@@ -193,8 +200,7 @@ export default function Learn() {
     st.customCards.push(...add);
     save();
     if (!stay) {
-      L(key);
-      nav(2);
+      setView(2,key,"");
     }
     B(add.length + " carte(s) enregistrée(s) · " + title);
   }
@@ -236,7 +242,7 @@ export default function Learn() {
       );
     R(null);
     B("");
-    C({
+    const newRound={
       mode,
       round,
       seconds,
@@ -246,10 +252,21 @@ export default function Learn() {
       aid,
       calc,
       start: Date.now(),
-    });
+      view:params.toString()
+    };
+    C(newRound);
+    if(!seconds && !exam && !["Memory","Match"].includes(mode)){
+      db.resume={...newRound,round:round.map(({c,...q})=>({...q,id:c.id})),rows:[]}
+      save()
+    }
     document.querySelector(".workspace-main")?.scrollTo(0, 0);
   }
+  function discard(){
+    if(cfg && cfg.start===db.resume?.start){delete db.resume;save()}
+    C(null)
+  }
   function finish(rows) {
+    if(cfg.start===db.resume?.start)delete db.resume;
     const now = Date.now(),
       date = tahitiDate(),
       { mode, exam, start, round } = cfg;
@@ -299,7 +316,24 @@ export default function Learn() {
     R({ ...summary, rows, errors, max: round.length });
     C(null);
   }
-  const args = { config: cfg, finish, exit: () => C(null) };
+  const args = { config: cfg, finish, exit:discard, progress(rows){
+    if(cfg.start!==db.resume?.start)return
+    db.resume.rows=rows.map(({grade,given,points})=>({grade,given,points}))
+    save()
+  } };
+  const draft=db.resume
+  const byId=new Map(cards.map(c=>[c.id,c]))
+  const restored=draft?.round?.map(({id,...q})=>({...q,c:byId.get(id)}))
+  const resumable=restored?.length>draft?.rows?.length && restored.every(q=>q.c)
+  const professorLesson=lesson.startsWith("prof-")?lesson.slice(5):lesson
+  const pending=React.useRef(false)
+  React.useEffect(()=>{
+    if(pending.current && resumable && draft.view===params.toString()){
+      C({...draft,round:restored,rows:draft.rows.map((r,i)=>({...restored[i],...r}))})
+    }else C(null)
+    pending.current=false;R(null)
+  },[params.toString()])
+
   const pct = Math.min(100, Math.round((daily / goal) * 100));
   return (
     <div
@@ -313,7 +347,7 @@ export default function Learn() {
             Learn<span>.</span>
           </h1>
         </div>
-        <Link to={lesson && LESSONS.some(l=>l.id===lesson)?"/professor?lesson="+lesson:"/professor"}>Professor</Link><Link to="/brain/universe">
+        <Link to={professorLesson && LESSONS.some(l=>l.id===professorLesson)?"/professor?lesson="+professorLesson:"/professor"}>Professor</Link><Link to="/brain/universe">
           <Brain size={18} /> Brain 3D
         </Link>
       </header>
@@ -325,6 +359,12 @@ export default function Learn() {
         )
       ) : (
         <>
+          {resumable&&<div className="nx-resume"><button onClick={()=>{
+            const view=new URLSearchParams(draft.view)
+            if(params.toString()!==view.toString()){pending.current=true;setParams(view);return}
+            C({...draft,round:restored,rows:draft.rows.map((r,i)=>({...restored[i],...r}))});R(null);B("")
+          }}>{params.toString()===draft.view?"Reprendre":"Retrouver ma séance"} · {draft.mode} · {draft.rows.length+1}/{restored.length}</button>
+          <button onClick={()=>{delete db.resume;save()}}>Oublier la séance</button></div>}
           <nav aria-label="Modules Learn">
             {tabs.map(([label, _, Icon], i) => (
               <button key={i} aria-pressed={i === tab} onClick={() => nav(i)}>
@@ -398,8 +438,7 @@ export default function Learn() {
                   aria-label="Matière"
                   value={subject}
                   onChange={(e) => {
-                    S(e.target.value);
-                    L("");
+                    setView(tab,"",e.target.value,true);
                     B("");
                   }}
                 >
@@ -415,7 +454,7 @@ export default function Learn() {
                   aria-label="Chapitre ou paquet"
                   value={lesson}
                   onChange={(e) => {
-                    L(e.target.value);
+                    setView(tab,e.target.value,subject,true);
                     B("");
                   }}
                 >

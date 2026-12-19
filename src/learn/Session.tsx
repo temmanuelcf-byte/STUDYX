@@ -99,9 +99,9 @@ export function Pairs({ round, finish, mode, exit }) {
     </div>
   );
 }
-export default function Session({ config, finish, exit }) {
+export default function Session({ config, finish, exit, progress }) {
   const { round, mode, seconds, exam, aid, calc, weight } = config;
-  const [rows, R] = useState<any[]>([]),
+  const [rows, R] = useState<any[]>(config.rows||[]),
     [answer, A] = useState(""),
     [flip, F] = useState(false),
     [time, T] = useState(seconds),
@@ -167,6 +167,7 @@ export default function Session({ config, finish, exit }) {
     ];
     if (next.length === round.length || bad + (grade === 1 ? 1 : 0) >= limit)
       return end(next);
+    progress(next);
     R(next);
     F(false);
     A("");

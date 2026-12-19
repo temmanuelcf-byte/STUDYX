@@ -18,7 +18,7 @@ export interface NexusPreferences {
   hiddenWidgets:string[];
 }
 export const widgets = ['continue','objectives','grades','quick','planning','brain','explore'] as const;
-export const defaultDock = ['/','/matieres','/brain/universe','/bibliotheque','/infinity','/emploi-du-temps'];
+export const defaultDock = ['/matieres','/bibliotheque','/emploi-du-temps','/notes'];
 export const defaultNexus: NexusPreferences = {
   version:1, look:'immersive', sidebar:'expanded', dock:defaultDock, tabs:[], active:'/', workspaces:[],
   widgetOrder:[...widgets],hiddenWidgets:[],
@@ -60,15 +60,16 @@ export function readNexus(raw:unknown,registered:ReadonlySet<string>):NexusPrefe
   const knownWidgets = new Set<string>(widgets);
   const savedWidgets = itemList(raw.widgetOrder).filter((id):id is string=>typeof id==='string'&&knownWidgets.has(id));
   return {version:1,look:choice(raw.look,['immersive','focus','light'],'immersive'),sidebar:choice(raw.sidebar,['expanded','compact','hidden'],'expanded'),
-    dock:Array.isArray(raw.dock)?listOfRoutes(raw.dock,registered):defaultDock,tabs,
+    dock:Array.isArray(raw.dock)?listOfRoutes(raw.dock,registered).filter(path=>path!=='/'):defaultDock,tabs,
     active:safeRoute(raw.active,registered)?raw.active:'/',workspaces,widgetOrder:[...new Set([...savedWidgets,...widgets])],
     hiddenWidgets:[...new Set(itemList(raw.hiddenWidgets).filter((id):id is string=>typeof id==='string'&&knownWidgets.has(id)))]};
 }
 
 export function tabVisit(prefs:NexusPreferences,route:string,at:number):NexusPreferences {
-  const match=prefs.tabs.find(tab=>tab.route===route);
+  const same=(tab:NexusTab)=>tab.route===route||(/^\/(learn|professor)(\?|$)/.test(route)&&tab.route.split('?')[0]===route.split('?')[0]&&!tab.pinned)
+  const match=prefs.tabs.find(t=>t.route===route)??prefs.tabs.find(same);
   if(match&&prefs.active===route)return prefs;
-  const tabs=match?prefs.tabs.map(tab=>tab===match?{...tab,at}:tab):[...prefs.tabs,{route,pinned:false,at}];
+  const tabs=match?prefs.tabs.map(tab=>tab===match?{...tab,route,at}:tab):[...prefs.tabs,{route,pinned:false,at}];
   if(tabs.length>16){
     let victim=-1;
     tabs.forEach((tab,i)=>{if(!tab.pinned&&tab.route!==route&&(victim<0||tabs[victim].at>tab.at))victim=i;});

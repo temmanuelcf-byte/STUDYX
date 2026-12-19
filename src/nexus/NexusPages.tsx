@@ -1,3 +1,5 @@
+import {Directory} from './Directory'
+import {sections,displayName,names} from './sections'
 import { lazy, Suspense, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { ArrowDown, ArrowRight, ArrowUp, BookOpen, CalendarDays, Compass, LayoutGrid, Network, Plus, Target, X } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
@@ -46,36 +48,37 @@ export function NexusHome(){
   const day=dayOverview(state,today,minute);
   const notes=state.notes.filter(note=>note.source!=='demo'&&note.sourceMode!=='demo');
   const average=gradeAverage(notes);
-  const resume=prefs.tabs.filter(tab=>/^\/(lecon|bibliotheque\/|sessions\/|carte\/|projects\/|entrainement|atlas-monde|space|infinity)/.test(tab.route)).slice()
+  const resume=prefs.tabs.filter(tab=>/^\/(professor|learn|lecon|bibliotheque|sessions|carte|projects|entrainement|atlas-monde|space|infinity|matiere|flashcards|qcm|exam|memoire|mes-revisions|cours|cahiers|preparer|parcours|brain|laboratoires|studio-visuel)([/?]|$)/.test(tab.route)).slice()
     .sort((a,b)=>b.at-a.at).slice(0,3);
   const activities=resume.length?resume:state.history.filter(item=>item.route?.startsWith('/lecon/')&&LESSON_MAP[item.route.slice(7)])
     .slice(0,3).map(item=>({route:item.route}));
-  const quick=prefs.dock.filter(path=>path!=='/').slice(0,6);
+  const quick=prefs.dock.filter(path=>path!=='/');
   const entries:Record<string,ReactNode> = {
-    continue: activities.length?<ul>{activities.map((item,index)=><li key={item.route+index}><Link to={item.route}><BookOpen size={16}/> {routeLabel(item.route)} <ArrowRight size={14}/></Link></li>)}</ul>:
-      <><p>Aucune activité à reprendre.</p><Link to="/matieres">Ouvrir mes matières <ArrowRight size={15}/></Link></>,
+    continue: activities.length?<ul>{activities.map((item,index)=><li key={item.route+index}><Link to={item.route}><BookOpen size={16}/> {displayName(item.route)} <ArrowRight size={14}/></Link></li>)}</ul>:
+      <><p>Choisis un cours pour commencer.</p><Link to="/nexus/cours">Parcourir mes cours <ArrowRight size={15}/></Link></>,
     objectives:state.objectives.length?<ul>{state.objectives.slice(0,2).map(goal=>{
       const metric=objectiveMetric(goal,state,today);
       return <li key={goal.id}><span>{goal.label}</span><progress aria-label={goal.label} value={metric.pct} max={100}/></li>;
     })}</ul>:<><p>Aucun objectif enregistré.</p><Link to="/objectifs">Définir un objectif <ArrowRight size={15}/></Link></>,
     grades:<><p className="nx-number">{average===null?'—':averageFormat.format(average)} <small>/ 20</small></p><p>{average===null?'Aucune note enregistrée.':'Moyenne pondérée des notes enregistrées.'}</p><Link to="/notes">Voir mes résultats <ArrowRight size={15}/></Link></>,
-    quick:<><div className="nx-shortcuts">{quick.map(path=>{const item=byRoute.get(path);if(!item)return null;const Icon=item.icon;return <Link key={path} to={path}><Icon size={20}/><span>{item.label}</span></Link>;})}</div><Link to="/nexus/settings">Personnaliser les raccourcis <ArrowRight size={15}/></Link></>,
+    quick:<><div className="nx-shortcuts">{quick.map(path=>{const item=byRoute.get(path);if(!item)return null;const Icon=item.icon;return <Link key={path} to={path}><Icon size={20}/><span>{names[path]||item.label}</span></Link>;})}</div><Link to="/nexus/settings">Personnaliser les raccourcis <ArrowRight size={15}/></Link></>,
     planning:<><p>{day.source}</p><ul>{day.courses.slice(0,2).map((course,index)=><li key={course.id??index}><time>{clockText(course.startMinute)}</time> {course.title??subName(course.subject)}</li>)}
       {day.homework.slice(0,2).map(homework=><li key={homework.id}><Link to="/devoirs">{homework.title}</Link></li>)}
       {day.controls.slice(0,1).map(control=><li key={control.id}><Link to="/echeances">{control.title}</Link></li>)}</ul>
       {day.courses.length===0&&day.homework.length===0&&<p>Aucun cours restant ni devoir enregistré aujourd’hui.</p>}
       <Link to="/emploi-du-temps">Ouvrir le planning <ArrowRight size={15}/></Link></>,
     brain:<BrainPreview/>,
-    explore:<><div className="nx-shortcuts">{exploration.map(path=>{const item=byRoute.get(path)!;const Icon=item.icon;return <Link key={path} to={path}><Icon size={20}/><span>{item.label}</span></Link>;})}</div><Link to="/nexus/explore">Voir l’espace Explorer <ArrowRight size={15}/></Link></>,
+    explore:<><div className="nx-shortcuts">{exploration.map(path=>{const item=byRoute.get(path)!;const Icon=item.icon;return <Link key={path} to={path}><Icon size={20}/><span>{names[path]||item.label}</span></Link>;})}</div><Link to="/nexus/explore">Voir l’espace Explorer <ArrowRight size={15}/></Link></>,
   };
   return <div className="nx-home">
     <section className="nx-hero">
       <div className="nx-horizon" aria-hidden="true"/>
       <div className="nx-hero-copy"><time dateTime={today}>{dateFormat.format(now)}</time><h1>{greeting}</h1>
         <p>{day.courses.length?day.courses.length+' cours prévu'+(day.courses.length>1?'s':'')+' dans le reste de la journée.':'Retrouve tes cours et tes activités.'}</p>
-        <Link className="nx-primary" to={activities[0]?.route??'/matieres'}>{activities.length?'Reprendre mon activité':'Ouvrir mes matières'} <ArrowRight size={17}/></Link>
+        <Link className="nx-primary" to={activities[0]?.route??'/nexus/cours'}>{activities.length?'Reprendre · '+displayName(activities[0].route):'Ouvrir mes cours'} <ArrowRight size={17}/></Link>
       </div>
     </section>
+    <nav className="nx-start" aria-label="Démarrer"><Link to="/professor"><BookOpen/>Comprendre un cours</Link><Link to="/learn"><LayoutGrid/>Réviser mes cartes</Link><Link to="/devoirs"><CalendarDays/>Voir mes devoirs</Link></nav>
     <div className="nx-dashboard-top"><h2>Mon espace</h2><button className="nx-button" type="button" aria-pressed={editing} onClick={()=>setEditing(value=>!value)}>{editing?'Terminer':'Personnaliser'}</button></div>
     {editing&&<div className="nx-widget-editor"><button className="nx-button" type="button" onClick={()=>updateNexus(p=>({...p,widgetOrder:defaultNexus.widgetOrder,hiddenWidgets:[]}))}>Rétablir les widgets</button>
       {prefs.widgetOrder.map((id,index)=><div key={id}><label><input type="checkbox" checked={!prefs.hiddenWidgets.includes(id)} onChange={()=>updateNexus(p=>({...p,hiddenWidgets:p.hiddenWidgets.includes(id)?p.hiddenWidgets.filter(item=>item!==id):[...p.hiddenWidgets,id]}))}/>{widgetNames[id]}</label>
@@ -110,16 +113,16 @@ export function NexusSettings(){
           <option value="expanded">Étendue</option><option value="compact">Compacte</option><option value="hidden">Masquée</option></select></label>
         <Link to="/parametres">Tous les paramètres STUDYX <ArrowRight size={15}/></Link>
       </section>
-      <section className="nx-widget"><h2>Raccourcis du Dock</h2>
+      <section className="nx-widget"><h2>Mes raccourcis</h2>
         <ol className="nx-dock-settings">{pref.dock.map((path,index)=><li key={path}><span>{routeLabel(path)}</span>
           <button type="button" className="nx-icon" aria-label={`Monter ${routeLabel(path)}`} disabled={index===0} onClick={()=>updateNexus(p=>({...p,dock:moveItem(p.dock,index,-1)}))}><ArrowUp size={15}/></button>
           <button type="button" className="nx-icon" aria-label={`Descendre ${routeLabel(path)}`} disabled={index===pref.dock.length-1} onClick={()=>updateNexus(p=>({...p,dock:moveItem(p.dock,index,1)}))}><ArrowDown size={15}/></button>
-          <button type="button" className="nx-icon" aria-label={`Retirer ${routeLabel(path)} du Dock`} onClick={()=>updateNexus(p=>({...p,dock:p.dock.filter(item=>item!==path)}))}><X size={15}/></button>
+          <button type="button" className="nx-icon" aria-label={`Retirer ${routeLabel(path)} des raccourcis`} onClick={()=>updateNexus(p=>({...p,dock:p.dock.filter(item=>item!==path)}))}><X size={15}/></button>
         </li>)}</ol>
-        <label className="nx-inline-field">Épingler un module<select aria-label="Épingler un module" value="" disabled={pref.dock.length>=10} onChange={event=>{
+        <label className="nx-inline-field">Ajouter un raccourci<select aria-label="Ajouter un raccourci" value="" disabled={pref.dock.length>=10} onChange={event=>{
           if(event.target.value)updateNexus(p=>({...p,dock:[...p.dock,event.target.value]}));
-        }}><option value="">Choisir un module</option>{registry.filter(item=>!pref.dock.includes(item.route)).map(item=><option key={item.route} value={item.route}>{item.label}</option>)}</select></label>
-        <button className="nx-button" type="button" onClick={()=>updateNexus(p=>({...p,dock:defaultDock}))}>Rétablir le Dock</button>
+        }}><option value="">Choisir un module</option>{registry.filter(item=>item.route!=='/'&&!pref.dock.includes(item.route)).map(item=><option key={item.route} value={item.route}>{names[item.route]||item.label}</option>)}</select></label>
+        <button className="nx-button" type="button" onClick={()=>updateNexus(p=>({...p,dock:defaultDock}))}>Rétablir les raccourcis</button>
       </section>
     </div>
   </div>;
@@ -196,6 +199,7 @@ export function NexusWorkspaces({id}: {id?:string}){
 
 export function NexusPage({path}:{path:string}){
   if(path==='/')return <NexusHome/>;
+  const index=sections.findIndex(s=>s.path===path);if(index>0)return <Directory key={path} index={index}/>;
   if(path==='/nexus/settings')return <NexusSettings/>;
   if(path==='/nexus/workspaces'||path.startsWith('/nexus/workspaces/'))return <NexusWorkspaces id={path.split('/')[3]}/>;
   const space=spaces.find(item=>path==='/nexus/'+item);
