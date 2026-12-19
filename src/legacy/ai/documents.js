@@ -212,6 +212,9 @@ export async function importFile(file, { onStep = (value) => { }, onProgress = (
   /* 7. passages */
   mark(6, 'running');
   const chunks = chunkText(withHeadings, { size: 900, overlap: 120 });
+  if (!chunks.length) for (const p of withHeadings) {
+    if (p.text) chunks.push({ i: chunks.length, text: p.text, page: p.page, heading: p.heading });
+  }
   mark(6, chunks.length ? 'done' : 'failed', `${chunks.length} passage(s)`);
 
   /* 8. indexation */

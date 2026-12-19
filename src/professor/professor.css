@@ -618,3 +618,273 @@
     animation: none;
   }
 }
+.pfTop em {
+  background: #8349da;
+  font: 700 13px system-ui;
+  padding: 3px 6px;
+  border-radius: 7px;
+  vertical-align: middle;
+}
+.pf .pfPDF {
+  border: 1px solid #736785;
+}
+.pf .pfSpeak {
+  display: flex;
+  width: 100%;
+  margin: 8px 0 14px;
+  min-height: 44px;
+  background: #302047;
+  color: #e5d4ff;
+}
+.pfWave {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 29px;
+}
+.pfWave i {
+  width: 3px;
+  height: 25px;
+  border-radius: 3px;
+  background: linear-gradient(#c98afa, #61e7ed);
+  animation: pfSound 0.73s infinite alternate;
+}
+@keyframes pfSound {
+  from {
+    transform: scaleY(0.12);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+.pf .pfMic {
+  background: #8542ca;
+  color: white;
+  border-radius: 50%;
+}
+.pfAsk input {
+  min-width: 0;
+  flex: 1;
+}
+.pf .pfAsk {
+  gap: 3px;
+}
+.pf .pfDetach {
+  overflow-wrap: anywhere;
+  max-height: 70px;
+  overflow: auto;
+}
+.pf .pfGood {
+  padding: 10px;
+  background: #133e34;
+  color: #98f5cf;
+  border-radius: 10px;
+}
+.pf .pfPads {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.pfPads div {
+  flex: 1;
+  min-width: 0;
+}
+.pfPads svg {
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  background: #fff;
+  border-radius: 10px;
+  display: block;
+}
+.pf .pfPads div button {
+  width: 100%;
+  padding: 5px;
+}
+.pfDrill {
+  border: 1px solid #876caa;
+  padding: 12px;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+.pfDrill button {
+  font-size: 13px;
+  color: #dabfff;
+}
+.pfDrill input {
+  width: 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pfWrite {
+    animation: pfReveal 1.55s linear both;
+  }
+  @keyframes pfReveal {
+    from {
+      clip-path: inset(0 100% 0 0);
+    }
+    to {
+      clip-path: inset(0);
+    }
+  }
+}
+@media (max-width: 980px) {
+  .pfPDF span {
+    display: none;
+  }
+}
+@media (max-width: 590px) {
+  .pfTop strong {
+    font-size: 0;
+  }
+  .pfTop em {
+    font-size: 12px;
+  }
+  .pfTop {
+    padding: 0 5px;
+  }
+}
+@media (max-width: 370px) {
+  .pfTop strong {
+    display: none;
+  }
+  .pfTop {
+    justify-content: space-between;
+  }
+}
+.pf .pfPaper {
+  grid-template-rows: 40px 46px minmax(0, 1fr) 64px;
+}
+.pfModes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-block: 1px solid #ece6f6;
+  background: #faf8ff;
+}
+.pf .pfModes button {
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 38px;
+  gap: 6px;
+  color: #554669;
+}
+.pf .pfModes button[aria-pressed="true"] {
+  color: #5228a3;
+  background: #e8ddff;
+}
+.pf .pfModes button svg {
+  width: 17px;
+  height: 17px;
+}
+.pf .pfPads div > svg {
+  height: auto;
+  width: 100%;
+  aspect-ratio: 2/3;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.pfTip {
+  border-radius: 16px;
+  background: #312448;
+  padding: 12px;
+}
+.pfTip button {
+  color: #d2b5ff;
+}
+.pf .pfSheet {
+  touch-action: none;
+}
+.pf .pfFeed small {
+  color: #d4c2ed;
+}
+@media (max-width: 980px) {
+  .pfModes span {
+    display: none;
+  }
+}
+@media (max-width: 500px) {
+  .pf .pfModes button {
+    padding: 4px;
+    font-size: 12px;
+    gap: 3px;
+  }
+  .pfModes {
+    gap: 2px;
+  }
+}
+@media (max-width: 359px) {
+  .pf .pfModes button:first-child svg {
+    display: none;
+  }
+}
+.pf .pfMeta {
+  gap: 7px;
+  overflow: hidden;
+}
+.pf .pfMeta button:first-child {
+  min-width: 0;
+  flex: 1;
+}
+.pf .pfMeta span,
+.pf .pfMeta button:not(:first-child) {
+  flex: none;
+}
+.pfSteps {
+  padding: 10px 12px 10px 30px;
+  background: #30243c;
+  border-radius: 12px;
+}
+.pfSteps li {
+  padding: 4px 0;
+}
+.pfSteps li::marker {
+  color: #dec3ff;
+  font-weight: 700;
+}
+.pf .pfFeed p {
+  white-space: pre-line;
+}
+
+.pfSheet,
+.pfDigitCell {
+  position: relative;
+  isolation: isolate;
+}
+.pf
+  :is(
+    .pfSheet,
+    .pfDigitCell,
+    .pfTop,
+    .pfModes,
+    .pfRail,
+    .pfBar,
+    footer,
+    button
+  ),
+.pf :is(.pfSheet, .pfDigitCell, .pfModes, .pfBar) * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.pf :is(.pfSheet, .pfDigitCell) svg,
+.pf :is(.pfSheet, .pfDigitCell) svg * {
+  pointer-events: none !important;
+}
+.pf .pfInkSurface {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: transparent;
+  touch-action: none;
+  cursor: crosshair;
+  overscroll-behavior: contain;
+}
+.pf :is(input, textarea, [contenteditable="true"]) {
+  -webkit-user-select: text;
+  user-select: text;
+}

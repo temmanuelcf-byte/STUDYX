@@ -1,3 +1,5 @@
+import { Pad, Drill, useVoice } from "./Extras";
+import { FileText } from "lucide-react";
 import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link, useSearchParams, useNavigate } from "react-router-dom";
@@ -157,7 +159,7 @@ export default function Professor() {
   );
   const l = LESSON_MAP[id],
     vector = id === V,
-    special = [V, F, Q, A].includes(id);
+    special = [V, F, Q, A, "math-12", "math-18"].includes(id);
   const [panel, setPanel] = useState(""),
     [needle, N] = useState(""),
     [full, Full] = useState(false),
@@ -190,7 +192,21 @@ export default function Professor() {
   const { step, pts, index, unit } = page,
     lesson = content(l, pts, unit),
     q = question(l, index, pts, mode === "Expert");
-  const key = [unit, step, step === 3 ? index : 0].join("-"),
+  const [pencil, setPencil] = useState(
+    () =>
+      records.penOnly ??
+      (/iPad/.test(navigator.userAgent) ||
+        (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform))),
+  );
+  const [blank, Blank] = useState(false);
+  const toggle = () => {
+    records.penOnly = !pencil;
+    setPencil(!pencil);
+    store.save();
+  };
+  const key = blank
+      ? "scratch"
+      : [unit, step, step === 3 ? index : 0].join("-"),
     ink = page.ink[key] || [],
     practice = step === 3;
   const [x, y, u, v] = pts,
@@ -198,6 +214,39 @@ export default function Professor() {
     doc = st.ai?.documents || [];
   const [source, Source] = useState(""),
     model = isReady();
+  const voice = useVoice(rate, () => PlayOn(false), Draft);
+  const [pdfMsg, notice] = useState(""),
+    [loading, loadingPdf] = useState(false);
+  const attached = doc.find((d) => d.id === source);
+  async function importPDF(file) {
+    if (!file || loading) return;
+    if (!/\.pdf$/i.test(file.name)) {
+      notice("Choisis un fichier PDF.");
+      return;
+    }
+    loadingPdf(true);
+    notice("Lecture du PDF…");
+    try {
+      const { importFile } = await import("../legacy/ai/documents.js");
+      const { doc: d } = await importFile(file, {
+        lessonId: id,
+        subject: l.sub,
+      });
+      Source(d.id);
+      notice("");
+      Side(true);
+      Full(false);
+      setPanel("");
+      if (chat.current) chat.current.scrollTop = 0;
+    } catch (e) {
+      notice(
+        "Import impossible. Vérifie que le PDF contient du texte sélectionnable. " +
+          e.message,
+      );
+    } finally {
+      loadingPdf(false);
+    }
+  }
   function save() {
     page.updated = Date.now();
     records.last = id;
@@ -206,7 +255,24 @@ export default function Professor() {
     store.save();
     rev((n) => n + 1);
   }
+  function switchPaper() {
+    PlayOn(false);
+    voice.stop();
+    Tool(0);
+    View(resetView);
+    undos.current = [];
+    redos.current = [];
+    Blank(!blank);
+  }
+  useEffect(() => {
+    undos.current = [];
+    redos.current = [];
+    Blank(false);
+    View(resetView);
+  }, [id]);
   function clear() {
+    Blank(false);
+    voice.stop();
     undos.current = [];
     redos.current = [];
     View(resetView);
@@ -215,7 +281,10 @@ export default function Professor() {
     setPanel("");
   }
   function goto(s) {
-    if (page.step === s) return;
+    if (page.step === s) {
+      if (blank) switchPaper();
+      return;
+    }
     page.step = s;
     clear();
     save();
@@ -260,6 +329,8 @@ export default function Professor() {
     save();
   }
   function message(t, me = false) {
+    if (!me && voice.auto && records.last === id && page.step === step)
+      voice.say(t);
     page.messages = [...page.messages.slice(-39), { t, me, step }];
     save();
   }
@@ -268,6 +339,7 @@ export default function Professor() {
     Answer(raw);
     const [ok, why] = check(q, raw);
     Feedback(String(why));
+    if (voice.auto) voice.say(String(why));
     page.attempts = (page.attempts || 0) + 1;
     const qid = "prof-" + id + "-" + index,
       prev = st.errors.find((e) => e.qid === qid);
@@ -350,18 +422,10 @@ export default function Professor() {
     store.save();
   }, [id]);
   useEffect(() => {
-    if (!playing) return;
-    const t = setTimeout(
-      () => {
-        if (step < 3) goto(step + 1);
-        else PlayOn(false);
-      },
-      (mode === "Express" ? 2800 : 5800) / rate,
-    );
-    return () => clearTimeout(t);
-  }, [playing, rate, step, mode]);
-  useEffect(() => {
-    if (chat.current) chat.current.scrollTop = page.messages.some(m => m.step === step) ? chat.current.scrollHeight : 0;
+    if (chat.current)
+      chat.current.scrollTop = page.messages.some((m) => m.step === step)
+        ? chat.current.scrollHeight
+        : 0;
   }, [page.messages.length, busy, id, step]);
   function choose(m) {
     Mode(m);
@@ -383,6 +447,7 @@ export default function Professor() {
     const t = raw.trim();
     if (!t || busy) return;
     Draft("");
+    voice.stop();
     PlayOn(false);
     message(t, true);
     const word = norm(t),
@@ -409,7 +474,21 @@ export default function Professor() {
             ? "Repère d’abord le départ A. Lis son abscisse, puis celle de B. Quel déplacement te mène au second point ?"
             : lesson.body[i],
       );
-    if (vector && !practice && /inverse|vecteur ba|echang/.test(word)) {
+    if (!d && practice && /autrement|exemple|compris|pourquoi/.test(word))
+      return message(
+        page.solved || page.shown
+          ? q.steps?.join("\n") || q.why
+          : q.hint +
+              " Essaie cette première opération sur le brouillon, puis vérifie ta réponse.",
+      );
+    if (
+      !d &&
+      !practice &&
+      id === Q &&
+      /pourquoi|comment|autrement|compris/.test(word)
+    )
+      return message(lesson.alt);
+    if (!d && vector && !practice && /inverse|vecteur ba|echang/.test(word)) {
       page.pts = [u, v, x, y];
       save();
       return message(
@@ -421,6 +500,7 @@ export default function Professor() {
       );
     }
     if (
+      !d &&
       vector &&
       !practice &&
       /pourquoi|b - a|b − a|autrement|compris|coordonn/.test(word)
@@ -467,7 +547,9 @@ export default function Professor() {
       }
     }
     if (sourceText)
-      return message("Extrait de " + d.title + "\n" + sourceText.slice(0, 750));
+      return message(
+        "Extrait de " + (d.title || d.name) + "\n" + sourceText.slice(0, 750),
+      );
     if (/autrement|exemple|compris/.test(word)) return message(lesson.alt);
     const hit = lookup(l, t);
     message(
@@ -493,7 +575,27 @@ export default function Professor() {
           : style === "Exigeant"
             ? lesson.body[step] + " Justifie chaque étape."
             : lesson.body[step];
+  useEffect(() => {
+    if (!playing) return;
+    let timer;
+    const next = () => {
+      timer = setTimeout(() => goto(step + 1), 500 / rate);
+    };
+    if (step >= 3) PlayOn(false);
+    else if (window.speechSynthesis) voice.say(guide, next);
+    else
+      timer = setTimeout(
+        () => goto(step + 1),
+        (mode === "Express" ? 2800 : 5800) / rate,
+      );
+    return () => {
+      clearTimeout(timer);
+      voice.stop();
+    };
+  }, [playing, step, id, rate, mode]);
+  useEffect(() => () => voice.stop(), [id]);
   const panelNames = {
+    pad: "Réponse au stylet",
     lessons: "Mes cours",
     history: "Historique",
     settings: "Mon professeur",
@@ -503,6 +605,7 @@ export default function Professor() {
   };
   const pop = (k) => {
     PlayOn(false);
+    voice.stop();
     setPanel(panel === k ? "" : k);
   };
   const classroom = (
@@ -518,11 +621,21 @@ export default function Professor() {
             STUDY<span>X</span>
           </b>
         </Link>
-        <strong>Professor</strong>
+        <strong>
+          Professor <em>V3</em>
+        </strong>
         <small>
           <Save size={17} />
           {status}
         </small>
+        <Btn
+          className="pfPDF"
+          label="Importer un PDF"
+          onClick={() => pop("doc")}
+        >
+          <FileText />
+          <span>Importer un PDF</span>
+        </Btn>
         <Btn
           label="Annuler le trait"
           disabled={!undos.current.length}
@@ -591,9 +704,36 @@ export default function Professor() {
               </Btn>
             )}
           </div>
+          <div className="pfModes">
+            <Btn label="Brouillon" aria-pressed={blank} onClick={switchPaper}>
+              <BookOpen size={16} />
+              {blank ? "Retour au cours" : "Brouillon"}
+            </Btn>
+            <Btn
+              label="Stylet uniquement"
+              aria-pressed={pencil}
+              onClick={toggle}
+            >
+              <PenLine size={16} />
+              {pencil ? "Stylet uniquement" : "Stylet et doigt"}
+            </Btn>
+            <Btn
+              label="Effacer la page"
+              disabled={!ink.length}
+              onClick={() => commit([])}
+            >
+              <Eraser size={16} />
+              <span>Tout effacer</span>
+            </Btn>
+          </div>
           <div className="pfSheet">
             <Board
-              key={id + key}
+              key={id + key + String(pencil)}
+              pencil={pencil}
+              blank={blank}
+              onWrite={() => {
+                if (playing) PlayOn(false);
+              }}
               {...{
                 svg,
                 lesson,
@@ -665,6 +805,7 @@ export default function Professor() {
             className="pfPrimary pfPlay"
             label={playing ? "Pause" : "Lecture"}
             onClick={() => {
+              if (blank) switchPaper();
               if (step >= 2 && !playing) goto(0);
               PlayOn(!playing);
             }}
@@ -745,10 +886,35 @@ export default function Professor() {
             <button className="pfStatus" onClick={() => pop("settings")}>
               {model ? "IA locale" : "Guide local"} · {mode}
             </button>
-            {vector && step === 2 && !page.messages.length && (
-              <p className="pfMe">Pourquoi B − A ?</p>
+            {voice.control(guide)}
+            {attached && (
+              <Drill
+                key={source}
+                doc={attached}
+                speak={(t) => {
+                  PlayOn(false);
+                  voice.say(t);
+                }}
+              />
             )}
+            {blank ? (
+              <div className="pfTip">
+                <b>Brouillon libre</b>
+                <p>
+                  Écris où tu veux sur la grille. Tes notes restent dans ce
+                  chapitre quand tu reviens au cours. Utilise la flèche en haut
+                  pour annuler le dernier trait ou retrouver la page effacée.
+                </p>
+                <button onClick={switchPaper}>Retour au cours</button>
+              </div>
+            ) : null}
             <p>{guide}</p>
+            {vector && !practice && (
+              <small>
+                Pour déplacer A ou B au stylet, choisis la flèche de sélection,
+                puis fais glisser le point.
+              </small>
+            )}
             {vector && step === 2 && (
               <div className="pfNumbers">
                 <div>
@@ -774,6 +940,7 @@ export default function Professor() {
                   page.unit = (unit + 1) % l.notions.length;
                   page.index = page.unit;
                   page.solved = false;
+                  page.attempts = 0;
                   page.shown = false;
                   clear();
                   save();
@@ -816,7 +983,30 @@ export default function Professor() {
                     </button>
                   </form>
                 )}
-                <p role="status">{feedback}</p>
+                {!page.solved && (vector || /^-?\d+$/.test(q.answer)) && (
+                  <button onClick={() => pop("pad")}>
+                    <PenLine size={17} />
+                    Écrire au stylet
+                  </button>
+                )}
+                <p role="status" className={page.solved ? "pfGood" : ""}>
+                  {page.solved
+                    ? "✓ " + (feedback || "Réponse correcte") + " · " + q.answer
+                    : feedback}
+                </p>
+                {!page.solved && page.attempts >= 2 && (
+                  <button
+                    onClick={() => {
+                      goto(1);
+                      Side(true);
+                    }}
+                  >
+                    Revoir la méthode
+                  </button>
+                )}
+                {page.solved && (
+                  <button onClick={fresh}>Exercice similaire</button>
+                )}
                 {!page.solved && !page.shown ? (
                   <button
                     onClick={() => {
@@ -826,9 +1016,15 @@ export default function Professor() {
                   >
                     Voir la correction
                   </button>
+                ) : q.steps ? (
+                  <ol className="pfSteps">
+                    {q.steps.map((t, i) => (
+                      <li key={i}>{t}</li>
+                    ))}
+                  </ol>
                 ) : (
                   <p>
-                    {q.why} → {q.answer}
+                    {q.answer} · {q.why}
                   </p>
                 )}
               </section>
@@ -861,8 +1057,11 @@ export default function Professor() {
             </Link>
           </div>
           {source && (
-            <button onClick={() => Source("")}>Détacher le document ×</button>
+            <button className="pfDetach" onClick={() => Source("")}>
+              {attached?.title || attached?.name} · Détacher ×
+            </button>
           )}
+          {voice.note && <small role="status">{voice.note}</small>}
           <form
             className="pfAsk"
             onSubmit={(e) => {
@@ -880,6 +1079,7 @@ export default function Professor() {
               onChange={(e) => Draft(e.target.value)}
               placeholder="Ta question…"
             />
+            {voice.microphone}
             <button
               className="pfPrimary"
               aria-label="Envoyer"
@@ -976,17 +1176,47 @@ export default function Professor() {
                 <Link to="/learn">STUDYX Learn</Link>
               </>
             )}
+            {panel === "pad" && (
+              <Pad
+                pencil={pencil}
+                toggle={toggle}
+                vector={vector}
+                accept={(s) => {
+                  Answer(s);
+                  setPanel("");
+                }}
+              />
+            )}
             {panel === "doc" && (
               <>
+                <p>
+                  Importe un PDF avec du texte sélectionnable pour réviser les
+                  mots manquants et poser des questions. Le fichier est conservé
+                  dans Capture sur cet appareil.
+                </p>
+                <input
+                  type="file"
+                  aria-label="Fichier PDF"
+                  accept=".pdf,application/pdf"
+                  disabled={loading}
+                  onChange={(e) => {
+                    importPDF(e.target.files?.[0]);
+                    e.target.value = "";
+                  }}
+                />
+                <p role="status">{pdfMsg}</p>
                 {doc.map((d) => (
                   <button
                     key={d.id}
                     onClick={() => {
                       Source(d.id);
+                      Side(true);
+                      Full(false);
+                      if (chat.current) chat.current.scrollTop = 0;
                       setPanel("");
                     }}
                   >
-                    {d.title}
+                    {d.title || d.name}
                   </button>
                 ))}
                 <Link to="/learn?capture=1">Importer dans Capture</Link>

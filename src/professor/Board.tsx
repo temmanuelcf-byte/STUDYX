@@ -1,3 +1,4 @@
+import { InkSurface } from "./InkSurface";
 import React, { useState, useRef } from "react";
 import { V, A, Q, F, wrap, diff, pair, plus } from "./lesson.mjs";
 import font from "./kalam.woff2?url";
@@ -39,7 +40,7 @@ function Text({
     </text>
   );
 }
-function Vector({ pts, step, onPoint, checked }) {
+function Vector({ pts, step, checked }) {
   const [x, y, u, v] = pts,
     [a, b] = diff(pts),
     show = step === 2 || checked;
@@ -116,12 +117,6 @@ function Vector({ pts, step, onPoint, checked }) {
             {k ? "B" : "A"} {pair([i, j])}
           </text>
           <circle r="9" stroke={ink} strokeWidth="2.5" fill="#60e1bc" />
-          <circle
-            r="22"
-            fill="transparent"
-            style={{ cursor: step < 3 ? "grab" : "auto" }}
-            onPointerDown={(e) => onPoint(e, k)}
-          />
         </g>
       ))}
       {show ? (
@@ -130,7 +125,12 @@ function Vector({ pts, step, onPoint, checked }) {
             <text x="170" y="506">
               AB
             </text>
-            <text x="360" y="506" textLength="280" lengthAdjust="spacingAndGlyphs">
+            <text
+              x="360"
+              y="506"
+              textLength="280"
+              lengthAdjust="spacingAndGlyphs"
+            >
               = ({u} − {x} ; {v} − {y}) =
             </text>
             <text x="610" y="506">
@@ -145,7 +145,8 @@ function Vector({ pts, step, onPoint, checked }) {
             fill="none"
           />
           <path
-            transform="translate(27 0)" d="M518 457Q579 451 642 456Q658 456 655 504Q654 519 638 519L530 520Q507 520 509 486Q508 458 518 457"
+            transform="translate(27 0)"
+            d="M518 457Q579 451 642 456Q658 456 655 504Q654 519 638 519L530 520Q507 520 509 486Q508 458 518 457"
             stroke="#38bc90"
             fill="none"
             strokeWidth="3.5"
@@ -247,21 +248,114 @@ function Science({ id, step, lesson }) {
         />
       </g>
     );
+  if (id === "math-12")
+    return (
+      <>
+        <path
+          d="M250 170V410H570Z M250 385H275V410"
+          fill="none"
+          stroke={purple}
+          strokeWidth="4"
+        />
+        <g fontSize="27">
+          <text x="220" y="440">
+            A
+          </text>
+          <text x="230" y="160">
+            B
+          </text>
+          <text x="580" y="440">
+            C
+          </text>
+          <text x="216" y="300">
+            3
+          </text>
+          <text x="400" y="445">
+            4
+          </text>
+          <text x="438" y="280" fill={mint}>
+            {step === 2 ? "5" : "?"}
+          </text>
+        </g>
+        <Text
+          y={525}
+          str={
+            [
+              "Quel côté est l’hypoténuse ?",
+              "BC² = 3² + 4² = 25",
+              lesson.formula,
+            ][step]
+          }
+        />
+      </>
+    );
+  if (id === "math-18")
+    return (
+      <>
+        {Array.from({ length: step ? 6 : 5 }, (_, i) => (
+          <rect
+            key={i}
+            x={125 + i * 96}
+            y={220}
+            width={90}
+            height={85}
+            rx={8}
+            fill={i === 5 ? mint : purple}
+          />
+        ))}
+        <text x="356" textAnchor="middle" y="202" fontSize="27">
+          80 €
+        </text>
+        {step > 0 && (
+          <text x="650" y="202" fontSize="27" textAnchor="middle" fill={mint}>
+            +16 €
+          </text>
+        )}
+        <Text
+          y={390}
+          str={["100 % = 80 €", "20 % de 80 € = 16 €", lesson.formula][step]}
+        />
+      </>
+    );
   if (id === Q)
     return (
       <>
-        {["3x + 4 = 19", "3x = 19 − 4 = 15", "x = 15 ÷ 3 = 5"]
-          .slice(0, step + 1)
-          .map((s, i) => (
-            <Text
-              key={i}
-              str={s}
-              size={42}
-              y={178 + 118 * i}
-              fill={i === step ? purple : ink}
-            />
-          ))}
-        {step === 2 && <Text str={lesson.formula} y={538} fill={mint} />}
+        {["3x + 5 = 17", "3x = 12", "x = 4"].slice(0, step + 1).map((s, i) => (
+          <g key={i} className={i === step ? "pfWrite" : ""}>
+            <text x="308" y={193 + i * 145} fontSize="51" textAnchor="middle">
+              {s}
+            </text>
+            {i > 0 && (
+              <>
+                <path
+                  d={
+                    "M438 " +
+                    (110 + i * 145 - 45) +
+                    " q42 42 0 90 l16 -4 m-16 4 l-2 -16"
+                  }
+                  stroke={purple}
+                  fill="none"
+                  strokeWidth="3"
+                />
+                <text x="490" y={119 + i * 145} fontSize="24" fill={purple}>
+                  {i === 1 ? "− 5" : "÷ 3"} des deux côtés
+                </text>
+              </>
+            )}
+            {i === 2 && (
+              <rect
+                x="205"
+                y="425"
+                width="205"
+                height="82"
+                rx="14"
+                fill="none"
+                stroke={mint}
+                strokeWidth="4"
+              />
+            )}
+          </g>
+        ))}
       </>
     );
   return (
@@ -271,7 +365,25 @@ function Science({ id, step, lesson }) {
     </>
   );
 }
+function hit(points, p) {
+  return points.some(([x, y], i) => {
+    const [a, b] = points[i - 1] || [x, y],
+      dx = x - a,
+      dy = y - b;
+    const t = Math.max(
+      0,
+      Math.min(
+        1,
+        ((p[0] - a) * dx + (p[1] - b) * dy) / (dx * dx + dy * dy || 1),
+      ),
+    );
+    return Math.hypot(p[0] - a - t * dx, p[1] - b - t * dy) < 16;
+  });
+}
 export function Board({
+  pencil,
+  blank,
+  onWrite,
   svg,
   lesson,
   id,
@@ -294,19 +406,36 @@ export function Board({
     const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(
       svg.current.getScreenCTM().inverse(),
     );
-    return [Math.round(p.x), Math.round(p.y)];
+    return [Math.round(p.x * 10) / 10, Math.round(p.y * 10) / 10];
   };
-  function begin(e, k = -1) {
-    if (pointer.current || e.button !== 0) return;
+  function begin(e) {
+    if (
+      (pencil && e.pointerType !== "pen") ||
+      pointer.current ||
+      e.button !== 0
+    )
+      return;
+    onWrite();
+
     e.preventDefault();
     e.stopPropagation();
-    svg.current.setPointerCapture(e.pointerId);
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {}
     const p = coord(e);
-    const nearby = strokes
-      .map((s) =>
-        s.points.some((a) => Math.hypot(p[0] - a[0], p[1] - a[1]) < 17),
-      )
-      .lastIndexOf(true);
+    let k = -1;
+    if (
+      !blank &&
+      id === V &&
+      step < 3 &&
+      (tool === 3 || (!pencil && e.pointerType !== "pen" && tool === 0))
+    ) {
+      k = [0, 1].findIndex(
+        (i) => Math.hypot(p[0] - X(pts[2 * i]), p[1] - Y(pts[2 * i + 1])) <= 22,
+      );
+    }
+    const nearby =
+      tool === 3 ? strokes.map((s) => hit(s.points, p)).lastIndexOf(true) : -1;
     pointer.current = {
       k: k >= 0 && step < 3 ? k : -1,
       id: e.pointerId,
@@ -317,11 +446,12 @@ export function Board({
       view,
       origin: [e.clientX, e.clientY],
     };
-    if (tool === 2 && k < 0) move(e);
+    if (k < 0 && tool !== 5 && tool !== 3) move(e);
   }
   function move(e) {
     const d = pointer.current;
     if (!d || d.id !== e.pointerId) return;
+    if (e.cancelable) e.preventDefault();
     const p = coord(e),
       dx = p[0] - d.p[0],
       dy = p[1] - d.p[1];
@@ -343,8 +473,7 @@ export function Board({
     }
     if (tool === 2) {
       strokes.forEach((s, i) => {
-        if (s.points.some((a) => Math.hypot(a[0] - p[0], a[1] - p[1]) < 17))
-          d.hidden.add(i);
+        if (hit(s.points, p)) d.hidden.add(i);
       });
       d.result = strokes.filter((_, i) => !d.hidden.has(i));
     } else if (tool === 3)
@@ -359,7 +488,17 @@ export function Board({
           Math.round(d.p[0] + (dx * i) / 100),
           Math.round(d.p[1] + (dy * i) / 100),
         ]);
-      else d.points.push(p);
+      else {
+        const samples = e.nativeEvent?.getCoalescedEvents?.() || [];
+        for (const sample of samples) {
+          const pt = coord(sample),
+            last = d.points.at(-1);
+          if (pt[0] !== last[0] || pt[1] !== last[1]) d.points.push(pt);
+        }
+        const last = d.points.at(-1);
+        if (d.points.length === 1 || last[0] !== p[0] || last[1] !== p[1])
+          d.points.push(p);
+      }
       d.result = [
         ...strokes,
         {
@@ -375,132 +514,167 @@ export function Board({
   function end(e) {
     const d = pointer.current;
     if (!d || d.id !== e.pointerId) return;
-    if (!d.result && d.k < 0 && tool !== 5) move(e);
-    if (d.result) commit(d.result);
+    if (e.type === "pointerup" && d.k < 0 && tool !== 5) move(e);
+    if (
+      d.result &&
+      (tool !== 2 || d.hidden.size) &&
+      (tool !== 3 || d.nearby >= 0)
+    )
+      commit(d.result);
     pointer.current = null;
     P(null);
   }
   const w = 820 / view.z,
     h = 610 / view.z;
   return (
-    <svg
-      ref={svg}
-      xmlns="http://www.w3.org/2000/svg"
-      aria-label="Tableau interactif"
-      viewBox={[view.x - w / 2, view.y - h / 2, w, h].join(" ")}
-      style={{
-        touchAction: "none",
-        cursor: tool === 5 ? "grab" : "crosshair",
-        fontFamily: "Kalam, sans-serif",
-        animationDuration: 1 / rate + "s",
-      }}
-      onPointerDown={(e) => begin(e)}
-      onPointerMove={move}
-      onPointerUp={end}
-      onPointerCancel={end}
-      onLostPointerCapture={end}
-      fill={ink}
-    >
-      <defs>
-        <pattern
-          id="pfGrid"
-          width="27.5"
-          height="23"
-          x="170"
-          y="402"
-          patternUnits="userSpaceOnUse"
-        >
-          <path
-            d="M0 23V0H27.5"
-            stroke="#e9e3f6"
-            strokeWidth="1.1"
-            fill="none"
-          />
-          <circle cx="0" cy="0" r="1.6" fill="#c6b7e5" />
-        </pattern>
-        <marker
-          id="pfArrow"
-          viewBox="0 0 12 12"
-          refX="10"
-          refY="6"
-          markerWidth="7"
-          markerHeight="7"
-          orient="auto-start-reverse"
-        >
-          <path
-            d="M2 1L10 6 2 11"
-            stroke={purple}
-            strokeWidth="1.9"
-            fill="none"
-          />
-        </marker>
-      </defs>
-      <rect
-        x="-50000"
-        y="-50000"
-        width="100000"
-        height="100000"
-        fill="#fffefe"
-      />
-      <rect
-        x="-50000"
-        y="-50000"
-        width="100000"
-        height="100000"
-        fill="url(#pfGrid)"
-      />
-      <Text
-        str={step === 3 ? "À toi de jouer" : lesson.title}
-        size={lesson.title.length > 33 ? 26 : 42}
-        width={48}
-        y={57}
-        lines={2}
-      />
-      <path
-        d="M166 90Q405 77 655 86"
-        stroke={purple}
-        strokeWidth="4"
-        strokeLinecap="round"
-        fill="none"
-      />
-      {id === V ? (
-        <Vector
-          pts={step === 3 ? q.p : pts}
-          step={step}
-          checked={checked}
-          onPoint={begin}
+    <>
+      {" "}
+      <svg
+        ref={svg}
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="Tableau interactif"
+        viewBox={[view.x - w / 2, view.y - h / 2, w, h].join(" ")}
+        style={{
+          touchAction: "none",
+          cursor: tool === 5 ? "grab" : "crosshair",
+          fontFamily: "Kalam, sans-serif",
+          animationDuration: 1 / rate + "s",
+        }}
+        fill={ink}
+      >
+        <defs>
+          <pattern
+            id="pfGrid"
+            width="27.5"
+            height="23"
+            x="170"
+            y="402"
+            patternUnits="userSpaceOnUse"
+          >
+            <path
+              d="M0 23V0H27.5"
+              stroke="#e9e3f6"
+              strokeWidth="1.1"
+              fill="none"
+            />
+            <circle cx="0" cy="0" r="1.6" fill="#c6b7e5" />
+          </pattern>
+          <marker
+            id="pfArrow"
+            viewBox="0 0 12 12"
+            refX="10"
+            refY="6"
+            markerWidth="7"
+            markerHeight="7"
+            orient="auto-start-reverse"
+          >
+            <path
+              d="M2 1L10 6 2 11"
+              stroke={purple}
+              strokeWidth="1.9"
+              fill="none"
+            />
+          </marker>
+        </defs>
+        <rect
+          x="-50000"
+          y="-50000"
+          width="100000"
+          height="100000"
+          fill="#fffefe"
         />
-      ) : step === 3 ? (
-        <>
-          <Text str={q.prompt} y={162} width={46} lines={8} />
-          {checked && (
-            <Text str={q.answer} y={491} fill={mint} size={32} lines={3} />
-          )}
-        </>
-      ) : (
-        <Science id={id} step={step} lesson={lesson} />
-      )}
-      <g pointerEvents="none">
-        {(preview || strokes).map((s, i) => (
-          <path
-            key={i}
-            d={path(s.points)}
-            fill="none"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            stroke={s.color}
-            strokeWidth={s.width}
-            opacity={s.opacity}
-          />
-        ))}
-      </g>
-    </svg>
+        <rect
+          x="-50000"
+          y="-50000"
+          width="100000"
+          height="100000"
+          fill="url(#pfGrid)"
+        />
+        {!blank && (
+          <>
+            <Text
+              str={step === 3 ? "À toi de jouer" : lesson.title}
+              size={lesson.title.length > 33 ? 26 : 42}
+              width={48}
+              y={57}
+              lines={2}
+            />
+            <path
+              d="M166 90Q405 77 655 86"
+              stroke={purple}
+              strokeWidth="4"
+              strokeLinecap="round"
+              fill="none"
+            />
+            {id === V ? (
+              <Vector
+                pts={step === 3 ? q.p : pts}
+                step={step}
+                checked={checked}
+              />
+            ) : step === 3 ? (
+              <>
+                <Text str={q.prompt} y={162} width={46} lines={8} />
+                {checked && (
+                  <Text
+                    str={q.answer}
+                    y={491}
+                    fill={mint}
+                    size={32}
+                    lines={3}
+                  />
+                )}
+              </>
+            ) : (
+              <g className={id === Q ? "" : "pfWrite"}>
+                <Science id={id} step={step} lesson={lesson} />
+              </g>
+            )}
+          </>
+        )}
+        <g pointerEvents="none">
+          {(preview || strokes).map((s, i) => (
+            <path
+              key={i}
+              d={path(s.points)}
+              fill="none"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              stroke={s.color}
+              strokeWidth={s.width}
+              opacity={s.opacity}
+            />
+          ))}
+        </g>
+      </svg>
+      <InkSurface
+        style={{ cursor: tool === 5 ? "grab" : "crosshair" }}
+        onPointerDown={(e) => begin(e)}
+        onPointerMove={move}
+        onPointerUp={end}
+        onPointerCancel={end}
+        onLostPointerCapture={end}
+      />
+    </>
   );
 }
 export async function exportBoard(el, title, pdf) {
   const copy = el.cloneNode(true);
-  copy.setAttribute("width", "1640");
-  copy.setAttribute("height", "1220");
+  const box = el.getBoundingClientRect(),
+    matrix = el.getScreenCTM().inverse();
+  const origin = new DOMPoint(box.left, box.top).matrixTransform(matrix);
+  const width = Math.round(
+    (1640 * box.width) / Math.max(box.width, box.height),
+  );
+  const height = Math.round(
+    (1640 * box.height) / Math.max(box.width, box.height),
+  );
+  copy.setAttribute(
+    "viewBox",
+    [origin.x, origin.y, box.width * matrix.a, box.height * matrix.d].join(" "),
+  );
+  copy.setAttribute("width", String(width));
+  copy.setAttribute("height", String(height));
   const buffer = await (await fetch(font)).arrayBuffer();
   const style = document.createElementNS("http://www.w3.org/2000/svg", "style");
   style.textContent =
@@ -518,20 +692,20 @@ export async function exportBoard(el, title, pdf) {
     img.src = url;
     await img.decode();
     const canvas = document.createElement("canvas");
-    canvas.width = 1640;
-    canvas.height = 1220;
+    canvas.width = width;
+    canvas.height = height;
     canvas.getContext("2d").drawImage(img, 0, 0);
     const png = canvas.toDataURL("image/png"),
       a = document.createElement("a");
     if (pdf) {
       const { PDFDocument } = await import("pdf-lib");
       const doc = await PDFDocument.create();
-      const page = doc.addPage([820, 610]);
+      const page = doc.addPage([width / 2, height / 2]);
       page.drawImage(await doc.embedPng(png), {
         x: 0,
         y: 0,
-        width: 820,
-        height: 610,
+        width: width / 2,
+        height: height / 2,
       });
       a.href = URL.createObjectURL(
         new Blob([new Uint8Array(await doc.save())], {

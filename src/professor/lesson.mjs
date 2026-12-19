@@ -46,6 +46,40 @@ export function wrap(str, width) {
 export function question(l, index, points, hard = false) {
   const n = index % 17,
     negative = hard || index % 2;
+  if (l.id === "math-12" || l.id === "math-18") {
+    const k = 1 + (index % 7);
+    return l.id === "math-12"
+      ? {
+          prompt:
+            "Un triangle rectangle a deux côtés adjacents à l’angle droit de longueurs " +
+            3 * k +
+            " et " +
+            4 * k +
+            ". Calcule l’hypoténuse.",
+          steps: [
+            `Les côtés de longueurs ${3 * k} et ${4 * k} forment l’angle droit. On cherche le côté opposé.`,
+            `Son carré vaut ${3 * k}² + ${4 * k}² = ${9 * k * k} + ${16 * k * k} = ${25 * k * k}.`,
+            `Prends la racine carrée. La longueur est ${5 * k}, plus grande que chacun des deux autres côtés.`,
+          ],
+          answer: String(5 * k),
+          hint: "Additionne les carrés, puis prends la racine carrée.",
+          why: "√(" + 3 * k + "² + " + 4 * k + "²)",
+        }
+      : {
+          prompt:
+            "Un article à " +
+            50 * k +
+            " € augmente de 20 %. Quel est son nouveau prix en euros ?",
+          steps: [
+            `20 % signifie 20 sur 100, soit un cinquième.`,
+            `La hausse vaut ${50 * k} ÷ 5 = ${10 * k} €.`,
+            `Ajoute cette hausse au prix de départ. Tu obtiens ${50 * k} + ${10 * k} = ${60 * k} €.`,
+          ],
+          answer: String(60 * k),
+          hint: "Multiplie le prix par 1,20.",
+          why: 50 * k + " × 1,20",
+        };
+  }
   if (l.id === V) {
     const p =
       index === 0 && !hard
@@ -60,6 +94,11 @@ export function question(l, index, points, hard = false) {
       p,
       prompt: "Calcule les coordonnées de AB à partir des deux points.",
       hint: "Soustrais le départ à l’arrivée sur chaque axe.",
+      steps: [
+        `Pars de A ${pair(p.slice(0, 2))} pour aller vers B ${pair(p.slice(2))}.`,
+        `Horizontalement, le déplacement vaut ${p[2]} − ${p[0]} = ${p[2] - p[0]}.`,
+        `Verticalement, il vaut ${p[3]} − ${p[1]} = ${p[3] - p[1]}. On écrit donc ${pair(diff(p))}.`,
+      ],
       answer: pair(diff(p)),
       why: pair([p[2] + " − " + p[0], p[3] + " − " + p[1]]),
     };
@@ -70,6 +109,11 @@ export function question(l, index, points, hard = false) {
       x = 2 + (n % 5);
     return {
       prompt: "f(x) = " + m + "x + " + b + " . Calcule f(" + x + ").",
+      steps: [
+        `Remplace x par ${x} dans l’expression de f.`,
+        `La multiplication est prioritaire. Calcule ${m} × ${x} = ${m * x}.`,
+        `Ajoute ${b}. On trouve f(${x}) = ${m * x + b}.`,
+      ],
       answer: String(m * x + b),
       why: m + " × " + x + " + " + b,
       hint: "Remplace x par " + x + " dans la formule.",
@@ -88,6 +132,11 @@ export function question(l, index, points, hard = false) {
         " = " +
         (a * x + b) +
         ". Donne la valeur de x.",
+      steps: [
+        `Retire ${b} aux deux membres pour garder l’égalité. On obtient ${a}x = ${a * x + b} − ${b} = ${a * x}.`,
+        `Comme ${a}x signifie ${a} fois x, divise par ${a}. On trouve x = ${a * x} ÷ ${a} = ${x}.`,
+        `Vérification en remplaçant x dans l’équation de départ : ${a} × ${num(x)} + ${b} = ${a * x + b}.`,
+      ],
       answer: String(x),
       why: "(" + (a * x + b) + " − " + b + ") ÷ " + a,
       hint: "Retire " + b + " des deux côtés, puis divise par " + a + ".",
@@ -103,6 +152,11 @@ export function question(l, index, points, hard = false) {
         " nucléons, dont " +
         z +
         " protons. Combien de neutrons contient-il ?",
+      steps: [
+        `Les ${a} nucléons regroupent les protons et les neutrons.`,
+        `Retire les ${z} protons du total. Il reste ${a} − ${z} = ${a - z} neutrons.`,
+        `Vérifie le total. ${z} + ${a - z} = ${a} nucléons.`,
+      ],
       answer: String(a - z),
       why: a + " − " + z,
       hint: "Nombre de neutrons = nombre de nucléons − nombre de protons.",
@@ -199,6 +253,20 @@ export function content(l, pts, unit = 0) {
         "AB = " + pair([u + " − " + x, v + " − " + y]) + " = " + pair([a, b]),
     };
   const special = {
+    "math-12": [
+      "Théorème de Pythagore",
+      "Le triangle est rectangle en A. Le côté opposé à cet angle est l’hypoténuse BC.",
+      "Le triangle est rectangle, donc le théorème de Pythagore s’applique. BC² = AB² + AC². Avec les longueurs du dessin, cela donne 3² + 4² = 9 + 16 = 25.",
+      "Les longueurs sont positives. On prend la racine carrée de 25 et on obtient 5.",
+      "BC = √25 = 5",
+    ],
+    "math-18": [
+      "Augmenter de 20 %",
+      "Le prix initial est de 80 euros. Il représente 100 pour cent.",
+      "20 % signifie 20 sur 100, soit un cinquième. Les cinq blocs violets valent 80 € en tout. Le bloc vert ajouté vaut donc 80 ÷ 5 = 16 €.",
+      "Ajoute 16 au prix initial. Le nouveau prix est de 96 euros.",
+      "80 × 1,20 = 96 €",
+    ],
     [A]: [
       "L’atome de carbone 12",
       "Le numéro atomique Z = 6 indique que le noyau contient six protons. Le nombre de masse A = 12 compte les nucléons.",
@@ -214,11 +282,11 @@ export function content(l, pts, unit = 0) {
       "f(2) = 2 × 2 + 1 = 5",
     ],
     [Q]: [
-      "Résoudre une équation",
-      "Partons de 3x + 4 = 19. Les deux membres ont la même valeur.",
-      "Soustrais 4 aux deux membres. Il reste 3x = 15.",
-      "Divise chaque membre par 3. La solution est 5. On vérifie en remplaçant x.",
-      "3 × 5 + 4 = 19",
+      "Isoler x",
+      "On cherche le nombre x qui rend cette égalité vraie. 3x veut dire trois fois ce nombre. On lui ajoute 5 pour obtenir 17. Comment défaire ces opérations ?",
+      "Commence par annuler le + 5. Retire 5 à gauche et à droite pour garder le même équilibre. À gauche, + 5 et − 5 s’annulent. À droite, 17 − 5 vaut 12. Il reste 3x = 12.",
+      "Trois fois x vaut 12. Pour trouver une seule part, divise les deux côtés par 3. Tu obtiens x = 4. Vérifie en remplaçant x au départ. 3 × 4 + 5 = 17, donc la solution convient.",
+      "3 × 4 + 5 = 17",
     ],
   }[l.id];
   const item = l.notions[unit % l.notions.length] || {};
@@ -239,6 +307,15 @@ export function content(l, pts, unit = 0) {
     names: ["Découvrir", "Comprendre", "Appliquer", "À toi de jouer"],
     body,
     formula: special?.[4] || "",
-    alt: body[2],
+    alt:
+      {
+        [Q]: "Imagine trois sacs identiques et cinq billes sur une balance. En face, il y a 17 billes. Enlève cinq billes de chaque côté. Les trois sacs pèsent alors 12 billes, soit quatre par sac.",
+        [F]: "Imagine une course en taxi. Le départ coûte 1 € et chaque kilomètre ajoute 2 €. Pour 2 km, tu paies 1 + 2 × 2 = 5 €.",
+        [A]: "Imagine deux couleurs de billes dans le noyau. Sur 12 billes, 6 sont des protons. Les 6 restantes sont les neutrons. Les électrons sont à l’extérieur du noyau.",
+        "math-12":
+          "Imagine un carré construit sur chaque côté. Les deux petits ont des aires de 9 et 16. Le plus grand a donc une aire de 25 et son côté mesure 5.",
+        "math-18":
+          "10 % de 80 €, c’est 8 €. Double ce montant pour obtenir 20 %, soit 16 €. C’est la hausse, à ajouter aux 80 €.",
+      }[l.id] || [item.t, item.d, body[2]].filter(Boolean).join(" · "),
   };
 }

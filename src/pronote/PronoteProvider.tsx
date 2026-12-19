@@ -216,7 +216,8 @@ export function PronoteProvider({workspace, accessToken, children}: {
 
   useEffect(() => {
     alive.current = true;
-    void run('Vérification', refresh);
+    if (location.protocol === 'file:') setService('offline');
+    else void run('Vérification', refresh);
     return () => {
       alive.current = false;
       api.forget();
@@ -225,6 +226,7 @@ export function PronoteProvider({workspace, accessToken, children}: {
 
   useEffect(() => {
     function check() {
+      if (location.protocol === 'file:') return;
       const online = navigator.onLine;
       const visible = document.visibilityState === 'visible';
       if (!visible || !online || busyRef.current) return;
