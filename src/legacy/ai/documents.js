@@ -14,7 +14,7 @@ export const IMPORT_STEPS = [
   'Leçon associée', 'Enregistrement',
 ];
 
-export const ACCEPTED = '.pdf,.txt,.md,.markdown,.json,.csv,.docx,.png,.jpg,.jpeg,.webp';
+export const ACCEPTED = '.pdf,.txt,.md,.markdown,.json,.csv,.docx,.pptx,.png,.jpg,.jpeg,.webp';
 
 const MAX_BYTES = 30 * 1024 * 1024;
 
@@ -141,7 +141,7 @@ export async function importFile(file, { onStep = (value) => { }, onProgress = (
   if (!file) throw new Error('Aucun fichier.');
   if (file.size > MAX_BYTES) throw new Error(`Fichier trop volumineux (${(file.size / 1048576).toFixed(1)} Mo). Limite : 30 Mo par fichier.`);
   const kind = ext(file.name);
-  const allowed = ['pdf', 'txt', 'md', 'markdown', 'json', 'csv', 'docx', 'png', 'jpg', 'jpeg', 'webp'];
+  const allowed = ['pdf', 'txt', 'md', 'markdown', 'json', 'csv', 'docx', 'pptx', 'png', 'jpg', 'jpeg', 'webp'];
   if (!allowed.includes(kind)) { mark(0, 'failed', 'format non pris en charge'); throw new Error(`Format .${kind} non pris en charge.`); }
   if (!file.size) { mark(0, 'failed', 'fichier vide'); throw new Error('Le fichier est vide (0 octet).'); }
   await verifyImportFile(file);
@@ -165,6 +165,10 @@ export async function importFile(file, { onStep = (value) => { }, onProgress = (
       pages = [{ page: null, text: jsonToText(parsed) }];
     } else if (kind === 'docx') {
       pages = await readDocx(file);
+    } else if (kind === 'pptx') {
+      const {readPptx}=await import('../../documents/presentation');
+      onProgress(0, 'Lecture des diapositives…');
+      pages=await readPptx(file,{maxSlides:limits.maxPages,signal});
     } else if (kind === 'pdf') {
       pages = await readPdf(file, (t, p) => onProgress(p, t), { signal, limits });
     } else {

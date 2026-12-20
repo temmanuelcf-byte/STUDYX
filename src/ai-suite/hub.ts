@@ -32,7 +32,7 @@ function cardsFrom(source: Source): StudyItem[] {
 }
 
 export async function runTask(input: {
-  task: Task; engine: Engine; query: string; source?: Source;
+  task: Task; engine: Engine; query: string; source?: Source; comparison?: Source;
   signal: AbortSignal; onToken: (text: string) => void;
 }): Promise<Result> {
   const { task, source, signal, onToken } = input;
@@ -73,7 +73,18 @@ export async function runTask(input: {
     } finally { signal.removeEventListener('abort', provider.interrupt); }
   }
   if (!source?.chunks?.length) throw new Error('Sélectionne un document qui contient du texte.');
-  if (task === 'search') {
+  if (task === 'compare') {
+    const other=input.comparison;
+    if (!other?.chunks?.length || other.id===source.id) throw new Error('Choisis deux documents distincts qui contiennent du texte.');
+    if (!query) throw new Error('Indique le sujet à comparer.');
+    result.title=query.slice(0,120);
+    const documents=[source,other];
+    result.compared=documents.map(doc=>({id:doc.id,title:doc.name}));
+    for(const doc of documents){
+      signal.throwIfAborted();
+      result.passages.push(...await retrieve(query,doc,4));
+    }
+  } else if (task === 'search') {
     if (!query) throw new Error('Indique les mots à rechercher.');
     result.passages = await retrieve(query, source, 8);
   } else if (task === 'summary') {

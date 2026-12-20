@@ -33,7 +33,7 @@ test('Une phrase courte reste citée sur sa page et ne contamine pas une autre p
 test('Les imports de la suite vérifient la taille, le format et le conteneur bureautique',async()=>{
   await assert.doesNotReject(assertSuiteFile(new File(['mes notes'],'cours.txt')));
   await assert.rejects(assertSuiteFile(new File(['texte'],'renomme.docx')),/conteneur DOCX/);
-  await assert.rejects(assertSuiteFile(new File(['texte'],'cours.pptx')),/Formats acceptés/);
+  await assert.rejects(assertSuiteFile(new File(['texte'],'cours.png')),/Formats acceptés/);
   await assert.rejects(assertSuiteFile(new File([],'cours.pdf')),/non vide/);
 });
 
@@ -42,4 +42,12 @@ test('Les sauvegardes contenant des sorties ou des passages malformés sont refu
   assert.ok(validResult(result));
   assert.equal(validResult({...result,content:{html:'<script>'}}),false);
   assert.equal(validResult({...result,items:[{question:'q',answer:'a',source:{page:-1}}]}),false);
+});
+
+test('Une référence PPTX est une diapositive, jamais une page à ouvrir dans le lecteur PDF',()=>{
+  const doc={id:'cours-pptx',name:'Vecteurs.pptx',kind:'pptx',chunks:[]};
+  const citation=citedPassage(doc,{i:0,text:'Propriété des vecteurs.',page:2});
+  assert.equal(citation.location,'slide');
+  assert.equal(citation.page,2);
+  assert.equal(sourcePath(citation),'/ia-suite?source=cours-pptx');
 });

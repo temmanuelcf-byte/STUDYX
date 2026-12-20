@@ -2,7 +2,7 @@
 
 Audit du dépôt, rapprochement des capacités publiques et implémentation du premier parcours. Nouveaux fichiers dans `src/ai-suite` et dans les deux scénarios de tests. Adaptations de l’import et de l’indexation existants, ajout des liens Nexus, Scanner, Library et des références Brain. La branche locale part de Nexus 2 et contient FINANCEX. Aucun déploiement.
 
-Étape suivante : enrichir Fusion multi-document, comparer les textes fournis et tester Ask avec un modèle local réellement chargé sur un appareil compatible.
+Suite Fusion : import PPTX textuel et comparaison enregistrable de deux documents par sujet. Prochains travaux : collections, analyse des contradictions et test d’Ask avec un modèle local chargé.
 
 ## Vérifications
 

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { BookOpen, Calculator, Camera, FileText, ListChecks, Search, Sparkles } from 'lucide-react';
+import { BookOpen, Calculator, Camera, FileText, Files, ListChecks, Search, Sparkles } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { LESSONS, LESSON_MAP } from '../legacy/data/index.js';
 import { importFile } from '../legacy/ai/documents.js';
@@ -15,6 +15,7 @@ import './ai-suite.css';
 const tools = [
   {id:'search', title:'Rechercher', icon:Search},
   {id:'summary', title:'Fiche d’extraits', icon:FileText},
+  {id:'compare', title:'Comparer deux documents', icon:Files},
   {id:'cards', title:'Flashcards', icon:BookOpen},
   {id:'quiz', title:'Quiz', icon:ListChecks},
   {id:'calculate', title:'Calculer', icon:Calculator},
@@ -28,10 +29,10 @@ const sources = (): Source[] => (store.state.ai.documents ?? []).filter(doc=>Arr
 function Citation({passage, excerpt = true}: {passage:Passage; excerpt?:boolean}) {
   const available = sources().some(source=>source.id===passage.sourceId);
   return <div className="ai-citation">
-    <strong>{passage.title}{passage.page ? ' · page ' + passage.page : ''}</strong>
+    <strong>{passage.title}{passage.page ? (passage.location==='slide'?' · diapositive ':' · page ') + passage.page : ''}</strong>
     {passage.section && <small>{passage.section}</small>}
     {excerpt && <blockquote>{passage.excerpt}</blockquote>}
-    {available && passage.page && <Link to={sourcePath(passage)}>Ouvrir la page source</Link>}
+    {available && passage.page && passage.location!=='slide' && <Link to={sourcePath(passage)}>Ouvrir la page source</Link>}
     {!available && <small>Document retiré des sources locales. Le passage enregistré est conservé.</small>}
   </div>;
 }
@@ -46,8 +47,16 @@ function ResultPanel({result, onSave, onCards, onBrain}:{
     <p>{result.engine==='webllm' ? 'Modèle local · '+result.model : 'Traitement déterministe'}</p>
     {result.content&&<p className="ai-output">{result.content}</p>}
     {result.engine==='webllm'&&result.passages.length>0&&<h3>Passages transmis au modèle</h3>}
-    {result.passages.map((passage,i)=><Citation key={i} passage={passage}/>)}
-    {!result.content&&!result.items&&!result.passages.length&&<p>Aucun passage correspondant dans la source sélectionnée.</p>}
+    {result.compared ? <div className="ai-comparison">
+      {result.compared.map(doc=>{
+        const matches=result.passages.filter(passage=>passage.sourceId===doc.id);
+        return <section key={doc.id} aria-label={doc.title}>
+          <h3>{doc.title}</h3>
+          {matches.length ? matches.map((passage,i)=><Citation key={i} passage={passage}/>) : <p>Aucun passage trouvé sur ce sujet.</p>}
+        </section>;
+      })}
+    </div> : result.passages.map((passage,i)=><Citation key={i} passage={passage}/>)}
+    {!result.compared&&!result.content&&!result.items&&!result.passages.length&&<p>Aucun passage correspondant dans la source sélectionnée.</p>}
     {result.items?.map((item,i)=><div className="ai-question" key={i}>
       {result.task==='quiz' ? <>
         <label>{i+1}. {item.question}<input value={answers[i]??''} onChange={event=>{setAnswers({...answers,[i]:event.target.value});check(false);}}/></label>
@@ -70,6 +79,7 @@ export default function AiSuite() {
   const [task,setTask]=useState<Task>('search');
   const [engine,setEngine]=useState<Engine>('automatic');
   const [sourceId,setSourceId]=useState(params.get('source')??'');
+  const [comparisonId,setComparisonId]=useState('');
   const [query,setQuery]=useState('');
   const [draft,setDraft]=useState('');
   const [result,setResult]=useState<Result>();
@@ -86,7 +96,9 @@ export default function AiSuite() {
   const [writing,setWriting]=useState(false);
   const [ready,setReady]=useState(isReady());
   const job=useRef<AbortController | undefined>(undefined);
-  const source=sources().find(item=>item.id===sourceId);
+  const documents=sources();
+  const source=documents.find(item=>item.id===sourceId);
+  const comparison=documents.find(item=>item.id===comparisonId&&item.id!==sourceId);
   useEffect(()=>{
     const timer=setInterval(()=>setReady(isReady()),1000);
     return ()=>{clearInterval(timer);job.current?.abort();};
@@ -120,7 +132,7 @@ export default function AiSuite() {
   function submit(event:FormEvent) {
     event.preventDefault();
     setResult(undefined);setStream('');setRelated(undefined);setLearn('');setBrain('');
-    void perform(async signal=>{setResult(await runTask({task,engine,query,source,signal,onToken:setStream}));setStream('');});
+    void perform(async signal=>{setResult(await runTask({task,engine,query,source,comparison,signal,onToken:setStream}));setStream('');});
   }
   async function write(action:()=>Promise<void>) {
     if(writing)return;
@@ -134,7 +146,7 @@ export default function AiSuite() {
     setRelated(item);setChapter(LESSON_MAP[origin?.lessonId??'']?origin.lessonId:'');
     setBrainTitle(item.question.slice(0,120));setBrainDefinition(item.answer.slice(0,1500));
   }
-  const usesQuestion = ['ask','search','calculate'].includes(task);
+  const usesQuestion = ['ask','search','compare','calculate'].includes(task);
   return <div className="nx-page ai-suite">
     <header className="ai-hero">
       <p>STUDYX AI Suite</p><h1>Que veux-tu apprendre aujourd’hui ?</h1>
@@ -147,19 +159,23 @@ export default function AiSuite() {
     <div className="ai-layout">
       <aside className="nx-widget ai-sources">
         <h2>Sources</h2>
-        <label>Importer un document<input type="file" accept=".pdf,.docx,.txt,.md,.markdown,.csv" disabled={busy} onChange={event=>{
+        <label>Importer un document<input type="file" accept=".pdf,.docx,.pptx,.txt,.md,.markdown,.csv" disabled={busy} onChange={event=>{
           const file=event.target.files?.[0];event.target.value='';if(file)void ingest(file);
         }}/></label>
-        <p>PDF textuel, DOCX et texte. Pour relire une photo, utilise Scanner.</p>
+        <p>PDF textuel, DOCX, PPTX et texte. Pour relire une photo, utilise Scanner.</p>
         <details><summary>Coller du texte</summary>
           <label>Texte à indexer<textarea value={draft} maxLength={50000} onChange={event=>setDraft(event.target.value)} rows={4}/></label>
           <button type="button" className="nx-button" disabled={busy||!draft.trim()} onClick={()=>void ingest(new File([draft],'Texte collé.txt',{type:'text/plain'}))}>Indexer le texte</button>
         </details>
-        <label>Document sélectionné<select value={source?.id??''} disabled={busy} onChange={event=>setSourceId(event.target.value)}>
+        <label>Document sélectionné<select value={source?.id??''} disabled={busy} onChange={event=>{setSourceId(event.target.value);if(event.target.value===comparisonId)setComparisonId('');}}>
           <option value="">Choisir un document</option>
           {sources().map(doc=><option key={doc.id} value={doc.id}>{doc.name}</option>)}
         </select></label>
-        {!!source?.failedPages?.length&&<p>{source.failedPages.length} page(s) sans texte indexé.</p>}
+        {task==='compare'&&<label>Deuxième document<select value={comparison?.id??''} disabled={busy} onChange={event=>setComparisonId(event.target.value)}>
+          <option value="">Choisir une deuxième source</option>
+          {documents.filter(doc=>doc.id!==sourceId).map(doc=><option key={doc.id} value={doc.id}>{doc.name}</option>)}
+        </select></label>}
+        {!!source?.failedPages?.length&&<p>{source.failedPages.length} {source.kind==='pptx'?'diapositive(s)':'page(s)'} sans texte indexé.</p>}
         <Link to="/ia/documents">Gérer les documents</Link>
         <h2>Résultats sauvegardés</h2>
         {!savedResults().length&&<p>Aucun résultat enregistré.</p>}
@@ -176,7 +192,7 @@ export default function AiSuite() {
           <div className="ai-tools" role="group" aria-label="Choisir le traitement">
             {tools.map(({id,title,icon:Icon})=><button type="button" className="nx-button" disabled={busy} aria-pressed={task===id} key={id} onClick={()=>setTask(id)}><Icon size={16}/>{title}</button>)}
           </div>
-          {(usesQuestion||task==='summary')&&<label>{task==='calculate'?'Expression mathématique':task==='ask'?'Ta question':task==='summary'?'Sujet ciblé (facultatif)':'Mots à rechercher'}
+          {(usesQuestion||task==='summary')&&<label>{task==='calculate'?'Expression mathématique':task==='ask'?'Ta question':task==='summary'?'Sujet ciblé (facultatif)':task==='compare'?'Sujet à comparer':'Mots à rechercher'}
             <textarea value={query} rows={3} maxLength={2400} onChange={event=>setQuery(event.target.value)} disabled={busy}/>
           </label>}
           {task==='ask'&&<><label>Moteur<select value={engine} onChange={event=>setEngine(event.target.value as Engine)} disabled={busy}>
@@ -184,7 +200,7 @@ export default function AiSuite() {
             <option value="deterministic">Traitement déterministe uniquement</option>
             {ready&&<option value="webllm">WebLLM · {modelState().modelId}</option>}
           </select></label><p>{ready?'Modèle local chargé.':'Ask attend un modèle local. Les autres traitements sont disponibles.'}</p></>}
-          <div className="ai-actions"><button className="nx-primary" disabled={busy||writing||(usesQuestion&&!query.trim())||(!source&&!['calculate','ask'].includes(task))}>Lancer le traitement</button>
+          <div className="ai-actions"><button className="nx-primary" disabled={busy||writing||(task==='compare'&&!comparison)||(usesQuestion&&!query.trim())||(!source&&!['calculate','ask'].includes(task))}>Lancer le traitement</button>
             {busy&&<button className="nx-button" type="button" onClick={()=>job.current?.abort()}>Annuler le traitement</button>}
           </div>
         </form>
@@ -201,7 +217,7 @@ export default function AiSuite() {
             if(!chapter)throw new Error('Sélectionne un chapitre.');
             const { createKnowledge }=await import('../arena/modules/brain/universe/repository');
             const id=await createKnowledge({title:brainTitle,description:brainDefinition,chapterId:chapter,
-              resource:{type:'document',label:related.source.title+(related.source.page?' · p. '+related.source.page:''),refId:related.source.sourceId,page:related.source.page??undefined}});
+              resource:{type:'document',label:related.source.title+(related.source.page?(related.source.location==='slide'?' · diapositive ':' · p. ')+related.source.page:''),refId:related.source.sourceId,page:related.source.location==='slide'?undefined:related.source.page??undefined}});
             setBrain('/brain/universe?concept='+encodeURIComponent(id));
             setRelated(undefined);setNotice('Notion ajoutée à Brain.');
           });

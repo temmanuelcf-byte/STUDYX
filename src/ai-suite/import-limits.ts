@@ -3,8 +3,8 @@ const limits = { bytes: 12 * 1024 * 1024, docxExpandedBytes: 16 * 1024 * 1024, e
 export async function assertSuiteFile(file: File) {
   if (!file.size || file.size > limits.bytes) throw new Error('Choisis un fichier non vide de 12 Mo maximum.');
   const ext = file.name.split('.').pop()?.toLowerCase();
-  if (!['pdf','docx','txt','md','markdown','csv'].includes(ext ?? '')) {
-    throw new Error('Formats acceptés ici : PDF, DOCX, TXT, Markdown et CSV.');
+  if (!['pdf','docx','pptx','txt','md','markdown','csv'].includes(ext ?? '')) {
+    throw new Error('Formats acceptés ici : PDF, DOCX, PPTX, TXT, Markdown et CSV.');
   }
   if (ext !== 'docx') return;
   const bytes = new DataView(await file.arrayBuffer());

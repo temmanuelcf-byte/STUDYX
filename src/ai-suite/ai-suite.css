@@ -17,3 +17,6 @@
 .ai-suite [role=alert]{color:var(--nx-ink);border-inline-start:3px solid #e48989;padding-inline-start:8px}
 .ai-suite [role=status]:empty{display:none}
 @media(max-width:850px){.ai-suite .ai-layout{grid-template-columns:minmax(0,1fr)}}
+.ai-suite .ai-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ai-suite .ai-comparison h3{margin-block:12px 0}
+@media(max-width:1000px){.ai-suite .ai-comparison{grid-template-columns:minmax(0,1fr)}}

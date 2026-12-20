@@ -1,4 +1,4 @@
-export type Task = 'search' | 'summary' | 'cards' | 'quiz' | 'calculate' | 'ask';
+export type Task = 'search' | 'summary' | 'compare' | 'cards' | 'quiz' | 'calculate' | 'ask';
 export type Engine = 'automatic' | 'deterministic' | 'webllm';
 export interface Source {
   id: string;
@@ -15,6 +15,7 @@ export interface Passage {
   title: string;
   page: number | null;
   section?: string;
+  location?: 'slide';
   excerpt: string;
 }
 
@@ -35,6 +36,7 @@ export interface Result {
   passages: Passage[];
   items?: StudyItem[];
   model?: string;
+  compared?: { id: string; title: string }[];
 }
 
 export function selectEngine(task: Task, engine: Engine, ready: boolean): Result['engine'] {
@@ -52,28 +54,31 @@ export function citedPassage(source: Source, chunk: Source['chunks'][number], ex
     page: typeof chunk.page === 'number' && Number.isInteger(chunk.page) && chunk.page > 0 ? chunk.page : null,
     section: typeof chunk.heading === 'string' ? chunk.heading : undefined,
     excerpt,
+    ...(source.kind==='pptx'?{location:'slide' as const}:{}),
   };
 }
 
 export function sourcePath(passage: Passage): string {
-  return passage.page
+  return passage.page && passage.location!=='slide'
     ? '/bibliotheque/source-' + encodeURIComponent(passage.sourceId) + '?page=' + passage.page
     : '/ia-suite?source=' + encodeURIComponent(passage.sourceId);
 }
 
-const resultTasks: readonly Task[] = ['search','summary','cards','quiz','calculate','ask'];
+const resultTasks: readonly Task[] = ['search','summary','compare','cards','quiz','calculate','ask'];
 const record = (value: unknown): value is Record<string,unknown> => !!value && typeof value==='object' && !Array.isArray(value);
 const boundedText = (value: unknown, limit: number): value is string => typeof value==='string' && value.length<=limit;
 
 function validPassage(value: unknown): value is Passage {
   return record(value) && boundedText(value.sourceId,200) && boundedText(value.title,300) && boundedText(value.excerpt,3200) &&
     (value.page===null || (typeof value.page==='number' && Number.isInteger(value.page) && value.page>0)) &&
-    (value.section===undefined || boundedText(value.section,300));
+    (value.section===undefined || boundedText(value.section,300)) && (value.location===undefined || value.location==='slide');
 }
 export function validResult(value: unknown): value is Result {
   return record(value) && value.version===1 && boundedText(value.id,100) && boundedText(value.title,300) &&
     typeof value.createdAt==='number' && Number.isFinite(value.createdAt) && resultTasks.includes(value.task as Task) &&
     (value.engine==='deterministic'||value.engine==='webllm') &&
+    (value.compared===undefined||(Array.isArray(value.compared)&&value.compared.length===2&&value.compared.every(source=>
+      record(source)&&boundedText(source.id,200)&&boundedText(source.title,300)))) &&
     (value.model===undefined||boundedText(value.model,180)) &&
     (value.content===undefined||boundedText(value.content,20000)) &&
     Array.isArray(value.passages) && value.passages.length<=8 && value.passages.every(validPassage) &&

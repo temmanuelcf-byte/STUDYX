@@ -9,3 +9,7 @@
 | Vérifications visuelles | Captures Chromium avec viewport téléphone et tablette paysage. |
 
 Le scénario a révélé une contrainte du générateur de quiz historique sur les phrases courtes. La Suite produit désormais des textes à trous à partir de l’extracteur Learn, avec l’extrait d’origine vérifié. Le modèle WebLLM n’a pas été chargé pendant les tests. L’utilisation d’une caméra, Safari et les appareils iPad physiques restent à vérifier.
+
+## Suite Fusion et PowerPoint
+
+Le build de production et les 247 tests unitaires ont réussi. Les contrats et le parseur PPTX ont également passé un contrôle TypeScript strict ciblé. Le scénario Chromium importe un PPTX dont l’ordre réel inverse les noms de fichiers internes, compare les résultats à un document texte, vérifie l’exclusion d’une troisième source et le rejet d’un diaporama sans manifeste. Le résultat sauvegardé est rouvert hors connexion. Le scénario AI Suite PDF, DOCX et citations a aussi réussi.
