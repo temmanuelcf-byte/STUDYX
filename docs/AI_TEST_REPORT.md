@@ -13,3 +13,7 @@ Le scénario a révélé une contrainte du générateur de quiz historique sur l
 ## Suite Fusion et PowerPoint
 
 Le build de production et les 247 tests unitaires ont réussi. Les contrats et le parseur PPTX ont également passé un contrôle TypeScript strict ciblé. Le scénario Chromium importe un PPTX dont l’ordre réel inverse les noms de fichiers internes, compare les résultats à un document texte, vérifie l’exclusion d’une troisième source et le rejet d’un diaporama sans manifeste. Le résultat sauvegardé est rouvert hors connexion. Le scénario AI Suite PDF, DOCX et citations a aussi réussi.
+
+## Ask sans modèle
+
+Le build, les six tests unitaires AI Suite et le parcours Chromium ont réussi. Ask retrouve des extraits de PDF avec leur numéro de page, y compris après un rechargement hors connexion. Sans document ni modèle chargé, l’interface indique comment poursuivre. Le modèle WebLLM n’a pas été chargé pendant ce test.

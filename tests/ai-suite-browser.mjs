@@ -67,9 +67,13 @@ try {
   await run();
   await result.getByText('0.875',{exact:true}).waitFor();
   await act('Poser une question');
-  await page.getByLabel('Ta question').fill('Comment comprendre une fraction ?');
+  await page.getByLabel('Ta question').fill('Quelle est la norme du vecteur ?');
   await run();
-  await page.getByRole('alert').filter({hasText:/Charge un modèle local/}).waitFor();
+  await result.getByText('Réponse par extraits · sur cet appareil').waitFor();
+  await result.getByText('géométrie.pdf · page 2').first().waitFor();
+  await source.selectOption('');
+  await run();
+  await page.getByRole('alert').filter({hasText:/Sélectionne un document/}).waitFor();
   await page.getByLabel('Importer un document').setInputFiles({name:'renommé.pdf',mimeType:'application/pdf',buffer:Buffer.from('texte simple')});
   await page.getByRole('alert').filter({hasText:/ne correspond pas/}).waitFor();
   const docx=zipSync({
@@ -102,7 +106,13 @@ try {
   await page.reload();
   await page.getByRole('button',{name:'Fiche d’extraits · géométrie.pdf'}).click();
   await result.getByText('géométrie.pdf · page 2').first().waitFor();
+  await source.selectOption(id);
+  await act('Poser une question');
+  await page.getByLabel('Ta question').fill('vecteur et norme');
+  await run();
+  await result.getByText('Réponse par extraits · sur cet appareil').waitFor();
+  await result.getByText('géométrie.pdf · page 2').first().waitFor();
   assert.deepEqual(errors,[]);
   assert.deepEqual([...external],[]);
-  console.log('AI Suite : PDF, citations, résultat local, flashcards, quiz, Brain, calcul, Ask indisponible et rejet des faux PDF.');
+  console.log('AI Suite : PDF, citations, résultat local, flashcards, quiz, Brain, calcul, questions locales sans modèle et rejet des faux PDF.');
 } finally { await browser.close(); }

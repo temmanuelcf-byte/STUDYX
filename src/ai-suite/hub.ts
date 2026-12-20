@@ -38,7 +38,7 @@ export async function runTask(input: {
   const { task, source, signal, onToken } = input;
   const query = input.query.trim().slice(0, 2400);
   signal.throwIfAborted();
-  const provider = task === 'ask' ? await import('../legacy/ai/models.js') : undefined;
+  const provider = task === 'ask' && input.engine !== 'deterministic' ? await import('../legacy/ai/models.js') : undefined;
   const engine = selectEngine(task, input.engine, Boolean(provider?.isReady()));
   const result: Result = {
     version: 1, id: crypto.randomUUID(), task, engine, createdAt: Date.now(),
@@ -55,6 +55,15 @@ export async function runTask(input: {
     if (!query) throw new Error('Écris ta question.');
     if (source) result.passages = await retrieve(query, source, 4);
     signal.throwIfAborted();
+    if (engine === 'deterministic') {
+      if (!source?.chunks?.length) throw new Error('Sélectionne un document pour la réponse par extraits, ou charge un modèle local pour les questions générales.');
+      return {
+        ...result,
+        content: result.passages.length
+          ? 'Voici les passages de ton document qui correspondent à ta question.'
+          : 'Aucun passage correspondant dans le document sélectionné.',
+      };
+    }
     if (!provider) throw new Error('Moteur indisponible.');
     signal.addEventListener('abort', provider.interrupt, {once:true});
     try {

@@ -44,7 +44,7 @@ function ResultPanel({result, onSave, onCards, onBrain}:{
   const [checked,check]=useState(false);
   return <section className="ai-results" aria-label="Résultat">
     <h2>{taskTitle(result.task)}</h2>
-    <p>{result.engine==='webllm' ? 'Modèle local · '+result.model : 'Traitement déterministe'}</p>
+    <p>{result.engine==='webllm' ? 'Modèle local · '+result.model : result.task==='ask'?'Réponse par extraits · sur cet appareil':'Traitement déterministe'}</p>
     {result.content&&<p className="ai-output">{result.content}</p>}
     {result.engine==='webllm'&&result.passages.length>0&&<h3>Passages transmis au modèle</h3>}
     {result.compared ? <div className="ai-comparison">
@@ -196,10 +196,10 @@ export default function AiSuite() {
             <textarea value={query} rows={3} maxLength={2400} onChange={event=>setQuery(event.target.value)} disabled={busy}/>
           </label>}
           {task==='ask'&&<><label>Moteur<select value={engine} onChange={event=>setEngine(event.target.value as Engine)} disabled={busy}>
-            <option value="automatic">Automatique</option>
-            <option value="deterministic">Traitement déterministe uniquement</option>
+            <option value="automatic">Automatique · modèle local ou extraits</option>
+            <option value="deterministic">Extraits du document uniquement</option>
             {ready&&<option value="webllm">WebLLM · {modelState().modelId}</option>}
-          </select></label><p>{ready?'Modèle local chargé.':'Ask attend un modèle local. Les autres traitements sont disponibles.'}</p></>}
+          </select></label><p>{ready?'Modèle local chargé.':'Sélectionne un document pour poser une question et retrouver des extraits. Pour les questions générales, charge un modèle dans Modèles locaux.'}</p></>}
           <div className="ai-actions"><button className="nx-primary" disabled={busy||writing||(task==='compare'&&!comparison)||(usesQuestion&&!query.trim())||(!source&&!['calculate','ask'].includes(task))}>Lancer le traitement</button>
             {busy&&<button className="nx-button" type="button" onClick={()=>job.current?.abort()}>Annuler le traitement</button>}
           </div>

@@ -40,10 +40,9 @@ export interface Result {
 }
 
 export function selectEngine(task: Task, engine: Engine, ready: boolean): Result['engine'] {
-  if (task !== 'ask') return 'deterministic';
-  if (engine === 'deterministic') throw new Error('Choisis Recherche documentaire pour un résultat sans modèle génératif.');
-  if (!ready) throw new Error('Charge un modèle local compatible pour poser une question à Ask.');
-  return 'webllm';
+  if (task !== 'ask' || engine === 'deterministic') return 'deterministic';
+  if (!ready && engine === 'webllm') throw new Error('Charge un modèle local compatible pour utiliser WebLLM.');
+  return ready ? 'webllm' : 'deterministic';
 }
 
 export function citedPassage(source: Source, chunk: Source['chunks'][number], excerpt = chunk.text): Passage {

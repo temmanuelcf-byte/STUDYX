@@ -7,8 +7,9 @@ import { chunkText } from '../src/legacy/ai/chunk-text.mjs';
 test('AI Hub ne sélectionne aucun fournisseur génératif pour une tâche déterministe',()=>{
   assert.equal(selectEngine('calculate','webllm',true),'deterministic');
   assert.equal(selectEngine('cards','automatic',false),'deterministic');
-  assert.throws(()=>selectEngine('ask','automatic',false),/Charge un modèle/);
-  assert.throws(()=>selectEngine('ask','deterministic',true),/Recherche documentaire/);
+  assert.equal(selectEngine('ask','automatic',false),'deterministic');
+  assert.throws(()=>selectEngine('ask','webllm',false),/Charge un modèle/);
+  assert.equal(selectEngine('ask','deterministic',true),'deterministic');
   assert.equal(selectEngine('ask','automatic',true),'webllm');
 });
 
