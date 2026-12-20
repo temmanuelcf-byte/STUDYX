@@ -149,6 +149,9 @@ export default function UniversePage() {
                 if (value) {setTarget(selected.id);setDistance(value === 1 ? 32 : 85);}
               }}><option value={0}>Désactivé</option><option value={1}>1 degré</option><option value={2}>2 degrés</option><option value={3}>3 degrés</option></select></label>
             </div>
+            {selected.resources?.filter(item=>item.type==='document'&&item.refId).map((item,i)=><p key={i}>
+              <Link to={item.page?'/bibliotheque/source-'+encodeURIComponent(item.refId)+'?page='+item.page:'/ia-suite?source='+encodeURIComponent(item.refId)}>{item.label}</Link>
+            </p>)}
             {courseId && <details open>
               <summary>Ressources du chapitre</summary>
               <ul><li><Link to={`/lecon/${courseId}`}>Ouvrir le cours</Link></li>

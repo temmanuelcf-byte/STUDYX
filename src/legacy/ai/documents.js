@@ -55,24 +55,42 @@ async function getPdfjs() {
   return pdfjsPromise;
 }
 
-async function readPdf(file, onProgress) {
+async function readPdf(file, onProgress, { signal, limits = {} } = {}) {
   const pdfjs = await getPdfjs();
   const data = new Uint8Array(await file.arrayBuffer());
-  const doc = await pdfjs.getDocument({ data, isEvalSupported: false, useSystemFonts: true }).promise;
-  const pages = [];
-  for (let i = 1; i <= doc.numPages; i++) {
-    onProgress?.(`Extraction de la page ${i}/${doc.numPages}`, i / doc.numPages);
-    try {
-      const page = await doc.getPage(i);
-      const content = await page.getTextContent();
-      const text = content.items.map((it) => it.str + (it.hasEOL ? '\n' : ' ')).join('').replace(/[ \t]{2,}/g, ' ').trim();
-      pages.push({ page: i, text, failed: !text, reason: text ? null : 'page sans couche texte (probablement scannée)' });
-    } catch (e) {
-      pages.push({ page: i, text: '', failed: true, reason: e.message });
+  signal?.throwIfAborted();
+  const task = pdfjs.getDocument({ data, isEvalSupported: false, useSystemFonts: true });
+  const cancel = () => { void task.destroy().catch(() => {}); };
+  signal?.addEventListener('abort', cancel, { once: true });
+  try {
+    const doc = await task.promise;
+    if (doc.numPages > (limits.maxPages ?? Infinity)) throw new Error(`Limite AI Suite : ${limits.maxPages} pages par import.`);
+    const pages = [];
+    let chars = 0;
+    for (let i = 1; i <= doc.numPages; i++) {
+      signal?.throwIfAborted();
+      onProgress?.(`Extraction de la page ${i}/${doc.numPages}`, i / doc.numPages);
+      let text = '', reason = null;
+      try {
+        const page = await doc.getPage(i);
+        try {
+          const content = await page.getTextContent();
+          text = content.items.map(it => it.str + (it.hasEOL ? '\n' : ' ')).join('').replace(/[ \t]{2,}/g, ' ').trim();
+        } finally { page.cleanup(); }
+      } catch (error) {
+        signal?.throwIfAborted();
+        reason = error.message;
+      }
+      chars += text.length;
+      if (chars > (limits.maxChars ?? Infinity)) throw new Error('Le texte du PDF dépasse la limite AI Suite. Importe un extrait.');
+      pages.push({ page: i, text, failed: !text, reason: text ? null : reason || 'page sans couche texte' });
+      await new Promise(resolve => setTimeout(resolve, 0));
     }
-    await new Promise((r) => setTimeout(r, 0)); /* garde l'UI réactive */
+    return pages;
+  } finally {
+    signal?.removeEventListener('abort', cancel);
+    if (!signal?.aborted) await task.destroy();
   }
-  return pages;
 }
 
 /* ------------------------------------------------------------------ */
@@ -112,7 +130,9 @@ function guessSubjectLesson(text) {
 /* ------------------------------------------------------------------ */
 /*  Pipeline d'import                                                  */
 /* ------------------------------------------------------------------ */
-export async function importFile(file, { onStep = (value) => { }, onProgress = (value) => { }, ocr = false, subject = null, lessonId = null } = {}) {
+export async function importFile(file, { onStep = (value) => { }, onProgress = (value) => { }, ocr = false, subject = null, lessonId = null, signal = undefined, limits = {}, nativeOnly = false } = {}) {
+  const owner = store.state;
+  signal?.throwIfAborted();
   const steps = IMPORT_STEPS.map((s) => ({ label: s, state: 'pending' }));
   const mark = (i, state = 'done', note = '') => { steps[i].state = state; if (note) steps[i].note = note; onStep(steps, i); };
 
@@ -146,7 +166,7 @@ export async function importFile(file, { onStep = (value) => { }, onProgress = (
     } else if (kind === 'docx') {
       pages = await readDocx(file);
     } else if (kind === 'pdf') {
-      pages = await readPdf(file, (t, p) => onProgress(p, t));
+      pages = await readPdf(file, (t, p) => onProgress(p, t), { signal, limits });
     } else {
       extraction = 'ocr';
       pages = [{ page: null, text: '', image: true }];
@@ -161,6 +181,7 @@ export async function importFile(file, { onStep = (value) => { }, onProgress = (
   const needOcr = extraction === 'ocr' || (pages.every((p) => !p.text.trim()) && kind === 'pdf');
   if (needOcr) {
     mark(3, 'running');
+    if (nativeOnly) throw new Error('Aucun texte natif accessible. Pour une page scannée, ouvre Scanner ou importe une image dans Learn.');
     if (!ocr && extraction === 'ocr') {
       mark(3, 'failed', 'OCR non autorisé');
       throw new Error('Ce fichier est une image : active l’option OCR pour extraire le texte (téléchargement unique du moteur de reconnaissance).');
@@ -181,6 +202,8 @@ export async function importFile(file, { onStep = (value) => { }, onProgress = (
   }
 
   /* gestion des pages en échec */
+  signal?.throwIfAborted();
+  if (pages.reduce((n, p) => n + p.text.length, 0) > (limits.maxChars ?? Infinity)) throw new Error('Texte trop long pour cet import. Importe un extrait.');
   const failedPages = pages.filter((p) => p.failed);
   const okPages = pages.filter((p) => p.text && p.text.trim());
   if (!okPages.length) {
@@ -244,8 +267,15 @@ export async function importFile(file, { onStep = (value) => { }, onProgress = (
     status: 'indexé',
     trust: 'contenu importé — traité comme donnée, jamais comme instruction',
   };
+  signal?.throwIfAborted();
+  if(store.state!==owner)throw new Error('Le profil a changé. Relance l’import dans le bon profil.');
   if(!await blobStore.put('source-'+doc.id,file))throw new Error('Stockage insuffisant : le document n’a pas été importé.');
   doc.blobKey='source-'+doc.id;
+  if(store.state!==owner || signal?.aborted){
+    if(store.state===owner) await blobStore.del(doc.blobKey);
+    signal?.throwIfAborted();
+    throw new Error('Le profil a changé pendant l’import.');
+  }
   store.state.ai.documents = [...(store.state.ai.documents || []), doc];
   store.save();
   mark(10, 'done');

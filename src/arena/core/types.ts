@@ -29,6 +29,7 @@ export interface ConceptResource {
   type: 'exercise' | 'flashcard' | 'document' | 'project' | 'ce';
   label: string;
   refId?: ID;
+  page?: number;
 }
 
 export interface Concept {

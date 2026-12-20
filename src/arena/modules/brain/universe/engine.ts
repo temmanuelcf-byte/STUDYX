@@ -1,3 +1,5 @@
+import type { ConceptResource } from '../../../core/types';
+
 export type NodeKind = 'subject' | 'chapter' | 'concept';
 export type EdgeKind = 'belongs' | 'applies' | 'related' | 'prerequisite';
 export type Node = {
@@ -8,6 +10,7 @@ export type Node = {
   chapterIds: readonly string[];
   description: string;
   source: 'course' | 'personal' | 'workspace';
+  resources?: readonly ConceptResource[];
 };
 export type Edge = {
   id: string;

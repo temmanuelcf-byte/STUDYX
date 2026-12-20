@@ -18,7 +18,7 @@ export const sections = [
 
 const groups: [number, string, string][] = [
   [1, "Retrouver un cours", "matieres cours bibliotheque cahiers"],
-  [1, "Mes supports", "documents scanner cartes favoris infinity/library"],
+  [1, "Mes supports", "ia-suite documents scanner cartes favoris infinity/library"],
   [1, "Relier les notions", "brain brain/universe atlas"],
   [2, "Commencer une séance", "professor learn flashcards entrainement"],
   [2, "Préparer un contrôle", "preparer exam qcm diagnostic parcours"],

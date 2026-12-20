@@ -78,7 +78,7 @@ export function NexusHome(){
         <Link className="nx-primary" to={activities[0]?.route??'/nexus/cours'}>{activities.length?'Reprendre · '+displayName(activities[0].route):'Ouvrir mes cours'} <ArrowRight size={17}/></Link>
       </div>
     </section>
-    <nav className="nx-start" aria-label="Démarrer"><Link to="/professor"><BookOpen/>Comprendre un cours</Link><Link to="/learn"><LayoutGrid/>Réviser mes cartes</Link><Link to="/devoirs"><CalendarDays/>Voir mes devoirs</Link></nav>
+    <nav className="nx-start" aria-label="Démarrer"><Link to="/ia-suite"><BookOpen/>AI Suite</Link><Link to="/professor"><BookOpen/>Comprendre un cours</Link><Link to="/learn"><LayoutGrid/>Réviser mes cartes</Link><Link to="/devoirs"><CalendarDays/>Voir mes devoirs</Link></nav>
     <div className="nx-dashboard-top"><h2>Mon espace</h2><button className="nx-button" type="button" aria-pressed={editing} onClick={()=>setEditing(value=>!value)}>{editing?'Terminer':'Personnaliser'}</button></div>
     {editing&&<div className="nx-widget-editor"><button className="nx-button" type="button" onClick={()=>updateNexus(p=>({...p,widgetOrder:defaultNexus.widgetOrder,hiddenWidgets:[]}))}>Rétablir les widgets</button>
       {prefs.widgetOrder.map((id,index)=><div key={id}><label><input type="checkbox" checked={!prefs.hiddenWidgets.includes(id)} onChange={()=>updateNexus(p=>({...p,hiddenWidgets:p.hiddenWidgets.includes(id)?p.hiddenWidgets.filter(item=>item!==id):[...p.hiddenWidgets,id]}))}/>{widgetNames[id]}</label>

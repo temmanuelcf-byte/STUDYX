@@ -1,4 +1,4 @@
-import { Landmark, Presentation, BookOpen, Box, FlaskConical, GitBranch, Globe2, Home, Library, Orbit, PenTool, UserRound, Wind, type LucideIcon } from 'lucide-react';
+import { Sparkles, Landmark, Presentation, BookOpen, Box, FlaskConical, GitBranch, Globe2, Home, Library, Orbit, PenTool, UserRound, Wind, type LucideIcon } from 'lucide-react';
 import { allRoutes } from '../app/navigation';
 import { LESSON_MAP } from '../legacy/data/index.js';
 import { spaces, spacePath, type Space } from './model';
@@ -13,6 +13,7 @@ const categories: Record<Exclude<Space,'home'>, string[]> = {
 };
 const additions: ReadonlyArray<readonly [string,string,LucideIcon]> = [
   ['/professor','Professor',Presentation],
+  ['/ia-suite','STUDYX AI Suite · PDF, quiz et flashcards',Sparkles],
   ['/finance','FINANCEX · Éducation financière',Landmark],
   ['/learn','STUDYX Learn',BookOpen],
   ['/infinity/anatomy','Anatomy',Wind],['/infinity/quantum','Quantum',Orbit],['/infinity/genesis','Genesis',FlaskConical],

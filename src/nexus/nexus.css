@@ -360,3 +360,5 @@ body > .palette-scrim { z-index: 30000; isolation:isolate; padding-top:min(12vh,
 .nx-sidebar .nx-brand small{color:#d8bfff}
 .nx-hero .nx-primary{font-size:clamp(14px,1.3vw,16px)}
 @media(max-width:360px){.pf .pfTop button,.pf .pfTop a{min-width:29px;padding-inline:3px}}
+.nx-start:has(a[href="#/ia-suite"]){grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){.nx-start:has(a[href="#/ia-suite"]){grid-template-columns:repeat(2,minmax(0,1fr))}}

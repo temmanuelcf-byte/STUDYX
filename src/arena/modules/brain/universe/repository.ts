@@ -19,7 +19,7 @@ export function assembleGraph(rows: readonly Concept[], links: readonly ConceptL
     const node: Node = known
       ? {...known, title: row.title || known.title, description: row.description || known.description}
       : { id: row.id, kind: 'concept', title: row.title, description: row.description, subjectId: row.subjectId,
-          chapterIds: [row.chapterId], source: row.id.startsWith('brain_') ? 'personal' : 'workspace' };
+          chapterIds: [row.chapterId], resources: row.resources, source: row.id.startsWith('brain_') ? 'personal' : 'workspace' };
     nodes.set(node.id, node);
     if (!known) {
       const parent = nodes.has('lesson:' + row.chapterId) ? 'lesson:' + row.chapterId : 'subject:' + row.subjectId;
@@ -66,7 +66,7 @@ function timeline(text: string, ids: string[], subjectId: string, at: number): T
   return {id: uid('timeline'), at, module: 'brain', kind: 'notion', title: text, subjectId, conceptIds: ids};
 }
 
-export async function createKnowledge(input: {title: string; description: string; chapterId: string}): Promise<string> {
+export async function createKnowledge(input: {title: string; description: string; chapterId: string; resource?: Concept['resources'][number]}): Promise<string> {
   const title = input.title.trim();
   const description = input.description.trim();
   if (title.length < 2 || title.length > 120 || description.length < 2 || description.length > 1500) {
@@ -83,7 +83,9 @@ export async function createKnowledge(input: {title: string; description: string
     }
     const now = Date.now();
     const node: Node = {id, title, description, kind: 'concept', subjectId: chapter.subjectId, chapterIds: [input.chapterId], source: 'personal'};
-    tables.concepts.push(conceptRow(node, now));
+    const row = conceptRow(node, now);
+    if (input.resource) row.resources = [input.resource];
+    tables.concepts.push(row);
     const search: SearchDoc = {id: 'concept:' + id, module: 'brain', type: 'concept', title, subtitle: 'Brain Universe',
       body: description, route: '/brain/universe?concept=' + encodeURIComponent(id), updatedAt: now};
     tables.searchIndex.push(search);

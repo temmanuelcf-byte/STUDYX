@@ -232,38 +232,7 @@ export function retrieve(query, opts = {}) {
 /* ------------------------------------------------------------------ */
 /*  Découpage en passages (documents importés)                          */
 /* ------------------------------------------------------------------ */
-export function chunkText(pages, { size = 900, overlap = 120 } = {}) {
-  const chunks = [];
-  let i = 0;
-  for (const page of pages) {
-    const text = String(page.text || '').replace(/\s+\n/g, '\n').replace(/[ \t]{2,}/g, ' ').trim();
-    if (!text) continue;
-    const paragraphs = text.split(/\n{2,}/);
-    let buf = '';
-    const flush = () => {
-      const t = buf.trim();
-      if (t.length > 60) chunks.push({ i: i++, text: t, page: page.page ?? null, heading: page.heading || null });
-      buf = '';
-    };
-    for (const p of paragraphs) {
-      if ((buf + '\n\n' + p).length > size) {
-        if (buf) {
-          flush();
-          const tail = chunks[chunks.length - 1]?.text.slice(-overlap) || '';
-          buf = tail ? `${tail}\n\n` : '';
-        }
-      }
-      buf += p + '\n\n';
-      while (buf.length > size * 2) {
-        const cut = buf.slice(0, size);
-        chunks.push({ i: i++, text: cut.trim(), page: page.page ?? null, heading: page.heading || null });
-        buf = buf.slice(size - overlap);
-      }
-    }
-    flush();
-  }
-  return chunks;
-}
+export { chunkText } from './chunk-text.mjs';
 
 /** Contexte texte compact pour un prompt de modèle local. */
 export function buildContext(sources, { maxChars = 6000 } = {}) {
