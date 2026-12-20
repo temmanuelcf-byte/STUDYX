@@ -118,15 +118,37 @@ export function validateRelation(graph: Graph, from: string, to: string, kind: '
   return candidate;
 }
 
+// A single insertion, deletion or substitution on a title word. Keeping the
+// fallback separate preserves the existing ranking of exact and partial matches.
+function oneEditAway(a: string, b: string): boolean {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  const [shorter, longer] = a.length <= b.length ? [a, b] : [b, a];
+  let i = 0, j = 0, edited = false;
+  while (i < shorter.length && j < longer.length) {
+    if (shorter[i] === longer[j]) { i++; j++; continue; }
+    if (edited) return false;
+    edited = true;
+    if (shorter.length === longer.length) i++;
+    j++;
+  }
+  return !edited || j === longer.length;
+}
+
 export function searchGraph(nodes: readonly Node[], query: string, limit = 25): Node[] {
   const terms = normalize(query).split(' ').filter(Boolean);
   if (!terms.length) return nodes.slice(0, limit);
-  return nodes.flatMap(node => {
-    const title = normalize(node.title);
+  const titles = nodes.map(node => ({ node, title: normalize(node.title) }));
+  const exact = titles.flatMap(({ node, title }) => {
     if (terms.every(term => title.includes(term))) return [{ node, rank: title === terms.join(' ') ? 0 : title.startsWith(terms[0]) ? 1 : 2 }];
     const content = normalize(node.description);
     return terms.every(term => title.includes(term) || content.includes(term)) ? [{node, rank: 3}] : [];
-  }).sort((a, b) => a.rank - b.rank || a.node.title.localeCompare(b.node.title, 'fr')).slice(0, limit).map(result => result.node);
+  }).sort((a, b) => a.rank - b.rank || a.node.title.localeCompare(b.node.title, 'fr'));
+  if (exact.length) return exact.slice(0, limit).map(result => result.node);
+  return titles.filter(({title}) => {
+    const words = title.split(' ');
+    return terms.every(term => title.includes(term) ||
+      (term.length >= 4 && words.some(word => oneEditAway(term, word))));
+  }).sort((a,b) => a.node.title.localeCompare(b.node.title, 'fr')).slice(0, limit).map(({node}) => node);
 }
 
 export function layoutGraph(nodes: readonly Node[]): Map<string, Point> {

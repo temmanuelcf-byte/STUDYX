@@ -1,3 +1,4 @@
+import { penPressure, penWidth } from "./ink-pressure";
 import { InkSurface } from "./InkSurface";
 import React, { useState, useRef } from "react";
 import { V, A, Q, F, wrap, diff, pair, plus } from "./lesson.mjs";
@@ -441,6 +442,7 @@ export function Board({
       id: e.pointerId,
       p,
       points: [p],
+      pressure: e.pointerType === "pen" && tool === 0 ? penPressure(e.pressure) : undefined,
       nearby,
       hidden: new Set(),
       view,
@@ -491,10 +493,12 @@ export function Board({
       else {
         const samples = e.nativeEvent?.getCoalescedEvents?.() || [];
         for (const sample of samples) {
+          if (d.pressure !== undefined) d.pressure = penPressure(sample.pressure, d.pressure);
           const pt = coord(sample),
             last = d.points.at(-1);
           if (pt[0] !== last[0] || pt[1] !== last[1]) d.points.push(pt);
         }
+        if (d.pressure !== undefined) d.pressure = penPressure(e.pressure, d.pressure);
         const last = d.points.at(-1);
         if (d.points.length === 1 || last[0] !== p[0] || last[1] !== p[1])
           d.points.push(p);
@@ -504,7 +508,7 @@ export function Board({
         {
           points: d.points,
           color,
-          width: tool === 1 ? 20 : 3.4,
+          width: tool === 1 ? 20 : d.pressure === undefined ? 3.4 : penWidth(d.pressure),
           opacity: tool === 1 ? 0.32 : 1,
         },
       ];
