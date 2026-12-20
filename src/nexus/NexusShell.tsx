@@ -29,11 +29,16 @@ function Recents({
   close: () => void;
   remove: (r: string) => void;
 }) {
+  const [confirmClear, setConfirmClear] = useState(false);
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const el = ref.current;
+    const trigger = document.activeElement;
     el.showModal();
-    return () => el.close();
+    return () => {
+      el.close();
+      if (trigger instanceof HTMLElement && trigger.isConnected) trigger.focus();
+    };
   }, []);
   const recent = [...nexusPrefs().tabs].sort(
     (a, b) => Number(b.pinned) - Number(a.pinned) || b.at - a.at,
@@ -57,6 +62,19 @@ function Recents({
         </header>
         {!recent.length && (
           <p>Les dernières pages consultées apparaîtront ici.</p>
+        )}
+        {(confirmClear || recent.some(({ pinned }) => !pinned)) && (
+          confirmClear ? <div role="group" aria-label="Confirmer l’effacement des récents">
+            <p>Les pages épinglées seront conservées.</p>
+            <button type="button" className="nx-button" onClick={() => {
+              updateNexus((prefs) => {
+                const tabs = prefs.tabs.filter(({ pinned }) => pinned);
+                return { ...prefs, tabs, active: tabs.some(({ route }) => route === prefs.active) ? prefs.active : "/" };
+              });
+              setConfirmClear(false);
+            }}>Effacer les pages non épinglées</button>
+            <button type="button" className="nx-button" onClick={() => setConfirmClear(false)}>Annuler</button>
+          </div> : <button type="button" className="nx-button" onClick={() => setConfirmClear(true)}>Effacer les récents</button>
         )}
         <ul className="nx-apps nx-list">
           {recent.map(({ route, pinned }) => (
