@@ -1,0 +1,15 @@
+.finance-scope {
+  color-scheme: light;
+  --color-slate-50: #edf3eb;
+  --color-slate-200: #dfd6e8;
+  --color-slate-900: #22162e;
+  --color-indigo-500: #792ef0;
+  --color-indigo-600: #701fd7;
+  --color-indigo-900: #43129a;
+  border-radius: var(--nx-radius, 12px);
+  overflow: clip;
+}
+.finance-scope :where(h1,h2,h3,h4,p,label,legend) { color: inherit; }
+.finance-scope :focus-visible { outline: 2px solid #792ef0; outline-offset: 3px; }
+.finance-scope input[type="range"] { accent-color: #792ef0; }
+.finance-scope button { touch-action: manipulation; }

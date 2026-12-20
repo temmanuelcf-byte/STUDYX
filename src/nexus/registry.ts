@@ -1,4 +1,4 @@
-import { Presentation, BookOpen, Box, FlaskConical, GitBranch, Globe2, Home, Library, Orbit, PenTool, UserRound, Wind, type LucideIcon } from 'lucide-react';
+import { Landmark, Presentation, BookOpen, Box, FlaskConical, GitBranch, Globe2, Home, Library, Orbit, PenTool, UserRound, Wind, type LucideIcon } from 'lucide-react';
 import { allRoutes } from '../app/navigation';
 import { LESSON_MAP } from '../legacy/data/index.js';
 import { spaces, spacePath, type Space } from './model';
@@ -13,6 +13,7 @@ const categories: Record<Exclude<Space,'home'>, string[]> = {
 };
 const additions: ReadonlyArray<readonly [string,string,LucideIcon]> = [
   ['/professor','Professor',Presentation],
+  ['/finance','FINANCEX · Éducation financière',Landmark],
   ['/learn','STUDYX Learn',BookOpen],
   ['/infinity/anatomy','Anatomy',Wind],['/infinity/quantum','Quantum',Orbit],['/infinity/genesis','Genesis',FlaskConical],
   ['/infinity/chronos','Chronos',Globe2],['/infinity/dimension','Dimension',Box],['/infinity/sandbox','Sandbox',FlaskConical],
@@ -24,7 +25,7 @@ for(const [space,routes] of Object.entries(categories))for(const route of routes
 export const registry: ModuleDefinition[] = [...new Map([...allRoutes,...additions].map(([route,label,icon])=>[route,{route,label,icon,
   version:1 as const,status:'available' as const,space:lookup.get(route)??'home',...(route==='/simuler-notes'||route==='/formules'?{split:true as const}:{})}])).values()];
 export const byRoute = new Map(registry.map(item=>[item.route,item]));
-export const registered = new Set([...byRoute.keys(),...spaces.map(spacePath)]);
+export const registered = new Set([...byRoute.keys(),...spaces.map(spacePath),...['vocab','compta','inflation','interets','histoire','risques','defi'].map(id=>'/finance/'+id)]);
 export const spaceInfo: Record<Space,{label:string;icon:LucideIcon}> = {
   home:{label:'Accueil',icon:Home},learn:{label:'Apprendre',icon:BookOpen},explore:{label:'Explorer',icon:Globe2},
   create:{label:'Créer',icon:PenTool},library:{label:'Bibliothèque',icon:Library},personal:{label:'Personnel',icon:UserRound},

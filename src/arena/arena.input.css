@@ -3,6 +3,7 @@
 @source './modules';
 @source './shared';
 @source './Arena.tsx';
+@source not '../finance';
 
 /* ------------------------------------------------------------------
    STUDYX Design System — fond blanc, bleu pastel, gris clair

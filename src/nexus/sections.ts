@@ -33,6 +33,7 @@ const groups: [number, string, string][] = [
   [3, "Ma journée", "daily briefing timeline bilan"],
   [4, "Créer", "studio studio-visuel canvas style code"],
   [4, "Explorer", "atlas-monde space infinity arcade"],
+  [4, "Éducation financière", "finance"],
   [4, "Laboratoires", "math laboratoires laboratoires/maths formules outils"],
   [4, "Mes résultats", "notes simuler-notes statistiques recompenses"],
   [
