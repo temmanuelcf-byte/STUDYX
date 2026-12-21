@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { BookOpen, Calculator, Camera, FileText, Files, ListChecks, Search, Sparkles } from 'lucide-react';
+import { BookOpen, Calculator, Camera, Download, FileText, Files, FolderOpen, History, ListChecks, Save, Search, Sparkles, Trash2, Upload } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { LESSONS, LESSON_MAP } from '../legacy/data/index.js';
 import { importFile } from '../legacy/ai/documents.js';
@@ -68,8 +68,8 @@ function ResultPanel({result, onSave, onCards, onBrain}:{
     <div className="ai-actions">
       {result.task==='quiz'&&<button type="button" className="nx-primary" onClick={()=>check(true)}>Vérifier mes réponses</button>}
       {result.task==='cards'&&<button type="button" className="nx-primary" onClick={onCards}>Ajouter les cartes à Learn</button>}
-      <button type="button" className="nx-button" onClick={onSave}>Enregistrer le résultat</button>
-      <button type="button" className="nx-button" onClick={()=>download('studyx-'+result.task+'.json',JSON.stringify(result,null,2),'application/json')}>Exporter JSON</button>
+      <button type="button" className="nx-button" onClick={onSave}><Save size={16} aria-hidden="true"/>Enregistrer le résultat</button>
+      <button type="button" className="nx-button" onClick={()=>download('studyx-'+result.task+'.json',JSON.stringify(result,null,2),'application/json')}><Download size={16} aria-hidden="true"/>Exporter JSON</button>
     </div>
   </section>;
 }
@@ -158,8 +158,8 @@ export default function AiSuite() {
     </header>
     <div className="ai-layout">
       <aside className="nx-widget ai-sources">
-        <h2>Sources</h2>
-        <label>Importer un document<input type="file" accept=".pdf,.docx,.pptx,.txt,.md,.markdown,.csv" disabled={busy} onChange={event=>{
+        <h2><FolderOpen size={20} aria-hidden="true"/>Sources</h2>
+        <label><span className="ai-caption"><Upload size={15} aria-hidden="true"/>Importer un document</span><input type="file" accept=".pdf,.docx,.pptx,.txt,.md,.markdown,.csv" disabled={busy} onChange={event=>{
           const file=event.target.files?.[0];event.target.value='';if(file)void ingest(file);
         }}/></label>
         <p>PDF textuel, DOCX, PPTX et texte. Pour relire une photo, utilise Scanner.</p>
@@ -177,20 +177,20 @@ export default function AiSuite() {
         </select></label>}
         {!!source?.failedPages?.length&&<p>{source.failedPages.length} {source.kind==='pptx'?'diapositive(s)':'page(s)'} sans texte indexé.</p>}
         <Link to="/ia/documents">Gérer les documents</Link>
-        <h2>Résultats sauvegardés</h2>
+        <h2><History size={20} aria-hidden="true"/>Résultats sauvegardés</h2>
         {!savedResults().length&&<p>Aucun résultat enregistré.</p>}
         <ul>{savedResults().map(saved=><li key={saved.id}>
           <button type="button" className="nx-button" disabled={busy} onClick={()=>{setResult(saved);setRelated(undefined);setLearn('');setBrain('');}}>{taskTitle(saved.task)} · {saved.title}</button>
           <button type="button" className="nx-icon" aria-label={'Supprimer le résultat '+saved.title} disabled={writing||busy} onClick={()=>{
             if(confirm('Supprimer ce résultat enregistré ?')) void write(async()=>{await removeResult(saved.id);if(result?.id===saved.id)setResult(undefined);setNotice('Résultat supprimé.');});
-          }}>×</button>
+          }}><Trash2 size={16} aria-hidden="true"/></button>
         </li>)}</ul>
       </aside>
       <section className="nx-widget ai-work" aria-label="Atelier">
-        <h2>Atelier</h2>
+        <h2><Sparkles size={20} aria-hidden="true"/>Atelier</h2>
         <form onSubmit={submit}>
           <div className="ai-tools" role="group" aria-label="Choisir le traitement">
-            {tools.map(({id,title,icon:Icon})=><button type="button" className="nx-button" disabled={busy} aria-pressed={task===id} key={id} onClick={()=>setTask(id)}><Icon size={16}/>{title}</button>)}
+            {tools.map(({id,title,icon:Icon})=><button type="button" className="nx-button" disabled={busy} aria-pressed={task===id} key={id} onClick={()=>setTask(id)}><span className="ai-tool-icon" aria-hidden="true"><Icon size={18}/></span>{title}</button>)}
           </div>
           {(usesQuestion||task==='summary')&&<label>{task==='calculate'?'Expression mathématique':task==='ask'?'Ta question':task==='summary'?'Sujet ciblé (facultatif)':task==='compare'?'Sujet à comparer':'Mots à rechercher'}
             <textarea value={query} rows={3} maxLength={2400} onChange={event=>setQuery(event.target.value)} disabled={busy}/>

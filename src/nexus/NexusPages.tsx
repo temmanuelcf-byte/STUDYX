@@ -1,7 +1,7 @@
 import {Directory} from './Directory'
 import {sections,displayName,names} from './sections'
 import { lazy, Suspense, useRef, useState, type FormEvent, type ReactNode } from 'react';
-import { ArrowDown, ArrowRight, ArrowUp, BookOpen, CalendarDays, Compass, LayoutGrid, Network, Plus, Target, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUp, BookOpen, CalendarDays, ChartNoAxesCombined, ClipboardList, Compass, Layers, LayoutGrid, Network, Play, Plus, Presentation, Sparkles, Star, Target, X } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { store } from '../legacy/core/store.js';
 import { LESSON_MAP, subName } from '../legacy/data/index.js';
@@ -17,6 +17,7 @@ type Review = {conceptId:string;score:number|null;attempts:number;nextReviewAt:n
 const dateFormat = new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',timeZone:'Pacific/Tahiti'});
 const averageFormat = new Intl.NumberFormat('fr-FR',{maximumFractionDigits:2});
 const exploration = ['/atlas-monde','/space','/infinity','/infinity/anatomy'] as const;
+const widgetIcons={continue:Play,objectives:Target,grades:ChartNoAxesCombined,quick:Star,planning:CalendarDays,brain:Network,explore:Compass};
 const widgetNames:Record<string,string> = {continue:'Continuer',objectives:'Objectifs',grades:'Moyenne',quick:'Accès rapide',planning:'Planning',brain:'Brain Universe',explore:'Explorer'};
 
 function BrainPreview(){
@@ -78,7 +79,7 @@ export function NexusHome(){
         <Link className="nx-primary" to={activities[0]?.route??'/nexus/cours'}>{activities.length?'Reprendre · '+displayName(activities[0].route):'Ouvrir mes cours'} <ArrowRight size={17}/></Link>
       </div>
     </section>
-    <nav className="nx-start" aria-label="Démarrer"><Link to="/ia-suite"><BookOpen/>AI Suite</Link><Link to="/professor"><BookOpen/>Comprendre un cours</Link><Link to="/learn"><LayoutGrid/>Réviser mes cartes</Link><Link to="/devoirs"><CalendarDays/>Voir mes devoirs</Link></nav>
+    <nav className="nx-start" aria-label="Démarrer"><Link to="/ia-suite"><Sparkles aria-hidden="true"/>AI Suite</Link><Link to="/professor"><Presentation aria-hidden="true"/>Comprendre un cours</Link><Link to="/learn"><Layers aria-hidden="true"/>Réviser mes cartes</Link><Link to="/devoirs"><ClipboardList aria-hidden="true"/>Voir mes devoirs</Link></nav>
     <div className="nx-dashboard-top"><h2>Mon espace</h2><button className="nx-button" type="button" aria-pressed={editing} onClick={()=>setEditing(value=>!value)}>{editing?'Terminer':'Personnaliser'}</button></div>
     {editing&&<div className="nx-widget-editor"><button className="nx-button" type="button" onClick={()=>updateNexus(p=>({...p,widgetOrder:defaultNexus.widgetOrder,hiddenWidgets:[]}))}>Rétablir les widgets</button>
       {prefs.widgetOrder.map((id,index)=><div key={id}><label><input type="checkbox" checked={!prefs.hiddenWidgets.includes(id)} onChange={()=>updateNexus(p=>({...p,hiddenWidgets:p.hiddenWidgets.includes(id)?p.hiddenWidgets.filter(item=>item!==id):[...p.hiddenWidgets,id]}))}/>{widgetNames[id]}</label>
@@ -86,10 +87,10 @@ export function NexusHome(){
         <button type="button" className="nx-icon" aria-label={`Descendre ${widgetNames[id]}`} disabled={index===prefs.widgetOrder.length-1} onClick={()=>updateNexus(p=>({...p,widgetOrder:moveItem(p.widgetOrder,index,1)}))}><ArrowDown size={15}/></button>
       </div>)}
     </div>}
-    <div className="nx-widget-grid">{prefs.widgetOrder.filter(id=>!prefs.hiddenWidgets.includes(id)).map(id=><section className={'nx-widget nx-widget-'+id} key={id}>
-      <h3>{id==='brain'?<Network size={18}/>:id==='planning'?<CalendarDays size={18}/>:id==='explore'?<Compass size={18}/>:id==='objectives'?<Target size={18}/>:null}{widgetNames[id]}</h3>
+    <div className="nx-widget-grid">{prefs.widgetOrder.filter(id=>!prefs.hiddenWidgets.includes(id)).map(id=>{const Icon=widgetIcons[id];return <section className={'nx-widget nx-widget-'+id} key={id}>
+      <h3><Icon size={18} aria-hidden="true"/>{widgetNames[id]}</h3>
       {entries[id]}
-    </section>)}</div>
+    </section>;})}</div>
     <Link className="nx-classic-link" to="/nexus/classic">Ouvrir le tableau de bord détaillé <ArrowRight size={15}/></Link>
   </div>;
 }

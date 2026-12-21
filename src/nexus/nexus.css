@@ -362,3 +362,34 @@ body > .palette-scrim { z-index: 30000; isolation:isolate; padding-top:min(12vh,
 @media(max-width:360px){.pf .pfTop button,.pf .pfTop a{min-width:29px;padding-inline:3px}}
 .nx-start:has(a[href="#/ia-suite"]){grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:760px){.nx-start:has(a[href="#/ia-suite"]){grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.nx-directory h2 { display:flex; align-items:center; gap:9px; }
+.nx-directory h2 svg { color:var(--nx-accent); }
+.nx-folders { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr)); gap:10px; }
+.nx-directory .nx-folder {
+  appearance:none; display:flex; align-items:center; gap:12px; min-width:0; min-height:82px;
+  padding:12px; text-align:left; font:inherit; color:var(--nx-ink); background:var(--nx-surface);
+  border:1px solid var(--nx-line); border-radius:14px; cursor:pointer;
+}
+.nx-directory .nx-folder:hover { border-color:var(--nx-accent); background:var(--nx-raised); }
+.nx-directory .nx-app-icon {
+  display:grid; place-items:center; width:42px; height:42px; flex:none; border-radius:11px;
+  color:#eddaff; background:#4d2e70;
+}
+.nx-directory .nx-app-icon[data-tone=cyan] {color:#81e7f2;background:#163e49}
+.nx-directory .nx-app-icon[data-tone=blue] {color:#c4d6ff;background:#2c3d6c}
+.nx-directory .nx-app-icon[data-tone=mint] {color:#a7eed2;background:#224b41}
+.nx-directory .nx-app-icon[data-tone=rose] {color:#ffd0ea;background:#60344f}
+.nx-directory .nx-app-icon[data-tone=gold] {color:#ffe2a5;background:#594522}
+.nx-directory .nx-app-icon svg {padding:0;background:transparent;color:inherit}
+.nx-directory .nx-app-copy {min-width:0;overflow-wrap:anywhere;line-height:1.28}
+.nx-directory .nx-app-copy small {display:block;margin-top:4px;color:var(--nx-muted);font-size:.77rem;font-weight:450}
+.nx-directory .nx-folder-arrow {margin-left:auto;flex:none;color:var(--nx-muted)}
+.nx-directory .nx-show-all {margin-top:12px}
+.nx-directory .nx-directory-back {margin-bottom:8px}
+@media(max-width:540px){
+  .nx-folders {grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .nx-directory .nx-folder {flex-direction:column;align-items:flex-start;gap:8px;min-height:110px;padding:10px}
+  .nx-directory .nx-folder .nx-app-copy {font-size:.88rem}
+  .nx-directory .nx-folder-arrow {display:none}
+}

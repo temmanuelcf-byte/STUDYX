@@ -20,3 +20,8 @@
 .ai-suite .ai-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .ai-suite .ai-comparison h3{margin-block:12px 0}
 @media(max-width:1000px){.ai-suite .ai-comparison{grid-template-columns:minmax(0,1fr)}}
+.ai-suite :is(.ai-sources,.ai-work)>h2,.ai-suite .ai-caption{display:flex;align-items:center;gap:8px}
+.ai-suite :is(.ai-sources,.ai-work)>h2 svg,.ai-suite .ai-caption svg{flex:none;color:var(--nx-accent)}
+.ai-suite .ai-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr))}
+.ai-suite .ai-tools button{justify-content:flex-start;text-align:left;min-height:48px}
+.ai-suite .ai-tool-icon{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:8px;background:var(--nx-back);color:var(--nx-accent)}

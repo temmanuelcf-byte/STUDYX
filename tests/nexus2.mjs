@@ -68,6 +68,14 @@ for (const engine of [chromium, webkit]) {
     assert.equal(await loc(".lrPlay h2").innerText(), prompt);
     await destination("/nexus/apps");
     await loc(".nx-directory").waitFor();
+    await p.getByRole("heading", { name: "Catégories", exact: true }).waitFor();
+    await p.getByRole("button", { name: /IA et révisions/ }).click();
+    await loc('.nx-directory a[href="#/ia-suite"]').waitFor();
+    assert.equal(await loc('.nx-directory a[href="#/finance"]').count(), 0);
+    await loc(".nx-find input").fill("powerpoint");
+    await loc('.nx-directory a[href="#/ia-suite"]').waitFor();
+    await click("Toutes les catégories");
+    await click("Afficher toutes les apps");
     console.log(
       engine.name(),
       "modules",

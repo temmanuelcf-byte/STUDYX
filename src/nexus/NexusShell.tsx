@@ -16,7 +16,7 @@ import BrandMark, { BrandWordmark } from "../branding/BrandMark";
 import InstallApp from "../pwa/InstallApp";
 import { store } from "../legacy/core/store.js";
 
-import { byRoute, registered } from "./registry";
+import { byRoute, registered, resolveModule } from "./registry";
 import { safeRoute, tabVisit } from "./model";
 import { nexusPrefs, updateNexus } from "./preferences";
 
@@ -77,9 +77,12 @@ function Recents({
           </div> : <button type="button" className="nx-button" onClick={() => setConfirmClear(true)}>Effacer les récents</button>
         )}
         <ul className="nx-apps nx-list">
-          {recent.map(({ route, pinned }) => (
+          {recent.map(({ route, pinned }) => {
+            const Icon = resolveModule(route)?.icon ?? History;
+            return (
             <li key={route}>
               <Link to={route} onClick={close}>
+                <Icon size={18} aria-hidden="true" />
                 {displayName(route)}
               </Link>
               <button
@@ -105,7 +108,8 @@ function Recents({
                 <X size={16} />
               </button>
             </li>
-          ))}
+            );
+          })}
         </ul>
       </div>
     </dialog>
