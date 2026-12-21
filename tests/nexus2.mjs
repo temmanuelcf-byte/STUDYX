@@ -73,9 +73,11 @@ for (const engine of [chromium, webkit]) {
     await loc('.nx-directory a[href="#/ia-suite"]').waitFor();
     assert.equal(await loc('.nx-directory a[href="#/finance"]').count(), 0);
     await loc(".nx-find input").fill("powerpoint");
-    await loc('.nx-directory a[href="#/ia-suite"]').waitFor();
+    await loc('section[aria-labelledby="nx-search-results"] a[href="#/ia-suite"]').waitFor();
     await click("Toutes les catégories");
     await click("Afficher toutes les apps");
+    await p.getByRole("heading", { name: "Catégories", exact: true })
+      .waitFor({ state: "hidden" });
     console.log(
       engine.name(),
       "modules",
