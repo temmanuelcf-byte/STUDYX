@@ -55,11 +55,12 @@ for (const engine of [chromium, webkit]) {
     await destination("/");
     await loc(".nx-home").waitFor();
     await shot("home");
+    await loc(".nx-home-extra summary").click();
     assert.match(
-      await loc(".nx-hero a").getAttribute("href"),
+      await loc(".nx-widget-continue a").first().getAttribute("href"),
       /pack=prof-math-06/,
     );
-    await loc(".nx-hero a").click();
+    await loc(".nx-widget-continue a").first().click();
     assert.equal(
       await loc('select[aria-label="Chapitre ou paquet"]').inputValue(),
       "prof-math-06",

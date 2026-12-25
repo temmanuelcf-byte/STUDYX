@@ -23,7 +23,7 @@ try {
   pdf.addPage().drawText('Le chapitre de geometrie commence par le vocabulaire du plan.',{y:690,size:11});
   pdf.addPage().drawText('Un vecteur est un objet geometrique caracterise par une direction et une norme.',{y:690,size:11});
   await page.goto(base+'/#/');
-  await page.getByRole('link',{name:'AI Suite',exact:true}).click();
+  await page.getByRole('link',{name:'Importer un cours',exact:true}).click();
   await page.getByRole('heading',{name:'Que veux-tu apprendre aujourd’hui ?'}).waitFor();
   await page.getByLabel('Importer un document').setInputFiles({name:'géométrie.pdf',mimeType:'application/pdf',buffer:Buffer.from(await pdf.save())});
   await page.getByRole('status').filter({hasText:/passage\(s\) indexé/}).waitFor();

@@ -5,6 +5,7 @@ import { getDB } from './db';
 import { emit } from '../events/bus';
 
 export interface TimelineInput {
+  id?: string;
   module: TimelineModule;
   kind: string;
   title: string;
@@ -17,8 +18,11 @@ export interface TimelineInput {
 }
 
 export async function addTimelineEvent(input: TimelineInput): Promise<TimelineEvent> {
+  const db = getDB();
+  const existing = input.id ? await db.timeline.get(input.id) : undefined;
+  if (existing) return existing;
   const event: TimelineEvent = {
-    id: uid('tl'),
+    id: input.id ?? uid('tl'),
     at: input.at ?? Date.now(),
     module: input.module,
     kind: input.kind,
@@ -29,7 +33,7 @@ export async function addTimelineEvent(input: TimelineInput): Promise<TimelineEv
     durationMs: input.durationMs,
     payload: input.payload,
   };
-  await getDB().timeline.put(event);
+  await db.timeline.put(event);
   emit('timeline:event-added', { eventId: event.id, title: event.title, module: event.module });
   return event;
 }

@@ -11,7 +11,7 @@
  *
  * Aucune requête réseau : tout repose sur l’espace IndexedDB local.
  */
-import { getDB } from '../database/db';
+import { getDB, mutate, tablesState } from '../database/db';
 import { uid, DAY_MS } from '../ids';
 import { emit } from '../events/bus';
 import { CARD_PACKS } from '../../content/flashcards';
@@ -182,51 +182,58 @@ export interface ReviewResult {
 export async function reviewCardFsrs(
   cardId: string,
   grade: SrsRating,
-  opts: { source?: string; latencyMs?: number } = {},
+  opts: { source?: string; latencyMs?: number; id?: string } = {},
 ): Promise<ReviewResult> {
   if (![1, 2, 3, 4].includes(grade)) {
     throw new RangeError(`Note invalide : ${grade} (1 à 4 attendu).`);
   }
-  const db = getDB();
-  const card = await db.flashcards.get(cardId);
-  if (!card) throw new Error('Carte introuvable.');
-  const now = Date.now();
-  const { card: updated, log } = applyReview(card, grade, now);
-  await db.flashcards.put(updated);
-
-  const row: CardReviewLog = {
-    id: uid('cr'),
-    cardId: card.id,
-    deckId: card.deckId,
-    at: log.at,
-    rating: log.rating,
-    state: log.state,
-    elapsedDays: log.elapsedDays,
-    scheduledDays: log.scheduledDays,
-    stability: log.stability,
-    difficulty: log.difficulty,
-    retrievability: log.retrievability,
-    intervalDays: log.intervalDays,
-    dueAfter: log.dueAfter,
-    source: opts.source,
-  };
-  await db.cardReviews.put(row);
-
-  emit('flashcard:reviewed', {
-    cardId: card.id,
-    grade,
-    deckId: card.deckId,
-    intervalDays: updated.intervalDays,
-    state: log.state,
+  const { card: updated, row, fresh } = await mutate(() => {
+    const tables = tablesState();
+    const cards = tables.flashcards as Flashcard[];
+    const reviews = (tables.cardReviews ??= []) as CardReviewLog[];
+    const index = cards.findIndex(card => card.id === cardId);
+    if (index < 0) throw new Error('Carte introuvable.');
+    const card = cards[index];
+    const existing = opts.id ? reviews.find(review => review.id === opts.id) : undefined;
+    if (existing) return { card, row: existing, fresh: false };
+    const { card: next, log } = applyReview(card, grade, Date.now());
+    const row: CardReviewLog = {
+      id: opts.id ?? uid('cr'),
+      cardId: card.id,
+      deckId: card.deckId,
+      at: log.at,
+      rating: log.rating,
+      state: log.state,
+      elapsedDays: log.elapsedDays,
+      scheduledDays: log.scheduledDays,
+      stability: log.stability,
+      difficulty: log.difficulty,
+      retrievability: log.retrievability,
+      intervalDays: log.intervalDays,
+      dueAfter: log.dueAfter,
+      source: opts.source,
+    };
+    cards[index] = next;
+    reviews.push(row);
+    return { card: next, row, fresh: true };
   });
 
-  const correct = grade >= 3;
+  if (fresh) emit('flashcard:reviewed', {
+    cardId,
+    grade: row.rating,
+    deckId: row.deckId,
+    intervalDays: row.intervalDays,
+    state: row.state,
+  });
+
+  const correct = row.rating >= 3;
   const bridge = getBridge();
-  if (card.conceptId) {
+  // Daily card ratings describe recall. Daily exercises supply assessed evidence.
+  if (updated.conceptId && row.source !== 'daily') {
     await bridge.mastery.syncFromReview({ card: updated, log: row, correct });
   }
-  if (card.mistakeId) {
-    await bridge.mistakes.reviewFromCard({ mistakeId: card.mistakeId, correct, log: row });
+  if (updated.mistakeId && row.source !== 'daily') {
+    await bridge.mistakes.reviewFromCard({ mistakeId: updated.mistakeId, correct, log: row });
   }
   return { card: updated, log: row, label: RATING_LABELS[grade as 1 | 2 | 3 | 4] };
 }

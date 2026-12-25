@@ -3,7 +3,7 @@ const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?
 const files=walk('dist').filter(f=>!/(?:sw\.js|offline-manifest\.json|_headers|_redirects)$/.test(f)&&!f.endsWith('.map')).sort();
 const urls=files.map(f=>'/'+f.replace(/^dist\//,''));
 const html=fs.readFileSync('dist/index.html','utf8');
-const core=[...new Set(['/','/index.html','/manifest.webmanifest',...urls.filter(u=>u.startsWith('/icons/')),...Array.from(html.matchAll(/(?:src|href)="(\/assets\/[^" ]+)"/g),m=>m[1])])];
+const core=[...new Set(['/','/index.html','/manifest.webmanifest',...urls.filter(u=>u.startsWith('/icons/') || /^\/assets\/SX2-[A-Z]+-01-[\w-]+\.js$/.test(u)),...Array.from(html.matchAll(/(?:src|href)="(\/assets\/[^" ]+)"/g),m=>m[1])])];
 const version=files.reduce((hash,f)=>hash.update(f).update(fs.readFileSync(f)),crypto.createHash('sha256')).digest('hex').slice(0,12);
 const optional=urls.filter(f=>!core.includes(f));
 fs.writeFileSync('dist/offline-manifest.json',JSON.stringify({version,core,resources:optional}));

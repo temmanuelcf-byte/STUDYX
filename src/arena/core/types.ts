@@ -120,6 +120,7 @@ export type MistakeCategory =
 export type MistakeStatus = 'a-revoir' | 'en-progression' | 'maitrise';
 
 export interface MistakeReview {
+  id?: ID;
   at: number;
   outcome: 'reussi' | 'echoue';
   note?: string;

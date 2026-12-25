@@ -161,6 +161,7 @@ export function NexusShell({
       (item) => loc.pathname === "/nexus/workspaces/" + item.id,
     )?.name ?? displayName(route);
   const focusRoute = clean || loc.pathname === "/focus";
+  const homeDock = !focusRoute && !phone && loc.pathname === "/";
   const compact = pref.sidebar === "compact";
   const actualLook =
     pref.look === "immersive" &&
@@ -470,7 +471,23 @@ export function NexusShell({
             </Link>
           </footer>
         </main>
-        {!focusRoute && (phone || !visibleSide) && (
+        {homeDock && <div className="nx-dock-bar">
+          <nav className="nx-dock" aria-label="Dock Nexus">
+            {pref.dock.map(path => {
+              const entry = byRoute.get(path);
+              if (!entry) return null;
+              const Icon = entry.icon;
+              const label = names[path] || entry.label;
+              return <Link key={path} to={path} aria-label={label} title={label}>
+                <Icon size={20} aria-hidden="true"/><span>{label}</span>
+              </Link>;
+            })}
+            <Link to="/nexus/apps" aria-label="Toutes les applications" title="Toutes les applications">
+              <LayoutGrid size={20} aria-hidden="true"/><span>Apps</span>
+            </Link>
+          </nav>
+        </div>}
+        {!focusRoute && !homeDock && (phone || !visibleSide) && (
           <nav className="nx-bottom" aria-label="Destinations">
             {destinations}
           </nav>

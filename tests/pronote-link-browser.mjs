@@ -80,7 +80,7 @@ try {
     await page.getByLabel('Adresse e-mail', {exact: true}).fill(email);
     await page.getByLabel('Mot de passe', {exact: true}).fill('Mot de passe de test seulement');
     await page.getByRole('button', {name: 'Me connecter', exact: true}).click();
-    await page.getByRole('heading', {name: /Bonjour/, level: 1}).waitFor();
+    await page.getByRole('heading', {name: /Révisions du jour/, level: 1}).waitFor();
     await page.goto(base + '/#/pronote');
   }
   async function logout() {

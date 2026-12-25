@@ -67,12 +67,13 @@ export interface SrsBridge {
 
 export const masteryPort: MasteryPort = {
   id: 'mastery-attempts',
-  async syncFromReview({ card, correct }) {
+  async syncFromReview({ card, correct, log }) {
     if (!card.conceptId) return false;
     const concept = await getDB().concepts.get(card.conceptId);
     if (!concept) return false;
     // Tentative nominative par carte : l’historique reste lisible dans Mastery.
     await recordManualAttempt({
+      id: 'attempt:' + log.id,
       conceptId: card.conceptId,
       correct,
       source: 'languages',
@@ -131,6 +132,7 @@ export const mistakesPort: MistakesPort = {
       mistakeId,
       correct ? 'reussi' : 'echoue',
       `Flashcard ${log.rating}/4 le ${new Date(log.at).toLocaleDateString('fr-FR')}`,
+      'review:' + log.id,
     );
     return updated !== null;
   },

@@ -1,7 +1,8 @@
+import {DailyLearning} from './revision/DailyLearning'
 import {Directory} from './Directory'
 import {sections,displayName,names} from './sections'
 import { lazy, Suspense, useRef, useState, type FormEvent, type ReactNode } from 'react';
-import { ArrowDown, ArrowRight, ArrowUp, BookOpen, CalendarDays, ChartNoAxesCombined, ClipboardList, Compass, Layers, LayoutGrid, Network, Play, Plus, Presentation, Sparkles, Star, Target, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUp, BookOpen, CalendarDays, ChartNoAxesCombined, Compass, LayoutGrid, Network, Play, Plus, Star, Target, X } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { store } from '../legacy/core/store.js';
 import { LESSON_MAP, subName } from '../legacy/data/index.js';
@@ -72,25 +73,23 @@ export function NexusHome(){
     explore:<><div className="nx-shortcuts">{exploration.map(path=>{const item=byRoute.get(path)!;const Icon=item.icon;return <Link key={path} to={path}><Icon size={20}/><span>{names[path]||item.label}</span></Link>;})}</div><Link to="/nexus/explore">Voir l’espace Explorer <ArrowRight size={15}/></Link></>,
   };
   return <div className="nx-home">
-    <section className="nx-hero">
-      <div className="nx-horizon" aria-hidden="true"/>
-      <div className="nx-hero-copy"><time dateTime={today}>{dateFormat.format(now)}</time><h1>{greeting}</h1>
-        <p>{day.courses.length?day.courses.length+' cours prévu'+(day.courses.length>1?'s':'')+' dans le reste de la journée.':'Retrouve tes cours et tes activités.'}</p>
-        <Link className="nx-primary" to={activities[0]?.route??'/nexus/cours'}>{activities.length?'Reprendre · '+displayName(activities[0].route):'Ouvrir mes cours'} <ArrowRight size={17}/></Link>
-      </div>
-    </section>
-    <nav className="nx-start" aria-label="Démarrer"><Link to="/ia-suite"><Sparkles aria-hidden="true"/>AI Suite</Link><Link to="/professor"><Presentation aria-hidden="true"/>Comprendre un cours</Link><Link to="/learn"><Layers aria-hidden="true"/>Réviser mes cartes</Link><Link to="/devoirs"><ClipboardList aria-hidden="true"/>Voir mes devoirs</Link></nav>
-    <div className="nx-dashboard-top"><h2>Mon espace</h2><button className="nx-button" type="button" aria-pressed={editing} onClick={()=>setEditing(value=>!value)}>{editing?'Terminer':'Personnaliser'}</button></div>
+    <DailyLearning today={today} greeting={greeting} dateLabel={dateFormat.format(now)}/>
+    <div className="nx-dashboard-top"><h2>Mes raccourcis</h2><Link to="/nexus/settings" className="nx-button">Personnaliser</Link></div>
+    <div className="nx-widget nx-widget-quick">{entries.quick}</div>
+    <details className="nx-home-extra">
+      <summary>Autres widgets et activités</summary>
+    <div className="nx-dashboard-top"><h2>Mes widgets</h2><button className="nx-button" type="button" aria-pressed={editing} onClick={()=>setEditing(value=>!value)}>{editing?'Terminer':'Personnaliser'}</button></div>
     {editing&&<div className="nx-widget-editor"><button className="nx-button" type="button" onClick={()=>updateNexus(p=>({...p,widgetOrder:defaultNexus.widgetOrder,hiddenWidgets:[]}))}>Rétablir les widgets</button>
-      {prefs.widgetOrder.map((id,index)=><div key={id}><label><input type="checkbox" checked={!prefs.hiddenWidgets.includes(id)} onChange={()=>updateNexus(p=>({...p,hiddenWidgets:p.hiddenWidgets.includes(id)?p.hiddenWidgets.filter(item=>item!==id):[...p.hiddenWidgets,id]}))}/>{widgetNames[id]}</label>
+      {prefs.widgetOrder.map((id,index)=>id!=='quick'&&<div key={id}><label><input type="checkbox" checked={!prefs.hiddenWidgets.includes(id)} onChange={()=>updateNexus(p=>({...p,hiddenWidgets:p.hiddenWidgets.includes(id)?p.hiddenWidgets.filter(item=>item!==id):[...p.hiddenWidgets,id]}))}/>{widgetNames[id]}</label>
         <button type="button" className="nx-icon" aria-label={`Monter ${widgetNames[id]}`} disabled={index===0} onClick={()=>updateNexus(p=>({...p,widgetOrder:moveItem(p.widgetOrder,index,-1)}))}><ArrowUp size={15}/></button>
         <button type="button" className="nx-icon" aria-label={`Descendre ${widgetNames[id]}`} disabled={index===prefs.widgetOrder.length-1} onClick={()=>updateNexus(p=>({...p,widgetOrder:moveItem(p.widgetOrder,index,1)}))}><ArrowDown size={15}/></button>
       </div>)}
     </div>}
-    <div className="nx-widget-grid">{prefs.widgetOrder.filter(id=>!prefs.hiddenWidgets.includes(id)).map(id=>{const Icon=widgetIcons[id];return <section className={'nx-widget nx-widget-'+id} key={id}>
+    <div className="nx-widget-grid">{prefs.widgetOrder.filter(id=>id!=='quick'&&!prefs.hiddenWidgets.includes(id)).map(id=>{const Icon=widgetIcons[id];return <section className={'nx-widget nx-widget-'+id} key={id}>
       <h3><Icon size={18} aria-hidden="true"/>{widgetNames[id]}</h3>
       {entries[id]}
     </section>;})}</div>
+    </details>
     <Link className="nx-classic-link" to="/nexus/classic">Ouvrir le tableau de bord détaillé <ArrowRight size={15}/></Link>
   </div>;
 }

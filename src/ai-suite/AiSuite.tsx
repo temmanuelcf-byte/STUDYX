@@ -9,7 +9,7 @@ import { download } from '../legacy/core/ui.js';
 import { sourcePath, type Engine, type Passage, type Result, type Source, type Task } from './contracts';
 import { runTask } from './hub';
 import { assertSuiteFile } from './import-limits';
-import { addLearnCards, removeResult, savedResults, saveResult } from './storage';
+import { addDailyCards, addLearnCards, removeResult, savedResults, saveResult } from './storage';
 import './ai-suite.css';
 
 const tools = [
@@ -37,8 +37,8 @@ function Citation({passage, excerpt = true}: {passage:Passage; excerpt?:boolean}
   </div>;
 }
 
-function ResultPanel({result, onSave, onCards, onBrain}:{
-  result:Result; onSave:()=>void; onCards:()=>void; onBrain:(item:NonNullable<Result['items']>[number])=>void;
+function ResultPanel({result, onSave, onCards, onDailyCards, onBrain}:{
+  result:Result; onSave:()=>void; onCards:()=>void; onDailyCards:()=>void; onBrain:(item:NonNullable<Result['items']>[number])=>void;
 }) {
   const [answers,setAnswers]=useState<Record<number,string>>({});
   const [checked,check]=useState(false);
@@ -67,7 +67,10 @@ function ResultPanel({result, onSave, onCards, onBrain}:{
     </div>)}
     <div className="ai-actions">
       {result.task==='quiz'&&<button type="button" className="nx-primary" onClick={()=>check(true)}>Vérifier mes réponses</button>}
-      {result.task==='cards'&&<button type="button" className="nx-primary" onClick={onCards}>Ajouter les cartes à Learn</button>}
+      {result.task==='cards'&&<>
+        <button type="button" className="nx-primary" onClick={onCards}>Ajouter les cartes à Learn</button>
+        <button type="button" className="nx-button" onClick={onDailyCards}>Valider les cartes pour les révisions</button>
+      </>}
       <button type="button" className="nx-button" onClick={onSave}><Save size={16} aria-hidden="true"/>Enregistrer le résultat</button>
       <button type="button" className="nx-button" onClick={()=>download('studyx-'+result.task+'.json',JSON.stringify(result,null,2),'application/json')}><Download size={16} aria-hidden="true"/>Exporter JSON</button>
     </div>
@@ -95,6 +98,7 @@ export default function AiSuite() {
   const [brainDefinition,setBrainDefinition]=useState('');
   const [writing,setWriting]=useState(false);
   const [ready,setReady]=useState(isReady());
+  const inputRef=useRef<HTMLInputElement>(null);
   const job=useRef<AbortController | undefined>(undefined);
   const documents=sources();
   const source=documents.find(item=>item.id===sourceId);
@@ -103,7 +107,10 @@ export default function AiSuite() {
     const timer=setInterval(()=>setReady(isReady()),1000);
     return ()=>{clearInterval(timer);job.current?.abort();};
   },[]);
-  useEffect(()=>{setSourceId(params.get('source')??'');},[params]);
+  useEffect(()=>{
+    setSourceId(params.get('source')??'');
+    if(params.get('import')==='1')inputRef.current?.focus();
+  },[params]);
 
   async function perform(action:(signal:AbortSignal)=>Promise<void>) {
     if (job.current) return;
@@ -159,7 +166,7 @@ export default function AiSuite() {
     <div className="ai-layout">
       <aside className="nx-widget ai-sources">
         <h2><FolderOpen size={20} aria-hidden="true"/>Sources</h2>
-        <label><span className="ai-caption"><Upload size={15} aria-hidden="true"/>Importer un document</span><input type="file" accept=".pdf,.docx,.pptx,.txt,.md,.markdown,.csv" disabled={busy} onChange={event=>{
+        <label><span className="ai-caption"><Upload size={15} aria-hidden="true"/>Importer un document</span><input ref={inputRef} type="file" accept=".pdf,.docx,.pptx,.txt,.md,.markdown,.csv" disabled={busy} onChange={event=>{
           const file=event.target.files?.[0];event.target.value='';if(file)void ingest(file);
         }}/></label>
         <p>PDF textuel, DOCX, PPTX et texte. Pour relire une photo, utilise Scanner.</p>
@@ -209,7 +216,10 @@ export default function AiSuite() {
         {stream&&<p className="ai-output" aria-label="Aperçu de la réponse en cours">{stream}</p>}
         {result&&<ResultPanel key={result.id} result={result} onSave={()=>void write(async()=>{await saveResult(result);setNotice('Résultat enregistré.');})}
           onCards={()=>void write(async()=>{setLearn(await addLearnCards(result,sources().find(doc=>doc.id===result.items?.[0]?.source.sourceId)));setNotice('Cartes ajoutées à Learn.');})}
-          onBrain={propose}/>}
+          onDailyCards={()=>void write(async()=>{
+            const count=await addDailyCards(result,sources().find(doc=>doc.id===result.items?.[0]?.source.sourceId));
+            setNotice(count ? count+' carte(s) ajoutée(s) aux prochaines révisions.' : 'Ces cartes sont déjà dans tes révisions.');
+          })} onBrain={propose}/>}
         {learn&&<Link to={learn}>Réviser ces cartes dans Learn</Link>}
         {related&&<form className="ai-brain" aria-label="Validation Brain" onSubmit={event=>{
           event.preventDefault();

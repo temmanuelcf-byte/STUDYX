@@ -29,11 +29,13 @@ function nextIntervalDays(streak: number): number {
 }
 
 export async function createMistakeFromAttempt(input: {
+  id?: string;
   attempt: Attempt;
   exercise: Pick<Exercise, 'id' | 'conceptId' | 'subjectId' | 'chapterId' | 'title' | 'prompt' | 'answer' | 'solution'>;
   given: string;
 }): Promise<string> {
   const db = getDB();
+  if (input.id && await db.mistakes.get(input.id)) return input.id;
   const { category, confidence } = classifyMistake({
     prompt: input.exercise.prompt,
     givenAnswer: input.given,
@@ -41,7 +43,7 @@ export async function createMistakeFromAttempt(input: {
   });
   const now = Date.now();
   const mistake: Mistake = {
-    id: uid('ms'),
+    id: input.id ?? uid('ms'),
     subjectId: input.exercise.subjectId,
     chapterId: input.exercise.chapterId ?? null,
     conceptId: input.exercise.conceptId ?? null,
@@ -121,11 +123,13 @@ export async function reviewMistake(
   id: string,
   outcome: 'reussi' | 'echoue',
   note?: string,
+  reviewId?: string,
 ): Promise<Mistake | null> {
   const db = getDB();
   const mistake = await db.mistakes.get(id);
   if (!mistake) return null;
-  const reviews = [...mistake.reviews, { at: Date.now(), outcome, note }];
+  if (reviewId && mistake.reviews.some(review => review.id === reviewId)) return mistake;
+  const reviews = [...mistake.reviews, { id: reviewId, at: Date.now(), outcome, note }];
   const { status, consecutiveSuccess } = statusFor(reviews);
   const interval = outcome === 'reussi' ? nextIntervalDays(consecutiveSuccess) : 1;
   const updated: Mistake = {

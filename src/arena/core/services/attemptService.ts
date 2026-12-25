@@ -13,6 +13,7 @@ import { answersMatch } from '../ids';
 import type { Attempt, AttemptSource, Exercise } from '../types';
 
 export interface RecordAttemptInput {
+  id?: string;
   exercise: Pick<
     Exercise,
     'id' | 'conceptId' | 'subjectId' | 'chapterId' | 'title' | 'prompt' | 'answer' | 'solution' | 'difficulty'
@@ -38,8 +39,9 @@ export interface RecordAttemptResult {
 export async function recordAttempt(input: RecordAttemptInput): Promise<RecordAttemptResult> {
   const db = getDB();
   const correct = input.correctOverride ?? answersMatch(input.given, input.exercise.answer, input.exercise.alternatives ?? []);
-  const attempt: Attempt = {
-    id: uid('att'),
+  const previous = input.id ? await db.attempts.get(input.id) : undefined;
+  const attempt: Attempt = previous ?? {
+    id: input.id ?? uid('att'),
     exerciseId: input.exercise.id,
     conceptId: input.exercise.conceptId ?? null,
     subjectId: input.exercise.subjectId ?? null,
@@ -52,24 +54,31 @@ export async function recordAttempt(input: RecordAttemptInput): Promise<RecordAt
     source: input.source,
     sessionId: input.sessionId,
   };
-  await db.attempts.put(attempt);
+  if (!previous) await db.attempts.put(attempt);
+  const assertWorkspace = () => {
+    if (getDB() !== db) throw new Error('L’espace actif a changé.');
+  };
+  assertWorkspace();
 
   let masteryScore: number | null = null;
   if (attempt.conceptId) {
     const record = await recomputeConceptMastery(attempt.conceptId);
     masteryScore = record?.score ?? null;
+    assertWorkspace();
     emit('mastery:updated', { conceptId: attempt.conceptId, score: masteryScore });
   }
 
   let mistakeId: string | null = null;
-  if (!correct && !input.skipMistake) {
+  if (!attempt.correct && !input.skipMistake) {
     mistakeId = await createMistakeFromAttempt({
+      id: input.id ? 'mistake:' + input.id : undefined,
       attempt,
       exercise: input.exercise,
       given: input.given,
     });
   }
 
+  assertWorkspace();
   emit('attempt:recorded', {
     exerciseId: attempt.exerciseId,
     conceptId: attempt.conceptId,
@@ -88,6 +97,7 @@ export async function recordAttempt(input: RecordAttemptInput): Promise<RecordAt
   });
 
   await addTimelineEvent({
+    id: input.id ? 'timeline:' + input.id : undefined,
     module:
       input.source === 'math'
         ? 'math'
@@ -108,10 +118,11 @@ export async function recordAttempt(input: RecordAttemptInput): Promise<RecordAt
     durationMs: attempt.durationMs,
   });
 
-  return { attempt, correct, mistakeId, masteryScore };
+  return { attempt, correct: attempt.correct, mistakeId, masteryScore };
 }
 
 export async function recordManualAttempt(input: {
+  id?: string;
   conceptId: string;
   correct: boolean;
   source: AttemptSource;
@@ -120,8 +131,8 @@ export async function recordManualAttempt(input: {
   const db = getDB();
   const concept = await db.concepts.get(input.conceptId);
   if (!concept) return;
-  await db.attempts.put({
-    id: uid('att'),
+  if (!input.id || !await db.attempts.get(input.id)) await db.attempts.put({
+    id: input.id ?? uid('att'),
     exerciseId: input.exerciseId ?? `manual_${input.conceptId}`,
     conceptId: concept.id,
     subjectId: concept.subjectId,

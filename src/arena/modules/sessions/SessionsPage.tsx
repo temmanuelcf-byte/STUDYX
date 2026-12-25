@@ -13,13 +13,10 @@ import {
 } from 'lucide-react';
 import { Badge } from '../../shared/components/Badge';
 import { Button, Card, EmptyState, Input, Spinner } from '../../shared/components/ui';
-import type { SessionIndex, StudyxSession } from '../../../sessions/types';
+import type { StudyxSession } from '../../../sessions/types';
+import { loadSession, sessionIndex as index } from '../../../sessions/catalog';
 import { SessionRunner } from './SessionRunner';
-import rawIndex from '../../../sessions/data/index.json';
 import './sessions.css';
-
-const index = rawIndex as SessionIndex;
-const sessionModules = import.meta.glob<{ default: StudyxSession }>('../../../sessions/data/SX2-*.json');
 
 const SUBJECT_ACCENTS: Record<string, string> = {
   math: '#43129A',
@@ -188,14 +185,9 @@ function SessionDetail({ sessionId }: { sessionId: string }) {
     let active = true;
     setSession(null);
     setError('');
-    const key = Object.keys(sessionModules).find((candidate) => candidate.endsWith(`/${sessionId}.json`));
-    if (!key) {
-      setError('Cette séance est introuvable dans la bibliothèque locale.');
-      return () => { active = false; };
-    }
-    void sessionModules[key]()
-      .then((module) => {
-        if (active) setSession(module.default);
+    void loadSession(sessionId)
+      .then((loaded) => {
+        if (active) setSession(loaded);
       })
       .catch(() => {
         if (active) setError('Le fichier de la séance n’a pas pu être chargé.');
